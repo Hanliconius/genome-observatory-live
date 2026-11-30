@@ -1,5 +1,5 @@
 {
-  "overlapping_or_superseded_rows_removed": 533,
+  "overlapping_or_superseded_rows_removed": 525,
   "date_conflicts": [
     {
       "accession": "GCA_061535395.1",
@@ -22,346 +22,38 @@
       "datasets_date": "2026-08-03"
     }
   ],
-  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/10/30\"[GRLS]:\"2026/11/29\"[GRLS] OR \"2026/10/30\"[SRDT]:\"2026/11/29\"[SRDT] OR \"2026/10/30\"[UPDT]:\"2026/11/29\"[UPDT])",
-  "matched_uids": 576,
-  "held_uids_rechecked": 74,
-  "generated_at": "2026-11-29T13:22:14.011652+00:00",
-  "datasets_rows": 19773,
-  "assembly_index_rows": 576,
-  "merged_assemblies": 19816,
-  "unique_accession_stems": 19816,
+  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/10/31\"[GRLS]:\"2026/11/30\"[GRLS] OR \"2026/10/31\"[SRDT]:\"2026/11/30\"[SRDT] OR \"2026/10/31\"[UPDT]:\"2026/11/30\"[UPDT])",
+  "matched_uids": 528,
+  "held_uids_rechecked": 47,
+  "generated_at": "2026-11-30T15:24:38.915434+00:00",
+  "datasets_rows": 19816,
+  "assembly_index_rows": 528,
+  "merged_assemblies": 19819,
+  "unique_accession_stems": 19819,
   "pending_metadata_accessions": [
-    "GCA_000143535.5",
-    "GCA_034641385.2",
-    "GCA_048593245.2",
-    "GCA_048593285.2",
-    "GCA_058385245.2",
-    "GCA_062100938.1",
-    "GCA_062100949.1",
-    "GCA_062100953.1",
-    "GCA_062101017.1",
-    "GCA_062101023.1",
-    "GCA_062101024.1",
-    "GCA_062101025.1",
-    "GCA_062101026.1",
-    "GCA_062101027.1",
-    "GCA_062101028.1",
-    "GCA_062101029.1",
-    "GCA_062101030.1",
-    "GCA_062101037.1",
-    "GCA_062101040.1",
-    "GCA_062101041.1",
-    "GCA_062101042.1",
-    "GCA_062101043.1",
-    "GCA_062101044.1",
-    "GCA_062101045.1",
-    "GCA_062101046.1",
-    "GCA_062101047.1",
-    "GCA_062101052.1",
-    "GCA_062101053.1",
-    "GCA_062101061.1",
-    "GCA_062101062.1",
-    "GCA_062101063.1",
-    "GCA_062101064.1",
-    "GCA_062101065.1",
-    "GCA_062101066.1",
-    "GCA_062101067.1",
-    "GCA_062101068.1",
-    "GCA_062101070.1",
-    "GCA_062101075.1",
-    "GCA_062101076.1",
-    "GCA_062101091.1",
-    "GCA_062101092.1",
-    "GCA_062101093.1",
-    "GCA_062101094.1",
-    "GCA_062101097.1",
-    "GCA_062101098.1",
-    "GCA_062101587.1",
-    "GCA_062101588.1"
+    "GCA_062101933.1",
+    "GCA_062101934.1",
+    "GCA_062101935.1"
   ],
   "pending_records": [
     {
-      "accession": "GCA_000143535.5",
-      "species": "Botrytis cinerea B05.10",
-      "release_date": "2026-09-29",
-      "level": "Complete Genome"
-    },
-    {
-      "accession": "GCA_034641385.2",
-      "species": "Darevskia mixta",
+      "accession": "GCA_062101933.1",
+      "species": "Scincella tsinlingensis",
       "release_date": "2026-11-20",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_048593245.2",
-      "species": "Dasyurus maculatus",
-      "release_date": "2026-11-27",
+      "accession": "GCA_062101934.1",
+      "species": "Lyophyllum decastes",
+      "release_date": "2026-11-16",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_048593285.2",
-      "species": "Dasyurus maculatus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_058385245.2",
-      "species": "Conus crotchii",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062100938.1",
-      "species": "Carpophilus truncatus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062100949.1",
-      "species": "Aralia echinocaulis",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062100953.1",
-      "species": "Megabeleses liriodendrovorax",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101017.1",
-      "species": "Oxyopes licenti",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101023.1",
-      "species": "Hemidactylus mabouia",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101024.1",
-      "species": "Aristelliger praesignis",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101025.1",
-      "species": "Coleonyx brevis",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101026.1",
-      "species": "Pygopus nigriceps",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101027.1",
-      "species": "Nephrurus levis",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101028.1",
-      "species": "Correlophus sarasinorum",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101029.1",
-      "species": "Butyriboletus roseoflavus",
-      "release_date": "2026-11-27",
+      "accession": "GCA_062101935.1",
+      "species": "Sus scrofa domesticus",
+      "release_date": "2026-11-18",
       "level": "Complete Genome"
-    },
-    {
-      "accession": "GCA_062101030.1",
-      "species": "Butyriboletus roseoflavus",
-      "release_date": "2026-11-27",
-      "level": "Complete Genome"
-    },
-    {
-      "accession": "GCA_062101037.1",
-      "species": "Cavia porcellus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101040.1",
-      "species": "Cryptococcus neoformans",
-      "release_date": "2026-11-27",
-      "level": "Complete Genome"
-    },
-    {
-      "accession": "GCA_062101041.1",
-      "species": "Cryptococcus neoformans",
-      "release_date": "2026-11-27",
-      "level": "Complete Genome"
-    },
-    {
-      "accession": "GCA_062101042.1",
-      "species": "Cryptococcus neoformans",
-      "release_date": "2026-11-27",
-      "level": "Complete Genome"
-    },
-    {
-      "accession": "GCA_062101043.1",
-      "species": "Cryptococcus neoformans",
-      "release_date": "2026-11-27",
-      "level": "Complete Genome"
-    },
-    {
-      "accession": "GCA_062101044.1",
-      "species": "Lepidothrix coronata",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101045.1",
-      "species": "Lepidothrix coronata",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101046.1",
-      "species": "Manacus manacus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101047.1",
-      "species": "Manacus manacus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101052.1",
-      "species": "Phakopsora pachyrhizi",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101053.1",
-      "species": "Phakopsora pachyrhizi",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101061.1",
-      "species": "Epinephelus moara x Epinephelus tukula",
-      "release_date": "2026-11-27",
-      "level": "Complete Genome"
-    },
-    {
-      "accession": "GCA_062101062.1",
-      "species": "Epinephelus moara x Epinephelus tukula",
-      "release_date": "2026-11-27",
-      "level": "Complete Genome"
-    },
-    {
-      "accession": "GCA_062101063.1",
-      "species": "Phyllodactylus wirshingi",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101064.1",
-      "species": "Chenopodium hircinum",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101065.1",
-      "species": "Chenopodium hircinum",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101066.1",
-      "species": "Chenopodium quinoa",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101067.1",
-      "species": "Chenopodium berlandieri var. boscianum",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101068.1",
-      "species": "Epomophorus labiatus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101070.1",
-      "species": "Epomophorus labiatus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101075.1",
-      "species": "Bos taurus africanus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101076.1",
-      "species": "Bos taurus africanus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101091.1",
-      "species": "Perimyotis subflavus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101092.1",
-      "species": "Phyllops falcatus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101093.1",
-      "species": "Perimyotis subflavus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101094.1",
-      "species": "Phyllops falcatus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101097.1",
-      "species": "Dendrobates auratus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101098.1",
-      "species": "Dendrobates auratus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101587.1",
-      "species": "Anodorhynchus hyacinthinus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062101588.1",
-      "species": "Anodorhynchus hyacinthinus",
-      "release_date": "2026-11-27",
-      "level": "Chromosome"
     }
   ],
-  "previous_dashboard_assemblies": 19775
+  "previous_dashboard_assemblies": 19816
 }
