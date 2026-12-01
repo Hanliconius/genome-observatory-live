@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:58:26.880035+00:00",
+  "generated_at": "2026-12-01T22:36:54.581620+00:00",
   "metadata_schema_version": 2,
   "summary": {
     "week": {
@@ -60612,8 +60612,7 @@
         "assembly_uid": "38952091",
         "group": "Animals",
         "sequence_release_date": "2026-11-20",
-        "assembly_publication_date": "2026-11-28",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-11-28"
       },
       "group": "Animals",
       "accession": "GCA_062101933.1",
@@ -61568,8 +61567,7 @@
         "assembly_uid": "38954471",
         "group": "Animals",
         "sequence_release_date": "2026-11-18",
-        "assembly_publication_date": "2026-11-28",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-11-28"
       },
       "group": "Animals",
       "accession": "GCA_062101935.1",
@@ -63484,8 +63482,7 @@
         "assembly_uid": "38953301",
         "group": "Fungi",
         "sequence_release_date": "2026-11-16",
-        "assembly_publication_date": "2026-11-28",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-11-28"
       },
       "group": "Fungi",
       "accession": "GCA_062101934.1",
@@ -221964,7 +221961,6 @@
       "phylum": "Chordata",
       "kingdom": "Metazoa"
     },
-    "3591738": {},
     "190333": {
       "_source": "datasets_taxonomy_v1",
       "fallback_common_name": "yellow belle",
@@ -221974,8 +221970,6 @@
       "phylum": "Arthropoda",
       "kingdom": "Metazoa"
     },
-    "3570203": {},
-    "3267912": {},
     "1427750": {
       "_source": "datasets_taxonomy_v1",
       "fallback_common_name": "brittle stars",
@@ -222164,7 +222158,10 @@
       "family": "Didymosphaeriaceae",
       "phylum": "Ascomycota",
       "kingdom": "Fungi"
-    }
+    },
+    "3591738": {},
+    "3570203": {},
+    "3267912": {}
   },
   "assembly_sources": {
     "overlapping_or_superseded_rows_removed": 522,
@@ -222192,8 +222189,8 @@
     ],
     "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/01\"[GRLS]:\"2026/12/01\"[GRLS] OR \"2026/11/01\"[SRDT]:\"2026/12/01\"[SRDT] OR \"2026/11/01\"[UPDT]:\"2026/12/01\"[UPDT])",
     "matched_uids": 544,
-    "held_uids_rechecked": 3,
-    "generated_at": "2026-12-01T16:57:59.400968+00:00",
+    "held_uids_rechecked": 23,
+    "generated_at": "2026-12-01T22:36:42.243946+00:00",
     "datasets_rows": 19819,
     "assembly_index_rows": 544,
     "merged_assemblies": 19841,
@@ -222363,6 +222360,6 @@
         "level": "Complete Genome"
       }
     ],
-    "previous_dashboard_assemblies": 19819
+    "previous_dashboard_assemblies": 19841
   }
 }

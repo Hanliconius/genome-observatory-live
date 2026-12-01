@@ -24,8 +24,8 @@
   ],
   "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/01\"[GRLS]:\"2026/12/01\"[GRLS] OR \"2026/11/01\"[SRDT]:\"2026/12/01\"[SRDT] OR \"2026/11/01\"[UPDT]:\"2026/12/01\"[UPDT])",
   "matched_uids": 544,
-  "held_uids_rechecked": 3,
-  "generated_at": "2026-12-01T16:57:59.400968+00:00",
+  "held_uids_rechecked": 23,
+  "generated_at": "2026-12-01T22:36:42.243946+00:00",
   "datasets_rows": 19819,
   "assembly_index_rows": 544,
   "merged_assemblies": 19841,
@@ -195,5 +195,5 @@
       "level": "Complete Genome"
     }
   ],
-  "previous_dashboard_assemblies": 19819
+  "previous_dashboard_assemblies": 19841
 }
