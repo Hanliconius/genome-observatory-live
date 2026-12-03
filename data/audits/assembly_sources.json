@@ -1,10 +1,15 @@
 {
-  "overlapping_or_superseded_rows_removed": 535,
+  "overlapping_or_superseded_rows_removed": 541,
   "date_conflicts": [
     {
       "accession": "GCA_061535395.1",
       "index_date": "2026-09-22",
       "datasets_date": "2026-09-21"
+    },
+    {
+      "accession": "GCA_062067050.1",
+      "index_date": "2026-10-29",
+      "datasets_date": "2026-10-28"
     },
     {
       "accession": "GCA_965151615.1",
@@ -23,65 +28,31 @@
     }
   ],
   "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/03\"[GRLS]:\"2026/12/03\"[GRLS] OR \"2026/11/03\"[SRDT]:\"2026/12/03\"[SRDT] OR \"2026/11/03\"[UPDT]:\"2026/12/03\"[UPDT])",
-  "matched_uids": 542,
+  "matched_uids": 551,
   "held_uids_rechecked": 9,
-  "generated_at": "2026-12-03T03:47:43.129635+00:00",
-  "datasets_rows": 19841,
-  "assembly_index_rows": 542,
-  "merged_assemblies": 19848,
-  "unique_accession_stems": 19848,
+  "generated_at": "2026-12-03T15:55:33.987901+00:00",
+  "datasets_rows": 19846,
+  "assembly_index_rows": 551,
+  "merged_assemblies": 19856,
+  "unique_accession_stems": 19856,
   "pending_metadata_accessions": [
-    "GCA_023333635.2",
-    "GCA_023333645.2",
     "GCA_041296385.3",
-    "GCA_061613735.2",
-    "GCA_062034338.2",
-    "GCA_062103416.1",
-    "GCA_062103561.1",
     "GCA_062104430.1",
-    "GCA_062104478.1"
+    "GCA_062104478.1",
+    "GCA_062104578.1",
+    "GCA_062104602.1",
+    "GCA_062104603.1",
+    "GCA_062104627.1",
+    "GCA_062104752.1",
+    "GCA_062104754.1",
+    "GCA_062104759.1",
+    "GCA_062106030.1"
   ],
   "pending_records": [
-    {
-      "accession": "GCA_023333635.2",
-      "species": "Sceloporus occidentalis",
-      "release_date": "2026-11-30",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_023333645.2",
-      "species": "Sceloporus occidentalis",
-      "release_date": "2026-11-30",
-      "level": "Chromosome"
-    },
     {
       "accession": "GCA_041296385.3",
       "species": "Aphelocoma coerulescens",
       "release_date": "2026-10-21",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_061613735.2",
-      "species": "Aplodontia rufa pacifica",
-      "release_date": "2026-09-24",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062034338.2",
-      "species": "Oncorhynchus masou formosanus",
-      "release_date": "2026-10-12",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062103416.1",
-      "species": "Echinacea purpurea",
-      "release_date": "2026-11-30",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062103561.1",
-      "species": "Agapetes malipoensis",
-      "release_date": "2026-11-30",
       "level": "Chromosome"
     },
     {
@@ -94,6 +65,54 @@
       "accession": "GCA_062104478.1",
       "species": "Stiphodon ornatus",
       "release_date": "2026-11-25",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062104578.1",
+      "species": "Ficus carica",
+      "release_date": "2026-06-09",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062104602.1",
+      "species": "Chiloglottis trapeziformis",
+      "release_date": "2026-07-22",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062104603.1",
+      "species": "Chiloglottis trapeziformis",
+      "release_date": "2026-07-22",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062104627.1",
+      "species": "Tubifex tubifex",
+      "release_date": "2026-04-28",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062104752.1",
+      "species": "Isoetes baodongii",
+      "release_date": "2026-12-01",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062104754.1",
+      "species": "Pulsatrix perspicillata",
+      "release_date": "2026-12-01",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062104759.1",
+      "species": "Pulsatrix perspicillata",
+      "release_date": "2026-12-01",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062106030.1",
+      "species": "Triadica cochinchinensis",
+      "release_date": "2026-12-02",
       "level": "Chromosome"
     }
   ],
