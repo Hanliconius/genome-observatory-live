@@ -1,5 +1,5 @@
 {
-  "overlapping_or_superseded_rows_removed": 541,
+  "overlapping_or_superseded_rows_removed": 540,
   "date_conflicts": [
     {
       "accession": "GCA_061535395.1",
@@ -17,104 +17,29 @@
       "datasets_date": "2025-02-15"
     },
     {
-      "accession": "GCA_059928025.1",
-      "index_date": "2026-08-07",
-      "datasets_date": "2026-08-06"
-    },
-    {
       "accession": "GCA_059791555.1",
       "index_date": "2026-08-04",
       "datasets_date": "2026-08-03"
     }
   ],
-  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/03\"[GRLS]:\"2026/12/03\"[GRLS] OR \"2026/11/03\"[SRDT]:\"2026/12/03\"[SRDT] OR \"2026/11/03\"[UPDT]:\"2026/12/03\"[UPDT])",
-  "matched_uids": 551,
-  "held_uids_rechecked": 9,
-  "generated_at": "2026-12-03T15:55:33.987901+00:00",
-  "datasets_rows": 19846,
-  "assembly_index_rows": 551,
-  "merged_assemblies": 19856,
-  "unique_accession_stems": 19856,
+  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/04\"[GRLS]:\"2026/12/04\"[GRLS] OR \"2026/11/04\"[SRDT]:\"2026/12/04\"[SRDT] OR \"2026/11/04\"[UPDT]:\"2026/12/04\"[UPDT])",
+  "matched_uids": 541,
+  "held_uids_rechecked": 11,
+  "generated_at": "2026-12-04T05:12:49.320180+00:00",
+  "datasets_rows": 19856,
+  "assembly_index_rows": 541,
+  "merged_assemblies": 19857,
+  "unique_accession_stems": 19857,
   "pending_metadata_accessions": [
-    "GCA_041296385.3",
-    "GCA_062104430.1",
-    "GCA_062104478.1",
-    "GCA_062104578.1",
-    "GCA_062104602.1",
-    "GCA_062104603.1",
-    "GCA_062104627.1",
-    "GCA_062104752.1",
-    "GCA_062104754.1",
-    "GCA_062104759.1",
-    "GCA_062106030.1"
+    "GCA_062108206.1"
   ],
   "pending_records": [
     {
-      "accession": "GCA_041296385.3",
-      "species": "Aphelocoma coerulescens",
-      "release_date": "2026-10-21",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062104430.1",
-      "species": "Ricordea yuma",
-      "release_date": "2026-11-21",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062104478.1",
-      "species": "Stiphodon ornatus",
-      "release_date": "2026-11-25",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062104578.1",
-      "species": "Ficus carica",
-      "release_date": "2026-06-09",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062104602.1",
-      "species": "Chiloglottis trapeziformis",
-      "release_date": "2026-07-22",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062104603.1",
-      "species": "Chiloglottis trapeziformis",
-      "release_date": "2026-07-22",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062104627.1",
-      "species": "Tubifex tubifex",
-      "release_date": "2026-04-28",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062104752.1",
-      "species": "Isoetes baodongii",
-      "release_date": "2026-12-01",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062104754.1",
-      "species": "Pulsatrix perspicillata",
-      "release_date": "2026-12-01",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062104759.1",
-      "species": "Pulsatrix perspicillata",
-      "release_date": "2026-12-01",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062106030.1",
-      "species": "Triadica cochinchinensis",
-      "release_date": "2026-12-02",
+      "accession": "GCA_062108206.1",
+      "species": "Basilepta melanopus",
+      "release_date": "2026-12-03",
       "level": "Chromosome"
     }
   ],
-  "previous_dashboard_assemblies": 19848
+  "previous_dashboard_assemblies": 19856
 }
