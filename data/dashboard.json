@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-04T05:13:03.592670+00:00",
+  "generated_at": "2026-12-05T13:20:20.070453+00:00",
   "metadata_schema_version": 2,
   "summary": {
     "week": {
-      "assemblies": 22,
-      "species": 20,
-      "first_time_species": 20
+      "assemblies": 71,
+      "species": 57,
+      "first_time_species": 53
     },
     "year": {
-      "assemblies": 6433,
-      "species": 3923,
-      "first_time_species": 3323
+      "assemblies": 6462,
+      "species": 3946,
+      "first_time_species": 3344
     },
     "all": {
-      "assemblies": 19857,
-      "species": 11107,
-      "first_time_species": 11107
+      "assemblies": 19911,
+      "species": 11145,
+      "first_time_species": 11145
     }
   },
   "daily": [
@@ -56121,24 +56121,30 @@
     },
     {
       "date": "2026-12-01",
-      "assemblies": 3,
-      "species": 2,
-      "first_time_species": 2
+      "assemblies": 11,
+      "species": 8,
+      "first_time_species": 8
     },
     {
       "date": "2026-12-02",
-      "assemblies": 1,
-      "species": 1,
-      "first_time_species": 1
+      "assemblies": 15,
+      "species": 12,
+      "first_time_species": 10
     },
     {
       "date": "2026-12-03",
+      "assemblies": 32,
+      "species": 27,
+      "first_time_species": 23
+    },
+    {
+      "date": "2026-12-04",
       "assemblies": 1,
       "species": 1,
       "first_time_species": 1
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
@@ -56297,33 +56303,37 @@
     },
     {
       "year": "2026",
-      "assemblies": 6211,
-      "species": 4217,
-      "first_time_species": 3213
+      "assemblies": 6265,
+      "species": 4261,
+      "first_time_species": 3251
     }
   ],
   "groups_week": [
     {
       "group": "Animals",
-      "count": 14
+      "count": 58
     },
     {
       "group": "Plants",
-      "count": 6
+      "count": 11
     },
     {
       "group": "Fungi",
-      "count": 2
+      "count": 1
+    },
+    {
+      "group": "Other",
+      "count": 1
     }
   ],
   "groups_year": [
     {
       "group": "Animals",
-      "count": 4171
+      "count": 4198
     },
     {
       "group": "Plants",
-      "count": 1637
+      "count": 1639
     },
     {
       "group": "Fungi",
@@ -56337,19 +56347,19 @@
   "groups_all": [
     {
       "group": "Animals",
-      "count": 11386
+      "count": 11432
     },
     {
       "group": "Plants",
-      "count": 5487
+      "count": 5493
     },
     {
       "group": "Fungi",
-      "count": 2523
+      "count": 2524
     },
     {
       "group": "Other",
-      "count": 461
+      "count": 462
     }
   ],
   "milestones": [
@@ -56376,33 +56386,1031 @@
         "assembly_index"
       ],
       "metadata_pending": true,
-      "assembly_uid": "39590161",
+      "assembly_uid": "39722581",
       "group": "Animals",
-      "sequence_release_date": "2026-12-03",
-      "assembly_publication_date": "2026-12-03",
+      "sequence_release_date": "2026-12-04",
+      "assembly_publication_date": "2026-12-04",
       "biosample_enriched": true
     },
     "group": "Animals",
-    "accession": "GCA_062108206.1",
-    "organism_name": "Basilepta melanopus",
-    "common_name": "beetles",
-    "tax_id": 2488261,
-    "release_date": "2026-12-03",
+    "accession": "GCA_062109646.1",
+    "organism_name": "Oreochromis mossambicus",
+    "common_name": "Mozambique tilapia",
+    "tax_id": 8127,
+    "release_date": "2026-12-04",
     "assembly_level": "Chromosome",
-    "assembly_name": "ASM62108206v1",
-    "total_sequence_length": 829731118,
-    "chromosome_count": 16,
-    "genus": "Basilepta",
-    "family": "Chrysomelidae",
-    "phylum": "Arthropoda",
+    "assembly_name": "ASM62109646v1",
+    "total_sequence_length": 1080576722,
+    "chromosome_count": 22,
+    "genus": "Oreochromis",
+    "family": "Cichlidae",
+    "phylum": "Chordata",
     "image": {
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Basilepta_fulvipes_420184020.jpg/960px-Basilepta_fulvipes_420184020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Basilepta_fulvipes_420184020.jpg",
-      "credit": "Sus scrofa · CC BY 4.0",
-      "matched_name": "Basilepta"
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Oreochromis_mossambicus.JPG/960px-Oreochromis_mossambicus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Oreochromis_mossambicus.JPG",
+      "credit": "Greg Hume · CC BY-SA 3.0",
+      "matched_name": "Oreochromis mossambicus"
     }
   },
   "recent_assemblies": [
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39722581",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-04",
+        "assembly_publication_date": "2026-12-04",
+        "biosample_enriched": true
+      },
+      "group": "Animals",
+      "accession": "GCA_062109646.1",
+      "organism_name": "Oreochromis mossambicus",
+      "common_name": "Mozambique tilapia",
+      "tax_id": 8127,
+      "release_date": "2026-12-04",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62109646v1",
+      "total_sequence_length": 1080576722,
+      "chromosome_count": 22,
+      "genus": "Oreochromis",
+      "family": "Cichlidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Oreochromis_mossambicus.JPG/960px-Oreochromis_mossambicus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Oreochromis_mossambicus.JPG",
+        "credit": "Greg Hume · CC BY-SA 3.0",
+        "matched_name": "Oreochromis mossambicus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600091",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Plants",
+      "accession": "GCA_990209697.1",
+      "organism_name": "Myriophyllum alterniflorum",
+      "common_name": "eudicots",
+      "tax_id": 434553,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "drMyrAlte5.hap1.1",
+      "total_sequence_length": 191244968,
+      "chromosome_count": 7,
+      "genus": "Myriophyllum",
+      "family": "Haloragaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Myriophyllum_alterniflorum.jpg/960px-Myriophyllum_alterniflorum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Myriophyllum_alterniflorum.jpg",
+        "credit": "Jan Kops, Herman Christiaan van Hall · Public domain",
+        "matched_name": "Myriophyllum alterniflorum"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600241",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209696.1",
+      "organism_name": "Numenius phaeopus",
+      "common_name": "birds",
+      "tax_id": 161676,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bNumPha1.hap1.1",
+      "total_sequence_length": 1342720647,
+      "chromosome_count": 46,
+      "genus": "Numenius",
+      "family": "Scolopacidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Whimbrel_Numenius_phaeopus.jpg/960px-Whimbrel_Numenius_phaeopus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Whimbrel_Numenius_phaeopus.jpg",
+        "credit": "Andreas Trepte · CC BY-SA 2.5",
+        "matched_name": "Numenius phaeopus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600201",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209693.1",
+      "organism_name": "Dorytomus dejeani",
+      "common_name": "beetles",
+      "tax_id": 877994,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "icDorDeje2.hap1.1",
+      "total_sequence_length": 1288691276,
+      "chromosome_count": 12,
+      "genus": "Dorytomus",
+      "family": "Erirhinidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dorytomus_longimanus_20060401_070_part.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Dorytomus_longimanus_20060401_070_part.jpg",
+        "credit": "Georg Slickers · CC BY-SA 4.0",
+        "matched_name": "Dorytomus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600051",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Plants",
+      "accession": "GCA_990209683.1",
+      "organism_name": "Salix myrsinites",
+      "common_name": "eudicots",
+      "tax_id": 470276,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ddSalMyri8.hap1.1",
+      "total_sequence_length": 358423121,
+      "chromosome_count": 19,
+      "genus": "Salix",
+      "family": "Salicaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Salix_myrsinites_Kiiminki%2C_Finland_25.06.2013.jpg/960px-Salix_myrsinites_Kiiminki%2C_Finland_25.06.2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Salix_myrsinites_Kiiminki,_Finland_25.06.2013.jpg",
+        "credit": "Matti Virtala · CC0",
+        "matched_name": "Salix myrsinites"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600221",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209680.1",
+      "organism_name": "Pseudovadonia livida",
+      "common_name": "beetles",
+      "tax_id": 1553687,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "icPseLivi4.1",
+      "total_sequence_length": 2039058796,
+      "chromosome_count": 10,
+      "genus": "Pseudovadonia",
+      "family": "Cerambycidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Pseudovadonia_livida_Fabricius%2C_1776_%283806963957%29.jpg/960px-Pseudovadonia_livida_Fabricius%2C_1776_%283806963957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pseudovadonia_livida_Fabricius,_1776_(3806963957).jpg",
+        "credit": "Udo Schmidt from Deutschland · CC BY-SA 2.0",
+        "matched_name": "Pseudovadonia livida"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600391",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209670.1",
+      "organism_name": "Diodora graeca",
+      "common_name": "gastropods",
+      "tax_id": 120387,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "xgDioGrae1.1",
+      "total_sequence_length": 1603997699,
+      "chromosome_count": 16,
+      "genus": "Diodora",
+      "family": "Fissurellidae",
+      "phylum": "Mollusca",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Diodora_graeca_01.jpg/960px-Diodora_graeca_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Diodora_graeca_01.jpg",
+        "credit": "H. Zell · CC BY-SA 4.0",
+        "matched_name": "Diodora graeca"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600331",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209668.1",
+      "organism_name": "Delomerista mandibularis",
+      "common_name": "wasps, ants & bees",
+      "tax_id": 144302,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "iyDelMand1.hap1.1",
+      "total_sequence_length": 845202630,
+      "chromosome_count": 18,
+      "genus": "Delomerista",
+      "family": "Ichneumonidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/IC_Ichneumonini.jpg/960px-IC_Ichneumonini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:IC_Ichneumonini.jpg",
+        "credit": "IronChris · CC BY-SA 3.0",
+        "matched_name": "Ichneumonidae"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600291",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209667.1",
+      "organism_name": "Depressaria depressana",
+      "common_name": "moths & butterflies",
+      "tax_id": 470869,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilDepDepr1.hap1.1",
+      "total_sequence_length": 384422392,
+      "chromosome_count": 31,
+      "genus": "Depressaria",
+      "family": "Depressariidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Depressaria_depressana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Depressaria_depressana.JPG",
+        "credit": "Stainton · Public domain",
+        "matched_name": "Depressaria depressana"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600371",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209666.1",
+      "organism_name": "Brachionycha nubeculosa",
+      "common_name": "moths & butterflies",
+      "tax_id": 753159,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilBraNube1.hap1.1",
+      "total_sequence_length": 778661155,
+      "chromosome_count": 32,
+      "genus": "Brachionycha",
+      "family": "Noctuidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Brachionycha_nubeculosa01.jpg/960px-Brachionycha_nubeculosa01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Brachionycha_nubeculosa01.jpg",
+        "credit": "CC BY-SA 3.0",
+        "matched_name": "Brachionycha nubeculosa"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600351",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209665.1",
+      "organism_name": "Tatianaerhynchites aequatus",
+      "common_name": "beetles",
+      "tax_id": 1342243,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "icTatAequ2.1",
+      "total_sequence_length": 1033359914,
+      "chromosome_count": 11,
+      "genus": "Tatianaerhynchites",
+      "family": "Attelabidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Caenorhinus_aequatus_bl.jpg/960px-Caenorhinus_aequatus_bl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Caenorhinus_aequatus_bl.jpg",
+        "credit": "Siga · CC BY-SA 3.0",
+        "matched_name": "Tatianaerhynchites aequatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600321",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209661.1",
+      "organism_name": "Libellula quadrimaculata",
+      "common_name": "dragonflies & damselflies",
+      "tax_id": 70395,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ioLibQuad1.hap1.1",
+      "total_sequence_length": 1221428771,
+      "chromosome_count": 13,
+      "genus": "Libellula",
+      "family": "Libellulidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Four-spotted_chaser_dragonfly_%28Libellula_quadrimaculata%29_male.jpg/960px-Four-spotted_chaser_dragonfly_%28Libellula_quadrimaculata%29_male.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Four-spotted_chaser_dragonfly_(Libellula_quadrimaculata)_male.jpg",
+        "credit": "Charles J. Sharp · CC BY-SA 4.0",
+        "matched_name": "Libellula quadrimaculata"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600311",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209660.1",
+      "organism_name": "Chionodes tragicella",
+      "common_name": "moths & butterflies",
+      "tax_id": 1660602,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilChiTrag1.hap1.1",
+      "total_sequence_length": 1228270421,
+      "chromosome_count": 30,
+      "genus": "Chionodes",
+      "family": "Gelechiidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Chionodes_tragicella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chionodes_tragicella.jpg",
+        "credit": "Marko Mutanen, University of Oulu · Public domain",
+        "matched_name": "Chionodes tragicella"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600261",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209658.1",
+      "organism_name": "Argyroploce lediana",
+      "common_name": "moths & butterflies",
+      "tax_id": 2461437,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilArgLedi1.hap2.1",
+      "total_sequence_length": 889182432,
+      "chromosome_count": 27,
+      "genus": "Argyroploce",
+      "family": "Tortricidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Argyroploce_lediana_%2848128005387%29.jpg/960px-Argyroploce_lediana_%2848128005387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Argyroploce_lediana_(48128005387).jpg",
+        "credit": "Ilia Ustyantsev from Russia · CC BY-SA 2.0",
+        "matched_name": "Argyroploce lediana"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600271",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209655.1",
+      "organism_name": "Oxydromus flexuosus",
+      "common_name": "segmented worms",
+      "tax_id": 115846,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "wpOphFlex1.1 alternate haplotype",
+      "total_sequence_length": 2155634102,
+      "chromosome_count": 13,
+      "genus": "Oxydromus",
+      "family": "Hesionidae",
+      "phylum": "Annelida",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ophiodromus_flexuosus.JPG/960px-Ophiodromus_flexuosus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ophiodromus_flexuosus.JPG",
+        "credit": "Viola-OdorataNL · CC BY-SA 4.0",
+        "matched_name": "Oxydromus flexuosus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600251",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209654.1",
+      "organism_name": "Elachista adscitella",
+      "common_name": "moths & butterflies",
+      "tax_id": 315911,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilElaAdsc2.hap1.1",
+      "total_sequence_length": 356050278,
+      "chromosome_count": 29,
+      "genus": "Elachista",
+      "family": "Elachistidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elachista_adscitella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Elachista_adscitella.JPG",
+        "credit": "Stainton · Public domain",
+        "matched_name": "Elachista adscitella"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600171",
+        "group": "Fungi",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Fungi",
+      "accession": "GCA_990209650.1",
+      "organism_name": "Lactarius subumbonatus",
+      "common_name": "basidiomycete fungi",
+      "tax_id": 391654,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "gfLacSubu1.hap1.1",
+      "total_sequence_length": 50346125,
+      "chromosome_count": 11,
+      "genus": "Lactarius",
+      "family": "Russulaceae",
+      "phylum": "Basidiomycota",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lactarius_subumbonatus_41576.jpg/960px-Lactarius_subumbonatus_41576.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lactarius_subumbonatus_41576.jpg",
+        "credit": "Gerhard Koller (Gerhard) · CC BY-SA 3.0",
+        "matched_name": "Lactarius subumbonatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600141",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209646.1",
+      "organism_name": "Teleiodes saltuum",
+      "common_name": "moths & butterflies",
+      "tax_id": 1101164,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilTelSalt1.hap1.1",
+      "total_sequence_length": 632237598,
+      "chromosome_count": 35,
+      "genus": "Teleiodes",
+      "family": "Gelechiidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Teleiodes_saltuum.jpg/960px-Teleiodes_saltuum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Teleiodes_saltuum.jpg",
+        "credit": "Donald Hobern · CC BY 2.0",
+        "matched_name": "Teleiodes saltuum"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600161",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209603.1",
+      "organism_name": "Parupeneus multifasciatus",
+      "common_name": "manybar goatfish",
+      "tax_id": 626244,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Parupeneus multifasciatus_haplotype_1_assembly",
+      "total_sequence_length": 679090220,
+      "chromosome_count": 22,
+      "genus": "Parupeneus",
+      "family": "Mullidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Chivo_bandeado_%28Parupeneus_multifasciatus%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_103.jpg/960px-Chivo_bandeado_%28Parupeneus_multifasciatus%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chivo_bandeado_(Parupeneus_multifasciatus),_Anilao,_Filipinas,_2023-08-24,_DD_103.jpg",
+        "credit": "Diego Delso · CC BY-SA 4.0",
+        "matched_name": "Parupeneus multifasciatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600121",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209601.1",
+      "organism_name": "Omegophora cyanopunctata",
+      "common_name": "ray-finned fishes",
+      "tax_id": 1220769,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Omegophora cyanopunctata_haplotype_2_assembly",
+      "total_sequence_length": 493298283,
+      "chromosome_count": 29,
+      "genus": "Omegophora",
+      "family": "Tetraodontidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Omegophora_cyanopunctata_Bluespotted_toadfish_P1031307.JPG/960px-Omegophora_cyanopunctata_Bluespotted_toadfish_P1031307.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Omegophora_cyanopunctata_Bluespotted_toadfish_P1031307.JPG",
+        "credit": "Peter Southwood · CC BY-SA 3.0",
+        "matched_name": "Omegophora cyanopunctata"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600381",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209595.1",
+      "organism_name": "Parupeneus multifasciatus",
+      "common_name": "manybar goatfish",
+      "tax_id": 626244,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Parupeneus multifasciatus_haplotype_2_assembly",
+      "total_sequence_length": 678631776,
+      "chromosome_count": 22,
+      "genus": "Parupeneus",
+      "family": "Mullidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Chivo_bandeado_%28Parupeneus_multifasciatus%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_103.jpg/960px-Chivo_bandeado_%28Parupeneus_multifasciatus%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Chivo_bandeado_(Parupeneus_multifasciatus),_Anilao,_Filipinas,_2023-08-24,_DD_103.jpg",
+        "credit": "Diego Delso · CC BY-SA 4.0",
+        "matched_name": "Parupeneus multifasciatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600361",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209593.1",
+      "organism_name": "Omegophora cyanopunctata",
+      "common_name": "ray-finned fishes",
+      "tax_id": 1220769,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Omegophora cyanopunctata_haplotype_1_assembly",
+      "total_sequence_length": 541806717,
+      "chromosome_count": 32,
+      "genus": "Omegophora",
+      "family": "Tetraodontidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Omegophora_cyanopunctata_Bluespotted_toadfish_P1031307.JPG/960px-Omegophora_cyanopunctata_Bluespotted_toadfish_P1031307.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Omegophora_cyanopunctata_Bluespotted_toadfish_P1031307.JPG",
+        "credit": "Peter Southwood · CC BY-SA 3.0",
+        "matched_name": "Omegophora cyanopunctata"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599861",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209588.1",
+      "organism_name": "Posidonichthys hutchinsi",
+      "common_name": "ray-finned fishes",
+      "tax_id": 2740778,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Posidonichthys hutchinsi_haplotype_1_assembly",
+      "total_sequence_length": 612590959,
+      "chromosome_count": 23,
+      "genus": "Posidonichthys",
+      "family": "Gobiesocidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/PosidonichthyshutchinsiHolotype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PosidonichthyshutchinsiHolotype.jpg",
+        "credit": "Mark Allen / Australian Museum · CC BY 3.0",
+        "matched_name": "Posidonichthys hutchinsi"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599841",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209585.1",
+      "organism_name": "Meiacanthus atrodorsalis",
+      "common_name": "forktail blenny",
+      "tax_id": 1405650,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Meiacanthus atrodorsalis_haplotype_2_assembly",
+      "total_sequence_length": 629191487,
+      "chromosome_count": 21,
+      "genus": "Meiacanthus",
+      "family": "Blenniidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Meiacanthus_atrodorsalis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meiacanthus_atrodorsalis.jpg",
+        "credit": "Public domain",
+        "matched_name": "Meiacanthus atrodorsalis"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599751",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209582.1",
+      "organism_name": "Posidonichthys hutchinsi",
+      "common_name": "ray-finned fishes",
+      "tax_id": 2740778,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Posidonichthys hutchinsi_haplotype_2_assembly",
+      "total_sequence_length": 601792510,
+      "chromosome_count": 23,
+      "genus": "Posidonichthys",
+      "family": "Gobiesocidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/PosidonichthyshutchinsiHolotype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PosidonichthyshutchinsiHolotype.jpg",
+        "credit": "Mark Allen / Australian Museum · CC BY 3.0",
+        "matched_name": "Posidonichthys hutchinsi"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599781",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209581.1",
+      "organism_name": "Meiacanthus atrodorsalis",
+      "common_name": "forktail blenny",
+      "tax_id": 1405650,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Meiacanthus atrodorsalis_haplotype_1_assembly",
+      "total_sequence_length": 627495054,
+      "chromosome_count": 21,
+      "genus": "Meiacanthus",
+      "family": "Blenniidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Meiacanthus_atrodorsalis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Meiacanthus_atrodorsalis.jpg",
+        "credit": "Public domain",
+        "matched_name": "Meiacanthus atrodorsalis"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39634231",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03",
+        "biosample_enriched": true
+      },
+      "group": "Plants",
+      "accession": "GCA_062108310.1",
+      "organism_name": "Tilia mandshurica",
+      "common_name": "eudicots",
+      "tax_id": 210368,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62108310v1",
+      "total_sequence_length": 906492788,
+      "chromosome_count": 41,
+      "genus": "Tilia",
+      "family": "Malvaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Dong_bei_mu_ben_zhi_wu_tu_zhi_%281955%29_%2820371660273%29_Tilia_manshurica_Rupr._et_Max._%28cropped%29.png/960px-Dong_bei_mu_ben_zhi_wu_tu_zhi_%281955%29_%2820371660273%29_Tilia_manshurica_Rupr._et_Max._%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Dong_bei_mu_ben_zhi_wu_tu_zhi_(1955)_(20371660273)_Tilia_manshurica_Rupr._et_Max._(cropped).png",
+        "credit": "liu shen e · No restrictions",
+        "matched_name": "Tilia mandshurica"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39637661",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03",
+        "biosample_enriched": true
+      },
+      "group": "Plants",
+      "accession": "GCA_062108309.1",
+      "organism_name": "Tilia mandshurica",
+      "common_name": "eudicots",
+      "tax_id": 210368,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62108309v1",
+      "total_sequence_length": 927001535,
+      "chromosome_count": 41,
+      "genus": "Tilia",
+      "family": "Malvaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Dong_bei_mu_ben_zhi_wu_tu_zhi_%281955%29_%2820371660273%29_Tilia_manshurica_Rupr._et_Max._%28cropped%29.png/960px-Dong_bei_mu_ben_zhi_wu_tu_zhi_%281955%29_%2820371660273%29_Tilia_manshurica_Rupr._et_Max._%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Dong_bei_mu_ben_zhi_wu_tu_zhi_(1955)_(20371660273)_Tilia_manshurica_Rupr._et_Max._(cropped).png",
+        "credit": "liu shen e · No restrictions",
+        "matched_name": "Tilia mandshurica"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39634661",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03",
+        "biosample_enriched": true
+      },
+      "group": "Animals",
+      "accession": "GCA_062108304.1",
+      "organism_name": "Sminthopsis murina",
+      "common_name": "narrow-footed marsupial mouse",
+      "tax_id": 32560,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "LTU_mSmiMur1",
+      "total_sequence_length": 3300502846,
+      "chromosome_count": 7,
+      "genus": "Sminthopsis",
+      "family": "Dasyuridae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sminthopsis_murina_454087375.jpg/960px-Sminthopsis_murina_454087375.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sminthopsis_murina_454087375.jpg",
+        "credit": "Max Tibby · CC0",
+        "matched_name": "Sminthopsis murina"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39633811",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03",
+        "biosample_enriched": true
+      },
+      "group": "Animals",
+      "accession": "GCA_062108293.1",
+      "organism_name": "Ningaui ridei",
+      "common_name": "Wongai ningaui",
+      "tax_id": 32553,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "UConn_mNinRid1",
+      "total_sequence_length": 3002958650,
+      "chromosome_count": 7,
+      "genus": "Ningaui",
+      "family": "Dasyuridae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ningaui_ridei.PNG/960px-Ningaui_ridei.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Ningaui_ridei.PNG",
+        "credit": "Enlil Ninlil2 · Public domain",
+        "matched_name": "Ningaui ridei"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39605641",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_062108292.1",
+      "organism_name": "Hemidactylus mabouia",
+      "common_name": "lizards & snakes",
+      "tax_id": 51756,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62108292v1",
+      "total_sequence_length": 1885596382,
+      "chromosome_count": 21,
+      "genus": "Hemidactylus",
+      "family": "Gekkonidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hemidactylus_mabouia_%28Dominica%29.jpg/960px-Hemidactylus_mabouia_%28Dominica%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Hemidactylus_mabouia_(Dominica).jpg",
+        "credit": "Hans Hillewaert · CC BY-SA 4.0",
+        "matched_name": "Hemidactylus mabouia"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600411",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-03",
+        "assembly_publication_date": "2026-12-03",
+        "biosample_enriched": true
+      },
+      "group": "Animals",
+      "accession": "GCA_062108291.1",
+      "organism_name": "Mus musculus",
+      "common_name": "house mouse",
+      "tax_id": 10090,
+      "release_date": "2026-12-03",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62108291v1",
+      "total_sequence_length": 2887505399,
+      "chromosome_count": 21,
+      "genus": "Mus",
+      "family": "Muridae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_%28Mus_musculus%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg/960px-%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_%28Mus_musculus%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_(Mus_musculus),_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg",
+        "credit": "Dion Art · CC BY-SA 4.0",
+        "matched_name": "Mus musculus"
+      }
+    },
     {
       "source_provenance": {
         "sources": [
@@ -56438,6 +57446,440 @@
     {
       "source_provenance": {
         "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600081",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Plants",
+      "accession": "GCA_990209689.1",
+      "organism_name": "Salix myrsinites",
+      "common_name": "eudicots",
+      "tax_id": 470276,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ddSalMyri8.hap9.1",
+      "total_sequence_length": 287109936,
+      "chromosome_count": 19,
+      "genus": "Salix",
+      "family": "Salicaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Salix_myrsinites_Kiiminki%2C_Finland_25.06.2013.jpg/960px-Salix_myrsinites_Kiiminki%2C_Finland_25.06.2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Salix_myrsinites_Kiiminki,_Finland_25.06.2013.jpg",
+        "credit": "Matti Virtala · CC0",
+        "matched_name": "Salix myrsinites"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600031",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Plants",
+      "accession": "GCA_990209682.1",
+      "organism_name": "Salix myrsinites",
+      "common_name": "eudicots",
+      "tax_id": 470276,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ddSalMyri8.hap10.1",
+      "total_sequence_length": 274375650,
+      "chromosome_count": 19,
+      "genus": "Salix",
+      "family": "Salicaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Salix_myrsinites_Kiiminki%2C_Finland_25.06.2013.jpg/960px-Salix_myrsinites_Kiiminki%2C_Finland_25.06.2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Salix_myrsinites_Kiiminki,_Finland_25.06.2013.jpg",
+        "credit": "Matti Virtala · CC0",
+        "matched_name": "Salix myrsinites"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600281",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209662.1",
+      "organism_name": "Sitotroga cerealella",
+      "common_name": "moths & butterflies",
+      "tax_id": 347735,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilSitCere13.hap1.1",
+      "total_sequence_length": 340629709,
+      "chromosome_count": 31,
+      "genus": "Sitotroga",
+      "family": "Gelechiidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sitotroga_cerealella_1435095.jpg/960px-Sitotroga_cerealella_1435095.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sitotroga_cerealella_1435095.jpg",
+        "credit": "Clemson University - USDA Cooperative Extension Slide Series, Bugwood.org · CC BY 3.0 us",
+        "matched_name": "Sitotroga cerealella"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600191",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209653.1",
+      "organism_name": "Acleris quercinana",
+      "common_name": "moths & butterflies",
+      "tax_id": 2560876,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilAclQuer1.hap1.1",
+      "total_sequence_length": 426020593,
+      "chromosome_count": 31,
+      "genus": "Acleris",
+      "family": "Tortricidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Acleris_quercinana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Acleris_quercinana.jpg",
+        "credit": "Marko Mutanen, University of Oulu · Public domain",
+        "matched_name": "Acleris quercinana"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600021",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209578.1",
+      "organism_name": "Sufflamen fraenatum",
+      "common_name": "masked triggerfish",
+      "tax_id": 181478,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Sufflamen fraenatum_haplotype_1_assembly",
+      "total_sequence_length": 602887601,
+      "chromosome_count": 23,
+      "genus": "Sufflamen",
+      "family": "Balistidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sufflamen_fraenatum_fishbase.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sufflamen_fraenatum_fishbase.jpg",
+        "credit": "Randall, J.E. · CC BY-SA 3.0",
+        "matched_name": "Sufflamen fraenatum"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600061",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209576.1",
+      "organism_name": "Pseudocheilinus evanidus",
+      "common_name": "striated wrasse",
+      "tax_id": 586857,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Pseudocheilinus evanidus_haplotype_1_assembly",
+      "total_sequence_length": 1140312442,
+      "chromosome_count": 20,
+      "genus": "Pseudocheilinus",
+      "family": "Labridae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Pseudocheilinus_evanidus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pseudocheilinus_evanidus.jpg",
+        "credit": "Jeffrey T. Williams · Copyrighted free use",
+        "matched_name": "Pseudocheilinus evanidus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600041",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209573.1",
+      "organism_name": "Pseudanthias pleurotaenia",
+      "common_name": "square-spot fairy basslet",
+      "tax_id": 428427,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Pseudanthias pleurotaenia_haplotype_1_assembly",
+      "total_sequence_length": 838939875,
+      "chromosome_count": 24,
+      "genus": "Pseudanthias",
+      "family": "Anthiadidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Pseudanthias_pleurotaenia.jpg/960px-Pseudanthias_pleurotaenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pseudanthias_pleurotaenia.jpg",
+        "credit": "Jenny (JennyHuang) from Taipei · CC BY 2.0",
+        "matched_name": "Pseudanthias pleurotaenia"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599921",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209571.1",
+      "organism_name": "Epinephelides armatus",
+      "common_name": "ray-finned fishes",
+      "tax_id": 3362779,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Epinephelides armatus_haplotype_1_assembly",
+      "total_sequence_length": 695431846,
+      "chromosome_count": 24,
+      "genus": "Epinephelides",
+      "family": "Serranidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Epinephelides_armatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Epinephelides_armatus.jpg",
+        "credit": "Rick Stuart-Smith · CC BY 3.0",
+        "matched_name": "Epinephelides armatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599941",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209570.1",
+      "organism_name": "Sufflamen fraenatum",
+      "common_name": "masked triggerfish",
+      "tax_id": 181478,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Sufflamen fraenatum_haplotype_2_assembly",
+      "total_sequence_length": 587516129,
+      "chromosome_count": 23,
+      "genus": "Sufflamen",
+      "family": "Balistidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sufflamen_fraenatum_fishbase.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sufflamen_fraenatum_fishbase.jpg",
+        "credit": "Randall, J.E. · CC BY-SA 3.0",
+        "matched_name": "Sufflamen fraenatum"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599801",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209565.1",
+      "organism_name": "Chaetodon kleinii",
+      "common_name": "sunburst butterflyfish",
+      "tax_id": 109691,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Chaetodon kleinii_haplotype_1_assembly",
+      "total_sequence_length": 636684495,
+      "chromosome_count": 24,
+      "genus": "Chaetodon",
+      "family": "Chaetodontidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Pez_mariposa_de_Klein_%28Chaetodon_kleinii%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_92.jpg/960px-Pez_mariposa_de_Klein_%28Chaetodon_kleinii%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_92.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pez_mariposa_de_Klein_(Chaetodon_kleinii),_Anilao,_Filipinas,_2023-08-24,_DD_92.jpg",
+        "credit": "Diego Delso · CC BY-SA 4.0",
+        "matched_name": "Chaetodon kleinii"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599851",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209563.1",
+      "organism_name": "Chaetodon kleinii",
+      "common_name": "sunburst butterflyfish",
+      "tax_id": 109691,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Chaetodon kleinii_haplotype_2_assembly",
+      "total_sequence_length": 640347670,
+      "chromosome_count": 24,
+      "genus": "Chaetodon",
+      "family": "Chaetodontidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Pez_mariposa_de_Klein_%28Chaetodon_kleinii%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_92.jpg/960px-Pez_mariposa_de_Klein_%28Chaetodon_kleinii%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_92.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pez_mariposa_de_Klein_(Chaetodon_kleinii),_Anilao,_Filipinas,_2023-08-24,_DD_92.jpg",
+        "credit": "Diego Delso · CC BY-SA 4.0",
+        "matched_name": "Chaetodon kleinii"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599871",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209560.1",
+      "organism_name": "Portunidae sp. A-SFTIZT1VQ",
+      "common_name": "crustaceans",
+      "tax_id": 3900768,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "qmPorSpea1.1",
+      "total_sequence_length": 1784180838,
+      "chromosome_count": 36,
+      "genus": null,
+      "family": "Portunidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Liocarcinus_depurator.jpg/960px-Liocarcinus_depurator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Liocarcinus_depurator.jpg",
+        "credit": "Hans Hillewaert · CC BY-SA 4.0",
+        "matched_name": "Portunidae"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599701",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209544.1",
+      "organism_name": "Erophylla bombifrons",
+      "common_name": "bats",
+      "tax_id": 290569,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "mEroBom1.1.hap2",
+      "total_sequence_length": 2076775437,
+      "chromosome_count": 16,
+      "genus": "Erophylla",
+      "family": "Phyllostomidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Erophylla_bombifrons_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Erophylla_bombifrons_map.png",
+        "credit": "Felineora · CC BY-SA 3.0",
+        "matched_name": "Erophylla bombifrons"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599681",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-02",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209543.1",
+      "organism_name": "Craseonycteris thonglongyai",
+      "common_name": "hog-nosed bat",
+      "tax_id": 208972,
+      "release_date": "2026-12-02",
+      "assembly_level": "Chromosome",
+      "assembly_name": "mCraTho2.1.hap2",
+      "total_sequence_length": 2142480895,
+      "chromosome_count": 13,
+      "genus": "Craseonycteris",
+      "family": "Craseonycteridae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Kitti%27s_hog-nosed_bat_Stuffed_specimen.jpg/960px-Kitti%27s_hog-nosed_bat_Stuffed_specimen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Kitti%27s_hog-nosed_bat_Stuffed_specimen.jpg",
+        "credit": "Momotarou2012 · CC BY-SA 3.0",
+        "matched_name": "Craseonycteris thonglongyai"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
           "assembly_index",
           "datasets"
         ],
@@ -56445,8 +57887,7 @@
         "assembly_uid": "39422201",
         "group": "Plants",
         "sequence_release_date": "2026-12-02",
-        "assembly_publication_date": "2026-12-02",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-02"
       },
       "group": "Plants",
       "accession": "GCA_062106030.1",
@@ -56466,6 +57907,254 @@
         "page_url": "https://commons.wikimedia.org/wiki/File:Triadica_sebifera2.jpg",
         "credit": "KENPEI · CC BY-SA 3.0",
         "matched_name": "Triadica"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599821",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-01",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209580.1",
+      "organism_name": "Saloptia powelli",
+      "common_name": "ray-finned fishes",
+      "tax_id": 327835,
+      "release_date": "2026-12-01",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Saloptia powelli_haplotype_2_assembly",
+      "total_sequence_length": 951330864,
+      "chromosome_count": 25,
+      "genus": "Saloptia",
+      "family": "Serranidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/PlectropomusPowelliBobby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlectropomusPowelliBobby.jpg",
+        "credit": "Bobby / WEB fish picture book (https://zukan.com/fish/leaf12440). · CC BY 3.0",
+        "matched_name": "Saloptia powelli"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600071",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-01",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209579.1",
+      "organism_name": "Saloptia powelli",
+      "common_name": "ray-finned fishes",
+      "tax_id": 327835,
+      "release_date": "2026-12-01",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Saloptia powelli_haplotype_1_assembly",
+      "total_sequence_length": 964931154,
+      "chromosome_count": 24,
+      "genus": "Saloptia",
+      "family": "Serranidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/PlectropomusPowelliBobby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PlectropomusPowelliBobby.jpg",
+        "credit": "Bobby / WEB fish picture book (https://zukan.com/fish/leaf12440). · CC BY 3.0",
+        "matched_name": "Saloptia powelli"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600111",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-01",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209577.1",
+      "organism_name": "Stethojulis bandanensis",
+      "common_name": "red shoulder wrasse",
+      "tax_id": 241348,
+      "release_date": "2026-12-01",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Stethojulis bandanensis_haplotype_1_assembly",
+      "total_sequence_length": 780334027,
+      "chromosome_count": 26,
+      "genus": "Stethojulis",
+      "family": "Labridae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Stethojulis_bandanensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Stethojulis_bandanensis.jpg",
+        "credit": "Unknown authorUnknown author · Public domain",
+        "matched_name": "Stethojulis bandanensis"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600011",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-01",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209575.1",
+      "organism_name": "Sheardichthys radiatus",
+      "common_name": "ray-finned fishes",
+      "tax_id": 2986119,
+      "release_date": "2026-12-01",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Siphonognathus radiatus_haplotype_2_assembly",
+      "total_sequence_length": 598319042,
+      "chromosome_count": 25,
+      "genus": "Sheardichthys",
+      "family": "Odacidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Odax_pullus_%28Greenbone%29.jpg/960px-Odax_pullus_%28Greenbone%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Odax_pullus_(Greenbone).jpg",
+        "credit": "Public domain",
+        "matched_name": "Odacidae"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599911",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-01",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209572.1",
+      "organism_name": "Epinephelides armatus",
+      "common_name": "ray-finned fishes",
+      "tax_id": 3362779,
+      "release_date": "2026-12-01",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Epinephelides armatus_haplotype_2_assembly",
+      "total_sequence_length": 692744619,
+      "chromosome_count": 24,
+      "genus": "Epinephelides",
+      "family": "Serranidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Epinephelides_armatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Epinephelides_armatus.jpg",
+        "credit": "Rick Stuart-Smith · CC BY 3.0",
+        "matched_name": "Epinephelides armatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599831",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-01",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209564.1",
+      "organism_name": "Sheardichthys radiatus",
+      "common_name": "ray-finned fishes",
+      "tax_id": 2986119,
+      "release_date": "2026-12-01",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Siphonognathus radiatus_haplotype_1_assembly",
+      "total_sequence_length": 598945517,
+      "chromosome_count": 24,
+      "genus": "Sheardichthys",
+      "family": "Odacidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Odax_pullus_%28Greenbone%29.jpg/960px-Odax_pullus_%28Greenbone%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Odax_pullus_(Greenbone).jpg",
+        "credit": "Public domain",
+        "matched_name": "Odacidae"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39599991",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-01",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Animals",
+      "accession": "GCA_990209559.1",
+      "organism_name": "Spanioplon cf. armaturum A-PLQDMDF5E",
+      "common_name": "sponges",
+      "tax_id": 3900671,
+      "release_date": "2026-12-01",
+      "assembly_level": "Chromosome",
+      "assembly_name": "odSpaSpea1.1",
+      "total_sequence_length": 108985480,
+      "chromosome_count": 18,
+      "genus": "Spanioplon",
+      "family": "Hymedesmiidae",
+      "phylum": "Porifera",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Phorbas_tenacior.jpg/960px-Phorbas_tenacior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Phorbas_tenacior.jpg",
+        "credit": "This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below. You are free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow the terms of the licenses. Could you be kind enough to leave me a message on this page to inform me about your use of this picture. · CC BY-SA 3.0",
+        "matched_name": "Hymedesmiidae"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "39600001",
+        "group": "Other",
+        "sequence_release_date": "2026-12-01",
+        "assembly_publication_date": "2026-12-03"
+      },
+      "group": "Other",
+      "accession": "GCA_990209558.1",
+      "organism_name": "Plocamium sp. A-FBNYN49U2",
+      "common_name": "red algae",
+      "tax_id": 3900875,
+      "release_date": "2026-12-01",
+      "assembly_level": "Chromosome",
+      "assembly_name": "urPloSpea1.1",
+      "total_sequence_length": 391745450,
+      "chromosome_count": 36,
+      "genus": "Plocamium",
+      "family": "Plocamiaceae",
+      "phylum": "Rhodophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Plocamium_corallorhiza.jpg/960px-Plocamium_corallorhiza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Plocamium_corallorhiza.jpg",
+        "credit": "Derek Keats from Johannesburg, South Africa · CC BY-SA 2.0",
+        "matched_name": "Plocamium"
       }
     },
     {
@@ -58905,8 +60594,7 @@
         "assembly_uid": "39312101",
         "group": "Animals",
         "sequence_release_date": "2026-11-25",
-        "assembly_publication_date": "2026-12-01",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-01"
       },
       "group": "Animals",
       "accession": "GCA_062104478.1",
@@ -60560,8 +62248,7 @@
         "assembly_uid": "39310091",
         "group": "Animals",
         "sequence_release_date": "2026-11-21",
-        "assembly_publication_date": "2026-12-01",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-01"
       },
       "group": "Animals",
       "accession": "GCA_062104430.1",
@@ -66047,15 +67734,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37518371",
-        "group": "Plants",
-        "sequence_release_date": "2026-11-04",
-        "assembly_publication_date": "2026-11-04"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_062075716.1",
@@ -66079,15 +67762,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37518381",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-04",
-        "assembly_publication_date": "2026-11-04"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062075715.1",
@@ -66111,15 +67790,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37516741",
-        "group": "Plants",
-        "sequence_release_date": "2026-11-04",
-        "assembly_publication_date": "2026-11-04"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_062075714.1",
@@ -66143,15 +67818,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37515381",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-04",
-        "assembly_publication_date": "2026-11-04"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062075713.1",
@@ -66175,15 +67846,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37515701",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-04",
-        "assembly_publication_date": "2026-11-04"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062075710.1",
@@ -66207,15 +67874,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37516421",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-04",
-        "assembly_publication_date": "2026-11-04"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062075705.1",
@@ -66239,15 +67902,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37517081",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-04",
-        "assembly_publication_date": "2026-11-04"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_051622115.2",
@@ -67935,15 +69594,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37524081",
-        "group": "Plants",
-        "sequence_release_date": "2026-11-03",
-        "assembly_publication_date": "2026-11-04"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_990133622.1",
@@ -75757,8 +77412,7 @@
         "assembly_uid": "39312981",
         "group": "Animals",
         "sequence_release_date": "2026-10-21",
-        "assembly_publication_date": "2026-12-01",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-01"
       },
       "group": "Animals",
       "accession": "GCA_041296385.3",
@@ -88866,15 +90520,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "36013991",
-        "group": "Animals",
-        "sequence_release_date": "2026-09-22",
-        "assembly_publication_date": "2026-09-22"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_061535395.1",
@@ -117488,8 +119138,7 @@
         "assembly_uid": "39318061",
         "group": "Plants",
         "sequence_release_date": "2026-07-22",
-        "assembly_publication_date": "2026-12-01",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-01"
       },
       "group": "Plants",
       "accession": "GCA_062104603.1",
@@ -117512,8 +119161,7 @@
         "assembly_uid": "39318011",
         "group": "Plants",
         "sequence_release_date": "2026-07-22",
-        "assembly_publication_date": "2026-12-01",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-01"
       },
       "group": "Plants",
       "accession": "GCA_062104602.1",
@@ -133590,8 +135238,7 @@
         "assembly_uid": "39316831",
         "group": "Plants",
         "sequence_release_date": "2026-06-09",
-        "assembly_publication_date": "2026-12-01",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-01"
       },
       "group": "Plants",
       "accession": "GCA_062104578.1",
@@ -142495,8 +144142,7 @@
         "assembly_uid": "39319111",
         "group": "Animals",
         "sequence_release_date": "2026-04-28",
-        "assembly_publication_date": "2026-12-01",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-01"
       },
       "group": "Animals",
       "accession": "GCA_062104627.1",
@@ -190656,15 +192302,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "30855401",
-        "group": "Plants",
-        "sequence_release_date": "2025-12-23",
-        "assembly_publication_date": "2025-12-23"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_002870075.5",
@@ -194191,224 +195833,39 @@
       "assembly_name": "T2T-Sscrofa",
       "total_sequence_length": 2688404542,
       "chromosome_count": 20
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_977109175.1",
-      "organism_name": "Micromonas commoda",
-      "common_name": null,
-      "tax_id": 296587,
-      "release_date": "2025-11-29",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ucMicComm1.1",
-      "total_sequence_length": 21307136,
-      "chromosome_count": 17
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977071325.1",
-      "organism_name": "Chaunax flavomaculatus",
-      "common_name": null,
-      "tax_id": 2999897,
-      "release_date": "2025-11-29",
-      "assembly_level": "Chromosome",
-      "assembly_name": "fChaFls1.1",
-      "total_sequence_length": 673263498,
-      "chromosome_count": 24
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977071315.1",
-      "organism_name": "Pseudoterpna rectistrigaria",
-      "common_name": null,
-      "tax_id": 3229210,
-      "release_date": "2025-11-29",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ilPseRect3_hap2",
-      "total_sequence_length": 315585091,
-      "chromosome_count": 30
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977071135.1",
-      "organism_name": "Lissoclinum perforatum",
-      "common_name": null,
-      "tax_id": 1774210,
-      "release_date": "2025-11-29",
-      "assembly_level": "Chromosome",
-      "assembly_name": "kaLisPerf1.1",
-      "total_sequence_length": 382982703,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977071125.1",
-      "organism_name": "Linckia guildingi",
-      "common_name": null,
-      "tax_id": 109184,
-      "release_date": "2025-11-29",
-      "assembly_level": "Chromosome",
-      "assembly_name": "eaLinGuil1.1",
-      "total_sequence_length": 578550905,
-      "chromosome_count": 22
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977071105.1",
-      "organism_name": "Cnephasia incertana",
-      "common_name": null,
-      "tax_id": 1869587,
-      "release_date": "2025-11-29",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ilCneInce1.hap1.1",
-      "total_sequence_length": 389090165,
-      "chromosome_count": 30
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_977071035.1",
-      "organism_name": "Potentilla anglica",
-      "common_name": null,
-      "tax_id": 660070,
-      "release_date": "2025-11-29",
-      "assembly_level": "Chromosome",
-      "assembly_name": "drPotAngl1.hap1.1",
-      "total_sequence_length": 1198772828,
-      "chromosome_count": 28
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977071015.1",
-      "organism_name": "Phratora vitellinae",
-      "common_name": null,
-      "tax_id": 153785,
-      "release_date": "2025-11-29",
-      "assembly_level": "Chromosome",
-      "assembly_name": "icPhrVite1.1",
-      "total_sequence_length": 565066841,
-      "chromosome_count": 17
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977071005.1",
-      "organism_name": "Acupalpus dubius",
-      "common_name": null,
-      "tax_id": 346686,
-      "release_date": "2025-11-29",
-      "assembly_level": "Chromosome",
-      "assembly_name": "icAcuDubi2.1",
-      "total_sequence_length": 656065276,
-      "chromosome_count": 20
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977070995.1",
-      "organism_name": "Boletina plana",
-      "common_name": null,
-      "tax_id": 608661,
-      "release_date": "2025-11-29",
-      "assembly_level": "Chromosome",
-      "assembly_name": "idBolPlan1.hap1.1",
-      "total_sequence_length": 527428755,
-      "chromosome_count": 6
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977011885.1",
-      "organism_name": "Anthophora rogenhoferi",
-      "common_name": null,
-      "tax_id": 597850,
-      "release_date": "2025-11-29",
-      "assembly_level": "Chromosome",
-      "assembly_name": "iyAntRoge3.1",
-      "total_sequence_length": 441476508,
-      "chromosome_count": 17
     }
   ],
   "annotations": {
     "in_progress": [
       {
+        "species": "Phorcus turbinatus",
+        "status": "Automated processing in progress",
+        "freeze_date": "2026-12-04",
+        "assembly": "xgPhoTurb1.1"
+      },
+      {
         "species": "Crotalus viridis",
         "status": "In sequence databases On the FTP",
         "freeze_date": "2026-11-27",
         "assembly": "UTA_croVir_4.1 (GCF_059756665.1)"
+      },
+      {
+        "species": "Osmia cornuta",
+        "status": "Automated processing in progress",
+        "freeze_date": "2026-12-04",
+        "assembly": "LIB_Ocor1"
+      },
+      {
+        "species": "Anthophora plumipes",
+        "status": "Automated processing in progress",
+        "freeze_date": "2026-12-04",
+        "assembly": "iyAntPlum1.2"
+      },
+      {
+        "species": "Nageia nagi",
+        "status": "Automated processing in progress",
+        "freeze_date": "2026-12-04",
+        "assembly": "ASM5008498v1"
       },
       {
         "species": "Nomascus leucogenys",
@@ -194417,43 +195874,39 @@
         "assembly": "ASM4011311v1 (GCF_040113115.1)"
       },
       {
-        "species": "Cairina moschata",
+        "species": "Rawlinsonia verreauxii alpina",
         "status": "Automated processing in progress",
-        "freeze_date": "2026-12-02",
-        "assembly": "ASM4831997v1"
-      },
-      {
-        "species": "Wollemia nobilis",
-        "status": "In sequence databases On the FTP",
-        "freeze_date": "2026-11-19",
-        "assembly": "Wnob1.0 (GCF_028583015.1)"
+        "freeze_date": "2026-12-04",
+        "assembly": "Melb_Lvalp"
       },
       {
         "species": "Crocodylus siamensis",
         "status": "In sequence databases On the FTP",
         "freeze_date": "2026-11-19",
         "assembly": "Csi_T2T_1.0 (GCF_062067050.1)"
+      }
+    ],
+    "recent_completed": [
+      {
+        "species": "Wollemia nobilis",
+        "release_date": "2026-12-01",
+        "assembly": "Wnob1.0 (GCF_028583015.1)"
       },
       {
         "species": "Andrena haemorrhoa",
-        "status": "In sequence databases On the FTP",
-        "freeze_date": "2026-11-30",
+        "release_date": "2026-12-01",
         "assembly": "iyAndHaem1.1 (GCF_910592295.1)"
       },
       {
         "species": "Deroceras laeve",
-        "status": "In sequence databases On the FTP",
-        "freeze_date": "2026-11-25",
+        "release_date": "2026-11-27",
         "assembly": "ASM5140357v1 (GCF_051403575.1)"
       },
       {
         "species": "Cyprinus carpio",
-        "status": "In sequence databases On the FTP",
-        "freeze_date": "2026-11-20",
+        "release_date": "2026-11-27",
         "assembly": "ASM5088196v1 (GCF_050881965.1)"
-      }
-    ],
-    "recent_completed": [
+      },
       {
         "species": "Sinotaia quadrata",
         "release_date": "2026-11-24",
@@ -194648,11 +196101,6 @@
         "species": "Canis aureus",
         "release_date": "2026-10-26",
         "assembly": "VMU_Caureus_v.1.1 (GCF_053574225.2)"
-      },
-      {
-        "species": "Colias philodice",
-        "release_date": "2026-10-23",
-        "assembly": "ilColPhil1 Martin Lab GWU primary (GCF_061535455.1)"
       }
     ]
   },
@@ -200081,6 +201529,10 @@
     "Pulsatrix perspicillata": "2026-12-01",
     "Triadica cochinchinensis": "2026-12-02",
     "Basilepta melanopus": "2026-12-03",
+    "Ningaui ridei": "2026-12-03",
+    "Sminthopsis murina": "2026-12-03",
+    "Tilia mandshurica": "2026-12-03",
+    "Oreochromis mossambicus": "2026-12-04",
     "Plasmodium chabaudi chabaudi": "2016-11-23",
     "Plasmodium berghei ANKA": "2019-06-14",
     "Plasmodium yoelii": "2014-08-27",
@@ -205763,7 +207215,41 @@
     "Galega orientalis": "2026-11-29",
     "Perapion curtirostre": "2026-11-29",
     "Diura bicaudata": "2026-11-29",
-    "Kalmusia sp. CIRM-BRFM3558": "2026-11-28"
+    "Kalmusia sp. CIRM-BRFM3558": "2026-11-28",
+    "Craseonycteris thonglongyai": "2026-12-02",
+    "Erophylla bombifrons": "2026-12-02",
+    "Plocamium sp. A-FBNYN49U2": "2026-12-01",
+    "Spanioplon cf. armaturum A-PLQDMDF5E": "2026-12-01",
+    "Portunidae sp. A-SFTIZT1VQ": "2026-12-02",
+    "Chaetodon kleinii": "2026-12-02",
+    "Sheardichthys radiatus": "2026-12-01",
+    "Sufflamen fraenatum": "2026-12-02",
+    "Epinephelides armatus": "2026-12-01",
+    "Pseudanthias pleurotaenia": "2026-12-02",
+    "Pseudocheilinus evanidus": "2026-12-02",
+    "Stethojulis bandanensis": "2026-12-01",
+    "Saloptia powelli": "2026-12-01",
+    "Meiacanthus atrodorsalis": "2026-12-03",
+    "Posidonichthys hutchinsi": "2026-12-03",
+    "Omegophora cyanopunctata": "2026-12-03",
+    "Parupeneus multifasciatus": "2026-12-03",
+    "Teleiodes saltuum": "2026-12-03",
+    "Lactarius subumbonatus": "2026-12-03",
+    "Acleris quercinana": "2026-12-02",
+    "Elachista adscitella": "2026-12-03",
+    "Oxydromus flexuosus": "2026-12-03",
+    "Argyroploce lediana": "2026-12-03",
+    "Chionodes tragicella": "2026-12-03",
+    "Libellula quadrimaculata": "2026-12-03",
+    "Tatianaerhynchites aequatus": "2026-12-03",
+    "Brachionycha nubeculosa": "2026-12-03",
+    "Depressaria depressana": "2026-12-03",
+    "Delomerista mandibularis": "2026-12-03",
+    "Diodora graeca": "2026-12-03",
+    "Pseudovadonia livida": "2026-12-03",
+    "Salix myrsinites": "2026-12-02",
+    "Dorytomus dejeani": "2026-12-03",
+    "Numenius phaeopus": "2026-12-03"
   },
   "image_cache": {
     "[Emmonsia] soli": {
@@ -211484,6 +212970,252 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Basilepta_fulvipes_420184020.jpg",
       "credit": "Sus scrofa · CC BY 4.0",
       "matched_name": "Basilepta"
+    },
+    "Mus musculus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_%28Mus_musculus%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg/960px-%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_%28Mus_musculus%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_(Mus_musculus),_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg",
+      "credit": "Dion Art · CC BY-SA 4.0",
+      "matched_name": "Mus musculus"
+    },
+    "Ningaui ridei": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ningaui_ridei.PNG/960px-Ningaui_ridei.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ningaui_ridei.PNG",
+      "credit": "Enlil Ninlil2 · Public domain",
+      "matched_name": "Ningaui ridei"
+    },
+    "Sminthopsis murina": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sminthopsis_murina_454087375.jpg/960px-Sminthopsis_murina_454087375.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sminthopsis_murina_454087375.jpg",
+      "credit": "Max Tibby · CC0",
+      "matched_name": "Sminthopsis murina"
+    },
+    "Tilia mandshurica": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Dong_bei_mu_ben_zhi_wu_tu_zhi_%281955%29_%2820371660273%29_Tilia_manshurica_Rupr._et_Max._%28cropped%29.png/960px-Dong_bei_mu_ben_zhi_wu_tu_zhi_%281955%29_%2820371660273%29_Tilia_manshurica_Rupr._et_Max._%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Dong_bei_mu_ben_zhi_wu_tu_zhi_(1955)_(20371660273)_Tilia_manshurica_Rupr._et_Max._(cropped).png",
+      "credit": "liu shen e · No restrictions",
+      "matched_name": "Tilia mandshurica"
+    },
+    "Oreochromis mossambicus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Oreochromis_mossambicus.JPG/960px-Oreochromis_mossambicus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Oreochromis_mossambicus.JPG",
+      "credit": "Greg Hume · CC BY-SA 3.0",
+      "matched_name": "Oreochromis mossambicus"
+    },
+    "Craseonycteris thonglongyai": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Kitti%27s_hog-nosed_bat_Stuffed_specimen.jpg/960px-Kitti%27s_hog-nosed_bat_Stuffed_specimen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kitti%27s_hog-nosed_bat_Stuffed_specimen.jpg",
+      "credit": "Momotarou2012 · CC BY-SA 3.0",
+      "matched_name": "Craseonycteris thonglongyai"
+    },
+    "Erophylla bombifrons": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Erophylla_bombifrons_map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Erophylla_bombifrons_map.png",
+      "credit": "Felineora · CC BY-SA 3.0",
+      "matched_name": "Erophylla bombifrons"
+    },
+    "Plocamium sp. A-FBNYN49U2": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Plocamium_corallorhiza.jpg/960px-Plocamium_corallorhiza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Plocamium_corallorhiza.jpg",
+      "credit": "Derek Keats from Johannesburg, South Africa · CC BY-SA 2.0",
+      "matched_name": "Plocamium"
+    },
+    "Spanioplon cf. armaturum A-PLQDMDF5E": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Phorbas_tenacior.jpg/960px-Phorbas_tenacior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Phorbas_tenacior.jpg",
+      "credit": "This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below. You are free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow the terms of the licenses. Could you be kind enough to leave me a message on this page to inform me about your use of this picture. · CC BY-SA 3.0",
+      "matched_name": "Hymedesmiidae"
+    },
+    "Portunidae sp. A-SFTIZT1VQ": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Liocarcinus_depurator.jpg/960px-Liocarcinus_depurator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Liocarcinus_depurator.jpg",
+      "credit": "Hans Hillewaert · CC BY-SA 4.0",
+      "matched_name": "Portunidae"
+    },
+    "Chaetodon kleinii": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Pez_mariposa_de_Klein_%28Chaetodon_kleinii%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_92.jpg/960px-Pez_mariposa_de_Klein_%28Chaetodon_kleinii%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_92.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pez_mariposa_de_Klein_(Chaetodon_kleinii),_Anilao,_Filipinas,_2023-08-24,_DD_92.jpg",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "matched_name": "Chaetodon kleinii"
+    },
+    "Sheardichthys radiatus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Odax_pullus_%28Greenbone%29.jpg/960px-Odax_pullus_%28Greenbone%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Odax_pullus_(Greenbone).jpg",
+      "credit": "Public domain",
+      "matched_name": "Odacidae"
+    },
+    "Sufflamen fraenatum": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sufflamen_fraenatum_fishbase.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sufflamen_fraenatum_fishbase.jpg",
+      "credit": "Randall, J.E. · CC BY-SA 3.0",
+      "matched_name": "Sufflamen fraenatum"
+    },
+    "Epinephelides armatus": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Epinephelides_armatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Epinephelides_armatus.jpg",
+      "credit": "Rick Stuart-Smith · CC BY 3.0",
+      "matched_name": "Epinephelides armatus"
+    },
+    "Pseudanthias pleurotaenia": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Pseudanthias_pleurotaenia.jpg/960px-Pseudanthias_pleurotaenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pseudanthias_pleurotaenia.jpg",
+      "credit": "Jenny (JennyHuang) from Taipei · CC BY 2.0",
+      "matched_name": "Pseudanthias pleurotaenia"
+    },
+    "Pseudocheilinus evanidus": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Pseudocheilinus_evanidus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pseudocheilinus_evanidus.jpg",
+      "credit": "Jeffrey T. Williams · Copyrighted free use",
+      "matched_name": "Pseudocheilinus evanidus"
+    },
+    "Stethojulis bandanensis": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Stethojulis_bandanensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Stethojulis_bandanensis.jpg",
+      "credit": "Unknown authorUnknown author · Public domain",
+      "matched_name": "Stethojulis bandanensis"
+    },
+    "Saloptia powelli": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/PlectropomusPowelliBobby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:PlectropomusPowelliBobby.jpg",
+      "credit": "Bobby / WEB fish picture book (https://zukan.com/fish/leaf12440). · CC BY 3.0",
+      "matched_name": "Saloptia powelli"
+    },
+    "Meiacanthus atrodorsalis": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Meiacanthus_atrodorsalis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Meiacanthus_atrodorsalis.jpg",
+      "credit": "Public domain",
+      "matched_name": "Meiacanthus atrodorsalis"
+    },
+    "Posidonichthys hutchinsi": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/PosidonichthyshutchinsiHolotype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:PosidonichthyshutchinsiHolotype.jpg",
+      "credit": "Mark Allen / Australian Museum · CC BY 3.0",
+      "matched_name": "Posidonichthys hutchinsi"
+    },
+    "Omegophora cyanopunctata": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Omegophora_cyanopunctata_Bluespotted_toadfish_P1031307.JPG/960px-Omegophora_cyanopunctata_Bluespotted_toadfish_P1031307.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Omegophora_cyanopunctata_Bluespotted_toadfish_P1031307.JPG",
+      "credit": "Peter Southwood · CC BY-SA 3.0",
+      "matched_name": "Omegophora cyanopunctata"
+    },
+    "Parupeneus multifasciatus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Chivo_bandeado_%28Parupeneus_multifasciatus%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_103.jpg/960px-Chivo_bandeado_%28Parupeneus_multifasciatus%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chivo_bandeado_(Parupeneus_multifasciatus),_Anilao,_Filipinas,_2023-08-24,_DD_103.jpg",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "matched_name": "Parupeneus multifasciatus"
+    },
+    "Teleiodes saltuum": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Teleiodes_saltuum.jpg/960px-Teleiodes_saltuum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Teleiodes_saltuum.jpg",
+      "credit": "Donald Hobern · CC BY 2.0",
+      "matched_name": "Teleiodes saltuum"
+    },
+    "Lactarius subumbonatus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lactarius_subumbonatus_41576.jpg/960px-Lactarius_subumbonatus_41576.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Lactarius_subumbonatus_41576.jpg",
+      "credit": "Gerhard Koller (Gerhard) · CC BY-SA 3.0",
+      "matched_name": "Lactarius subumbonatus"
+    },
+    "Acleris quercinana": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Acleris_quercinana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Acleris_quercinana.jpg",
+      "credit": "Marko Mutanen, University of Oulu · Public domain",
+      "matched_name": "Acleris quercinana"
+    },
+    "Elachista adscitella": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elachista_adscitella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Elachista_adscitella.JPG",
+      "credit": "Stainton · Public domain",
+      "matched_name": "Elachista adscitella"
+    },
+    "Oxydromus flexuosus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ophiodromus_flexuosus.JPG/960px-Ophiodromus_flexuosus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ophiodromus_flexuosus.JPG",
+      "credit": "Viola-OdorataNL · CC BY-SA 4.0",
+      "matched_name": "Oxydromus flexuosus"
+    },
+    "Argyroploce lediana": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Argyroploce_lediana_%2848128005387%29.jpg/960px-Argyroploce_lediana_%2848128005387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Argyroploce_lediana_(48128005387).jpg",
+      "credit": "Ilia Ustyantsev from Russia · CC BY-SA 2.0",
+      "matched_name": "Argyroploce lediana"
+    },
+    "Chionodes tragicella": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Chionodes_tragicella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chionodes_tragicella.jpg",
+      "credit": "Marko Mutanen, University of Oulu · Public domain",
+      "matched_name": "Chionodes tragicella"
+    },
+    "Libellula quadrimaculata": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Four-spotted_chaser_dragonfly_%28Libellula_quadrimaculata%29_male.jpg/960px-Four-spotted_chaser_dragonfly_%28Libellula_quadrimaculata%29_male.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Four-spotted_chaser_dragonfly_(Libellula_quadrimaculata)_male.jpg",
+      "credit": "Charles J. Sharp · CC BY-SA 4.0",
+      "matched_name": "Libellula quadrimaculata"
+    },
+    "Sitotroga cerealella": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sitotroga_cerealella_1435095.jpg/960px-Sitotroga_cerealella_1435095.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sitotroga_cerealella_1435095.jpg",
+      "credit": "Clemson University - USDA Cooperative Extension Slide Series, Bugwood.org · CC BY 3.0 us",
+      "matched_name": "Sitotroga cerealella"
+    },
+    "Tatianaerhynchites aequatus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Caenorhinus_aequatus_bl.jpg/960px-Caenorhinus_aequatus_bl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Caenorhinus_aequatus_bl.jpg",
+      "credit": "Siga · CC BY-SA 3.0",
+      "matched_name": "Tatianaerhynchites aequatus"
+    },
+    "Brachionycha nubeculosa": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Brachionycha_nubeculosa01.jpg/960px-Brachionycha_nubeculosa01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Brachionycha_nubeculosa01.jpg",
+      "credit": "CC BY-SA 3.0",
+      "matched_name": "Brachionycha nubeculosa"
+    },
+    "Depressaria depressana": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Depressaria_depressana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Depressaria_depressana.JPG",
+      "credit": "Stainton · Public domain",
+      "matched_name": "Depressaria depressana"
+    },
+    "Delomerista mandibularis": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/IC_Ichneumonini.jpg/960px-IC_Ichneumonini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:IC_Ichneumonini.jpg",
+      "credit": "IronChris · CC BY-SA 3.0",
+      "matched_name": "Ichneumonidae"
+    },
+    "Diodora graeca": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Diodora_graeca_01.jpg/960px-Diodora_graeca_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Diodora_graeca_01.jpg",
+      "credit": "H. Zell · CC BY-SA 4.0",
+      "matched_name": "Diodora graeca"
+    },
+    "Pseudovadonia livida": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Pseudovadonia_livida_Fabricius%2C_1776_%283806963957%29.jpg/960px-Pseudovadonia_livida_Fabricius%2C_1776_%283806963957%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pseudovadonia_livida_Fabricius,_1776_(3806963957).jpg",
+      "credit": "Udo Schmidt from Deutschland · CC BY-SA 2.0",
+      "matched_name": "Pseudovadonia livida"
+    },
+    "Salix myrsinites": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Salix_myrsinites_Kiiminki%2C_Finland_25.06.2013.jpg/960px-Salix_myrsinites_Kiiminki%2C_Finland_25.06.2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Salix_myrsinites_Kiiminki,_Finland_25.06.2013.jpg",
+      "credit": "Matti Virtala · CC0",
+      "matched_name": "Salix myrsinites"
+    },
+    "Dorytomus dejeani": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dorytomus_longimanus_20060401_070_part.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Dorytomus_longimanus_20060401_070_part.jpg",
+      "credit": "Georg Slickers · CC BY-SA 4.0",
+      "matched_name": "Dorytomus"
+    },
+    "Numenius phaeopus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Whimbrel_Numenius_phaeopus.jpg/960px-Whimbrel_Numenius_phaeopus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Whimbrel_Numenius_phaeopus.jpg",
+      "credit": "Andreas Trepte · CC BY-SA 2.5",
+      "matched_name": "Numenius phaeopus"
+    },
+    "Myriophyllum alterniflorum": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Myriophyllum_alterniflorum.jpg/960px-Myriophyllum_alterniflorum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Myriophyllum_alterniflorum.jpg",
+      "credit": "Jan Kops, Herman Christiaan van Hall · Public domain",
+      "matched_name": "Myriophyllum alterniflorum"
     }
   },
   "taxonomy_cache": {
@@ -221923,7 +223655,6 @@
       "phylum": "Streptophyta",
       "kingdom": "Viridiplantae"
     },
-    "3591738": {},
     "2488261": {
       "_source": "datasets_taxonomy_v1",
       "fallback_common_name": "beetles",
@@ -221933,17 +223664,380 @@
       "phylum": "Arthropoda",
       "kingdom": "Metazoa"
     },
+    "3591738": {},
+    "10090": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "house mouse",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Mus",
+      "family": "Muridae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "32553": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "Wongai ningaui",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Ningaui",
+      "family": "Dasyuridae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "32560": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "narrow-footed marsupial mouse",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Sminthopsis",
+      "family": "Dasyuridae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "210368": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Tilia",
+      "family": "Malvaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "8127": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "Mozambique tilapia",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Oreochromis",
+      "family": "Cichlidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
     "3570203": {},
-    "3267912": {}
+    "3267912": {},
+    "208972": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "hog-nosed bat",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Craseonycteris",
+      "family": "Craseonycteridae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "290569": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "bats",
+      "fallback_common_name_source": "group_name",
+      "genus": "Erophylla",
+      "family": "Phyllostomidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "3900875": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "red algae",
+      "fallback_common_name_source": "group_name",
+      "genus": "Plocamium",
+      "family": "Plocamiaceae",
+      "phylum": "Rhodophyta"
+    },
+    "3900671": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "sponges",
+      "fallback_common_name_source": "group_name",
+      "genus": "Spanioplon",
+      "family": "Hymedesmiidae",
+      "phylum": "Porifera",
+      "kingdom": "Metazoa"
+    },
+    "3900768": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "crustaceans",
+      "fallback_common_name_source": "group_name",
+      "family": "Portunidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "109691": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "sunburst butterflyfish",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Chaetodon",
+      "family": "Chaetodontidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "2986119": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "ray-finned fishes",
+      "fallback_common_name_source": "group_name",
+      "genus": "Sheardichthys",
+      "family": "Odacidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "181478": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "masked triggerfish",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Sufflamen",
+      "family": "Balistidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "3362779": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "ray-finned fishes",
+      "fallback_common_name_source": "group_name",
+      "genus": "Epinephelides",
+      "family": "Serranidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "428427": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "square-spot fairy basslet",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Pseudanthias",
+      "family": "Anthiadidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "586857": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "striated wrasse",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Pseudocheilinus",
+      "family": "Labridae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "241348": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "red shoulder wrasse",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Stethojulis",
+      "family": "Labridae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "327835": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "ray-finned fishes",
+      "fallback_common_name_source": "group_name",
+      "genus": "Saloptia",
+      "family": "Serranidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "1405650": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "forktail blenny",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Meiacanthus",
+      "family": "Blenniidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "2740778": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "ray-finned fishes",
+      "fallback_common_name_source": "group_name",
+      "genus": "Posidonichthys",
+      "family": "Gobiesocidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "1220769": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "ray-finned fishes",
+      "fallback_common_name_source": "group_name",
+      "genus": "Omegophora",
+      "family": "Tetraodontidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "626244": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "manybar goatfish",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Parupeneus",
+      "family": "Mullidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "1101164": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Teleiodes",
+      "family": "Gelechiidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "391654": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "basidiomycete fungi",
+      "fallback_common_name_source": "group_name",
+      "genus": "Lactarius",
+      "family": "Russulaceae",
+      "phylum": "Basidiomycota",
+      "kingdom": "Fungi"
+    },
+    "2560876": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Acleris",
+      "family": "Tortricidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "315911": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Elachista",
+      "family": "Elachistidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "115846": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "segmented worms",
+      "fallback_common_name_source": "group_name",
+      "genus": "Oxydromus",
+      "family": "Hesionidae",
+      "phylum": "Annelida",
+      "kingdom": "Metazoa"
+    },
+    "2461437": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Argyroploce",
+      "family": "Tortricidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "1660602": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Chionodes",
+      "family": "Gelechiidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "70395": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "dragonflies & damselflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Libellula",
+      "family": "Libellulidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "347735": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Sitotroga",
+      "family": "Gelechiidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "1342243": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "beetles",
+      "fallback_common_name_source": "group_name",
+      "genus": "Tatianaerhynchites",
+      "family": "Attelabidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "753159": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Brachionycha",
+      "family": "Noctuidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "470869": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Depressaria",
+      "family": "Depressariidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "144302": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "wasps, ants & bees",
+      "fallback_common_name_source": "group_name",
+      "genus": "Delomerista",
+      "family": "Ichneumonidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "120387": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "gastropods",
+      "fallback_common_name_source": "group_name",
+      "genus": "Diodora",
+      "family": "Fissurellidae",
+      "phylum": "Mollusca",
+      "kingdom": "Metazoa"
+    },
+    "1553687": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "beetles",
+      "fallback_common_name_source": "group_name",
+      "genus": "Pseudovadonia",
+      "family": "Cerambycidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "470276": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Salix",
+      "family": "Salicaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "877994": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "beetles",
+      "fallback_common_name_source": "group_name",
+      "genus": "Dorytomus",
+      "family": "Erirhinidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "161676": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "birds",
+      "fallback_common_name_source": "group_name",
+      "genus": "Numenius",
+      "family": "Scolopacidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "434553": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Myriophyllum",
+      "family": "Haloragaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    }
   },
   "assembly_sources": {
-    "overlapping_or_superseded_rows_removed": 540,
+    "overlapping_or_superseded_rows_removed": 530,
     "date_conflicts": [
-      {
-        "accession": "GCA_061535395.1",
-        "index_date": "2026-09-22",
-        "datasets_date": "2026-09-21"
-      },
       {
         "accession": "GCA_062067050.1",
         "index_date": "2026-10-29",
@@ -221960,16 +224054,70 @@
         "datasets_date": "2026-08-03"
       }
     ],
-    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/04\"[GRLS]:\"2026/12/04\"[GRLS] OR \"2026/11/04\"[SRDT]:\"2026/12/04\"[SRDT] OR \"2026/11/04\"[UPDT]:\"2026/12/04\"[UPDT])",
-    "matched_uids": 541,
-    "held_uids_rechecked": 11,
-    "generated_at": "2026-12-04T05:12:49.320180+00:00",
+    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/05\"[GRLS]:\"2026/12/05\"[GRLS] OR \"2026/11/05\"[SRDT]:\"2026/12/05\"[SRDT] OR \"2026/11/05\"[UPDT]:\"2026/12/05\"[UPDT])",
+    "matched_uids": 585,
+    "held_uids_rechecked": 1,
+    "generated_at": "2026-12-05T13:19:22.093694+00:00",
     "datasets_rows": 19856,
-    "assembly_index_rows": 541,
-    "merged_assemblies": 19857,
-    "unique_accession_stems": 19857,
+    "assembly_index_rows": 585,
+    "merged_assemblies": 19911,
+    "unique_accession_stems": 19911,
     "pending_metadata_accessions": [
-      "GCA_062108206.1"
+      "GCA_062108206.1",
+      "GCA_062108291.1",
+      "GCA_062108292.1",
+      "GCA_062108293.1",
+      "GCA_062108304.1",
+      "GCA_062108309.1",
+      "GCA_062108310.1",
+      "GCA_062109646.1",
+      "GCA_990209543.1",
+      "GCA_990209544.1",
+      "GCA_990209558.1",
+      "GCA_990209559.1",
+      "GCA_990209560.1",
+      "GCA_990209563.1",
+      "GCA_990209564.1",
+      "GCA_990209565.1",
+      "GCA_990209570.1",
+      "GCA_990209571.1",
+      "GCA_990209572.1",
+      "GCA_990209573.1",
+      "GCA_990209575.1",
+      "GCA_990209576.1",
+      "GCA_990209577.1",
+      "GCA_990209578.1",
+      "GCA_990209579.1",
+      "GCA_990209580.1",
+      "GCA_990209581.1",
+      "GCA_990209582.1",
+      "GCA_990209585.1",
+      "GCA_990209588.1",
+      "GCA_990209593.1",
+      "GCA_990209595.1",
+      "GCA_990209601.1",
+      "GCA_990209603.1",
+      "GCA_990209646.1",
+      "GCA_990209650.1",
+      "GCA_990209653.1",
+      "GCA_990209654.1",
+      "GCA_990209655.1",
+      "GCA_990209658.1",
+      "GCA_990209660.1",
+      "GCA_990209661.1",
+      "GCA_990209662.1",
+      "GCA_990209665.1",
+      "GCA_990209666.1",
+      "GCA_990209667.1",
+      "GCA_990209668.1",
+      "GCA_990209670.1",
+      "GCA_990209680.1",
+      "GCA_990209682.1",
+      "GCA_990209683.1",
+      "GCA_990209689.1",
+      "GCA_990209693.1",
+      "GCA_990209696.1",
+      "GCA_990209697.1"
     ],
     "pending_records": [
       {
@@ -221977,8 +224125,332 @@
         "species": "Basilepta melanopus",
         "release_date": "2026-12-03",
         "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062108291.1",
+        "species": "Mus musculus",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062108292.1",
+        "species": "Hemidactylus mabouia",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062108293.1",
+        "species": "Ningaui ridei",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062108304.1",
+        "species": "Sminthopsis murina",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062108309.1",
+        "species": "Tilia mandshurica",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062108310.1",
+        "species": "Tilia mandshurica",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062109646.1",
+        "species": "Oreochromis mossambicus",
+        "release_date": "2026-12-04",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209543.1",
+        "species": "Craseonycteris thonglongyai",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209544.1",
+        "species": "Erophylla bombifrons",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209558.1",
+        "species": "Plocamium sp. A-FBNYN49U2",
+        "release_date": "2026-12-01",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209559.1",
+        "species": "Spanioplon cf. armaturum A-PLQDMDF5E",
+        "release_date": "2026-12-01",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209560.1",
+        "species": "Portunidae sp. A-SFTIZT1VQ",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209563.1",
+        "species": "Chaetodon kleinii",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209564.1",
+        "species": "Sheardichthys radiatus",
+        "release_date": "2026-12-01",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209565.1",
+        "species": "Chaetodon kleinii",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209570.1",
+        "species": "Sufflamen fraenatum",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209571.1",
+        "species": "Epinephelides armatus",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209572.1",
+        "species": "Epinephelides armatus",
+        "release_date": "2026-12-01",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209573.1",
+        "species": "Pseudanthias pleurotaenia",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209575.1",
+        "species": "Sheardichthys radiatus",
+        "release_date": "2026-12-01",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209576.1",
+        "species": "Pseudocheilinus evanidus",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209577.1",
+        "species": "Stethojulis bandanensis",
+        "release_date": "2026-12-01",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209578.1",
+        "species": "Sufflamen fraenatum",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209579.1",
+        "species": "Saloptia powelli",
+        "release_date": "2026-12-01",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209580.1",
+        "species": "Saloptia powelli",
+        "release_date": "2026-12-01",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209581.1",
+        "species": "Meiacanthus atrodorsalis",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209582.1",
+        "species": "Posidonichthys hutchinsi",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209585.1",
+        "species": "Meiacanthus atrodorsalis",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209588.1",
+        "species": "Posidonichthys hutchinsi",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209593.1",
+        "species": "Omegophora cyanopunctata",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209595.1",
+        "species": "Parupeneus multifasciatus",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209601.1",
+        "species": "Omegophora cyanopunctata",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209603.1",
+        "species": "Parupeneus multifasciatus",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209646.1",
+        "species": "Teleiodes saltuum",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209650.1",
+        "species": "Lactarius subumbonatus",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209653.1",
+        "species": "Acleris quercinana",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209654.1",
+        "species": "Elachista adscitella",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209655.1",
+        "species": "Oxydromus flexuosus",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209658.1",
+        "species": "Argyroploce lediana",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209660.1",
+        "species": "Chionodes tragicella",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209661.1",
+        "species": "Libellula quadrimaculata",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209662.1",
+        "species": "Sitotroga cerealella",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209665.1",
+        "species": "Tatianaerhynchites aequatus",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209666.1",
+        "species": "Brachionycha nubeculosa",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209667.1",
+        "species": "Depressaria depressana",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209668.1",
+        "species": "Delomerista mandibularis",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209670.1",
+        "species": "Diodora graeca",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209680.1",
+        "species": "Pseudovadonia livida",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209682.1",
+        "species": "Salix myrsinites",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209683.1",
+        "species": "Salix myrsinites",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209689.1",
+        "species": "Salix myrsinites",
+        "release_date": "2026-12-02",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209693.1",
+        "species": "Dorytomus dejeani",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209696.1",
+        "species": "Numenius phaeopus",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990209697.1",
+        "species": "Myriophyllum alterniflorum",
+        "release_date": "2026-12-03",
+        "level": "Chromosome"
       }
     ],
-    "previous_dashboard_assemblies": 19856
+    "previous_dashboard_assemblies": 19857
   }
 }
