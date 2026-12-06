@@ -1,5 +1,5 @@
 {
-  "overlapping_or_superseded_rows_removed": 530,
+  "overlapping_or_superseded_rows_removed": 561,
   "date_conflicts": [
     {
       "accession": "GCA_062067050.1",
@@ -17,111 +17,31 @@
       "datasets_date": "2026-08-03"
     }
   ],
-  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/05\"[GRLS]:\"2026/12/05\"[GRLS] OR \"2026/11/05\"[SRDT]:\"2026/12/05\"[SRDT] OR \"2026/11/05\"[UPDT]:\"2026/12/05\"[UPDT])",
-  "matched_uids": 585,
-  "held_uids_rechecked": 1,
-  "generated_at": "2026-12-05T13:19:22.093694+00:00",
-  "datasets_rows": 19856,
-  "assembly_index_rows": 585,
-  "merged_assemblies": 19911,
-  "unique_accession_stems": 19911,
+  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/06\"[GRLS]:\"2026/12/06\"[GRLS] OR \"2026/11/06\"[SRDT]:\"2026/12/06\"[SRDT] OR \"2026/11/06\"[UPDT]:\"2026/12/06\"[UPDT])",
+  "matched_uids": 572,
+  "held_uids_rechecked": 55,
+  "generated_at": "2026-12-06T13:27:45.655134+00:00",
+  "datasets_rows": 19909,
+  "assembly_index_rows": 572,
+  "merged_assemblies": 19920,
+  "unique_accession_stems": 19920,
   "pending_metadata_accessions": [
-    "GCA_062108206.1",
-    "GCA_062108291.1",
     "GCA_062108292.1",
-    "GCA_062108293.1",
-    "GCA_062108304.1",
-    "GCA_062108309.1",
-    "GCA_062108310.1",
     "GCA_062109646.1",
-    "GCA_990209543.1",
-    "GCA_990209544.1",
-    "GCA_990209558.1",
-    "GCA_990209559.1",
-    "GCA_990209560.1",
-    "GCA_990209563.1",
-    "GCA_990209564.1",
-    "GCA_990209565.1",
-    "GCA_990209570.1",
-    "GCA_990209571.1",
-    "GCA_990209572.1",
-    "GCA_990209573.1",
-    "GCA_990209575.1",
-    "GCA_990209576.1",
-    "GCA_990209577.1",
-    "GCA_990209578.1",
-    "GCA_990209579.1",
-    "GCA_990209580.1",
-    "GCA_990209581.1",
-    "GCA_990209582.1",
-    "GCA_990209585.1",
-    "GCA_990209588.1",
-    "GCA_990209593.1",
-    "GCA_990209595.1",
-    "GCA_990209601.1",
-    "GCA_990209603.1",
-    "GCA_990209646.1",
-    "GCA_990209650.1",
-    "GCA_990209653.1",
-    "GCA_990209654.1",
-    "GCA_990209655.1",
-    "GCA_990209658.1",
-    "GCA_990209660.1",
-    "GCA_990209661.1",
-    "GCA_990209662.1",
-    "GCA_990209665.1",
-    "GCA_990209666.1",
-    "GCA_990209667.1",
-    "GCA_990209668.1",
-    "GCA_990209670.1",
-    "GCA_990209680.1",
-    "GCA_990209682.1",
-    "GCA_990209683.1",
-    "GCA_990209689.1",
-    "GCA_990209693.1",
-    "GCA_990209696.1",
-    "GCA_990209697.1"
+    "GCA_062109780.1",
+    "GCA_062109916.1",
+    "GCA_062110388.1",
+    "GCA_062110389.1",
+    "GCA_062110422.1",
+    "GCA_062110456.1",
+    "GCA_062110545.1",
+    "GCA_062111211.1",
+    "GCA_062111212.1"
   ],
   "pending_records": [
     {
-      "accession": "GCA_062108206.1",
-      "species": "Basilepta melanopus",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062108291.1",
-      "species": "Mus musculus",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
       "accession": "GCA_062108292.1",
       "species": "Hemidactylus mabouia",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062108293.1",
-      "species": "Ningaui ridei",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062108304.1",
-      "species": "Sminthopsis murina",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062108309.1",
-      "species": "Tilia mandshurica",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062108310.1",
-      "species": "Tilia mandshurica",
       "release_date": "2026-12-03",
       "level": "Chromosome"
     },
@@ -132,287 +52,59 @@
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990209543.1",
-      "species": "Craseonycteris thonglongyai",
-      "release_date": "2026-12-02",
+      "accession": "GCA_062109780.1",
+      "species": "Lycostomus porphyrophorus",
+      "release_date": "2026-12-04",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990209544.1",
-      "species": "Erophylla bombifrons",
-      "release_date": "2026-12-02",
+      "accession": "GCA_062109916.1",
+      "species": "Apium graveolens",
+      "release_date": "2026-12-04",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990209558.1",
-      "species": "Plocamium sp. A-FBNYN49U2",
-      "release_date": "2026-12-01",
+      "accession": "GCA_062110388.1",
+      "species": "Sundadanio atomus",
+      "release_date": "2026-12-04",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990209559.1",
-      "species": "Spanioplon cf. armaturum A-PLQDMDF5E",
-      "release_date": "2026-12-01",
+      "accession": "GCA_062110389.1",
+      "species": "Paedocypris sp. LR15863",
+      "release_date": "2026-12-04",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990209560.1",
-      "species": "Portunidae sp. A-SFTIZT1VQ",
-      "release_date": "2026-12-02",
+      "accession": "GCA_062110422.1",
+      "species": "Boraras brigittae",
+      "release_date": "2026-12-04",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990209563.1",
-      "species": "Chaetodon kleinii",
-      "release_date": "2026-12-02",
+      "accession": "GCA_062110456.1",
+      "species": "Rasbora kalochroma",
+      "release_date": "2026-12-04",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990209564.1",
-      "species": "Sheardichthys radiatus",
-      "release_date": "2026-12-01",
+      "accession": "GCA_062110545.1",
+      "species": "Cucurbita pepo",
+      "release_date": "2026-12-04",
+      "level": "Complete Genome"
+    },
+    {
+      "accession": "GCA_062111211.1",
+      "species": "Bombus friseanus",
+      "release_date": "2026-12-04",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990209565.1",
-      "species": "Chaetodon kleinii",
-      "release_date": "2026-12-02",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209570.1",
-      "species": "Sufflamen fraenatum",
-      "release_date": "2026-12-02",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209571.1",
-      "species": "Epinephelides armatus",
-      "release_date": "2026-12-02",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209572.1",
-      "species": "Epinephelides armatus",
-      "release_date": "2026-12-01",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209573.1",
-      "species": "Pseudanthias pleurotaenia",
-      "release_date": "2026-12-02",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209575.1",
-      "species": "Sheardichthys radiatus",
-      "release_date": "2026-12-01",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209576.1",
-      "species": "Pseudocheilinus evanidus",
-      "release_date": "2026-12-02",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209577.1",
-      "species": "Stethojulis bandanensis",
-      "release_date": "2026-12-01",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209578.1",
-      "species": "Sufflamen fraenatum",
-      "release_date": "2026-12-02",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209579.1",
-      "species": "Saloptia powelli",
-      "release_date": "2026-12-01",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209580.1",
-      "species": "Saloptia powelli",
-      "release_date": "2026-12-01",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209581.1",
-      "species": "Meiacanthus atrodorsalis",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209582.1",
-      "species": "Posidonichthys hutchinsi",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209585.1",
-      "species": "Meiacanthus atrodorsalis",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209588.1",
-      "species": "Posidonichthys hutchinsi",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209593.1",
-      "species": "Omegophora cyanopunctata",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209595.1",
-      "species": "Parupeneus multifasciatus",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209601.1",
-      "species": "Omegophora cyanopunctata",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209603.1",
-      "species": "Parupeneus multifasciatus",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209646.1",
-      "species": "Teleiodes saltuum",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209650.1",
-      "species": "Lactarius subumbonatus",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209653.1",
-      "species": "Acleris quercinana",
-      "release_date": "2026-12-02",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209654.1",
-      "species": "Elachista adscitella",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209655.1",
-      "species": "Oxydromus flexuosus",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209658.1",
-      "species": "Argyroploce lediana",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209660.1",
-      "species": "Chionodes tragicella",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209661.1",
-      "species": "Libellula quadrimaculata",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209662.1",
-      "species": "Sitotroga cerealella",
-      "release_date": "2026-12-02",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209665.1",
-      "species": "Tatianaerhynchites aequatus",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209666.1",
-      "species": "Brachionycha nubeculosa",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209667.1",
-      "species": "Depressaria depressana",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209668.1",
-      "species": "Delomerista mandibularis",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209670.1",
-      "species": "Diodora graeca",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209680.1",
-      "species": "Pseudovadonia livida",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209682.1",
-      "species": "Salix myrsinites",
-      "release_date": "2026-12-02",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209683.1",
-      "species": "Salix myrsinites",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209689.1",
-      "species": "Salix myrsinites",
-      "release_date": "2026-12-02",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209693.1",
-      "species": "Dorytomus dejeani",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209696.1",
-      "species": "Numenius phaeopus",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990209697.1",
-      "species": "Myriophyllum alterniflorum",
-      "release_date": "2026-12-03",
+      "accession": "GCA_062111212.1",
+      "species": "Bombus lepidus",
+      "release_date": "2026-12-04",
       "level": "Chromosome"
     }
   ],
-  "previous_dashboard_assemblies": 19857
+  "previous_dashboard_assemblies": 19911
 }
