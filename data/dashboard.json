@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-06T13:27:59.139621+00:00",
+  "generated_at": "2026-12-07T15:16:45.573653+00:00",
   "metadata_schema_version": 2,
   "summary": {
     "week": {
-      "assemblies": 72,
-      "species": 58,
-      "first_time_species": 51
+      "assemblies": 68,
+      "species": 55,
+      "first_time_species": 48
     },
     "year": {
-      "assemblies": 6452,
-      "species": 3938,
-      "first_time_species": 3339
+      "assemblies": 6443,
+      "species": 3931,
+      "first_time_species": 3332
     },
     "all": {
       "assemblies": 19920,
@@ -56154,6 +56154,12 @@
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
+    },
+    {
+      "date": "2026-12-07",
+      "assemblies": 0,
+      "species": 0,
+      "first_time_species": 0
     }
   ],
   "yearly": [
@@ -56317,11 +56323,11 @@
   "groups_week": [
     {
       "group": "Animals",
-      "count": 58
+      "count": 56
     },
     {
       "group": "Plants",
-      "count": 12
+      "count": 10
     },
     {
       "group": "Fungi",
@@ -56335,7 +56341,7 @@
   "groups_year": [
     {
       "group": "Animals",
-      "count": 4194
+      "count": 4186
     },
     {
       "group": "Plants",
@@ -56347,7 +56353,7 @@
     },
     {
       "group": "Other",
-      "count": 140
+      "count": 139
     }
   ],
   "groups_all": [
@@ -56389,9 +56395,10 @@
   "featured_assembly": {
     "source_provenance": {
       "sources": [
-        "assembly_index"
+        "assembly_index",
+        "datasets"
       ],
-      "metadata_pending": true,
+      "metadata_pending": false,
       "assembly_uid": "39807291",
       "group": "Animals",
       "sequence_release_date": "2026-12-04",
@@ -56422,9 +56429,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "39807291",
         "group": "Animals",
         "sequence_release_date": "2026-12-04",
@@ -56454,9 +56462,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "39807311",
         "group": "Animals",
         "sequence_release_date": "2026-12-04",
@@ -56486,9 +56495,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "39775731",
         "group": "Plants",
         "sequence_release_date": "2026-12-04",
@@ -56518,9 +56528,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "39770671",
         "group": "Animals",
         "sequence_release_date": "2026-12-04",
@@ -56550,9 +56561,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "39768601",
         "group": "Animals",
         "sequence_release_date": "2026-12-04",
@@ -56582,9 +56594,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "39766971",
         "group": "Animals",
         "sequence_release_date": "2026-12-04",
@@ -56609,9 +56622,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "39767111",
         "group": "Animals",
         "sequence_release_date": "2026-12-04",
@@ -56636,9 +56650,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "39740961",
         "group": "Plants",
         "sequence_release_date": "2026-12-04",
@@ -56668,9 +56683,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "39730931",
         "group": "Animals",
         "sequence_release_date": "2026-12-04",
@@ -57538,8 +57554,7 @@
         "assembly_uid": "39634231",
         "group": "Plants",
         "sequence_release_date": "2026-12-03",
-        "assembly_publication_date": "2026-12-03",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-03"
       },
       "group": "Plants",
       "accession": "GCA_062108310.1",
@@ -57571,8 +57586,7 @@
         "assembly_uid": "39637661",
         "group": "Plants",
         "sequence_release_date": "2026-12-03",
-        "assembly_publication_date": "2026-12-03",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-03"
       },
       "group": "Plants",
       "accession": "GCA_062108309.1",
@@ -57604,8 +57618,7 @@
         "assembly_uid": "39634661",
         "group": "Animals",
         "sequence_release_date": "2026-12-03",
-        "assembly_publication_date": "2026-12-03",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-03"
       },
       "group": "Animals",
       "accession": "GCA_062108304.1",
@@ -57637,8 +57650,7 @@
         "assembly_uid": "39633811",
         "group": "Animals",
         "sequence_release_date": "2026-12-03",
-        "assembly_publication_date": "2026-12-03",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-03"
       },
       "group": "Animals",
       "accession": "GCA_062108293.1",
@@ -57669,7 +57681,8 @@
         "assembly_uid": "39605641",
         "group": "Animals",
         "sequence_release_date": "2026-12-03",
-        "assembly_publication_date": "2026-12-03"
+        "assembly_publication_date": "2026-12-03",
+        "biosample_enriched": true
       },
       "group": "Animals",
       "accession": "GCA_062108292.1",
@@ -57701,8 +57714,7 @@
         "assembly_uid": "39600411",
         "group": "Animals",
         "sequence_release_date": "2026-12-03",
-        "assembly_publication_date": "2026-12-03",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-03"
       },
       "group": "Animals",
       "accession": "GCA_062108291.1",
@@ -57734,8 +57746,7 @@
         "assembly_uid": "39590161",
         "group": "Animals",
         "sequence_release_date": "2026-12-03",
-        "assembly_publication_date": "2026-12-03",
-        "biosample_enriched": true
+        "assembly_publication_date": "2026-12-03"
       },
       "group": "Animals",
       "accession": "GCA_062108206.1",
@@ -67206,15 +67217,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37631531",
-        "group": "Plants",
-        "sequence_release_date": "2026-11-06",
-        "assembly_publication_date": "2026-11-06"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_062077194.1",
@@ -195967,124 +195974,16 @@
       "assembly_name": "ASM5381358v1",
       "total_sequence_length": 884393502,
       "chromosome_count": 24
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_053772235.1",
-      "organism_name": "Branchiostoma belcheri",
-      "common_name": "Belcher's lancelet",
-      "tax_id": 7741,
-      "release_date": "2025-12-01",
-      "assembly_level": "Chromosome",
-      "assembly_name": "bb_a_hap1",
-      "total_sequence_length": 411329472,
-      "chromosome_count": 20
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_053772085.1",
-      "organism_name": "Branchiostoma belcheri",
-      "common_name": "Belcher's lancelet",
-      "tax_id": 7741,
-      "release_date": "2025-12-01",
-      "assembly_level": "Chromosome",
-      "assembly_name": "bb_a_hap2",
-      "total_sequence_length": 397173485,
-      "chromosome_count": 20
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_053772065.1",
-      "organism_name": "Branchiostoma belcheri",
-      "common_name": "Belcher's lancelet",
-      "tax_id": 7741,
-      "release_date": "2025-12-01",
-      "assembly_level": "Chromosome",
-      "assembly_name": "bb_b_hap2",
-      "total_sequence_length": 398075074,
-      "chromosome_count": 20
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_053772055.1",
-      "organism_name": "Branchiostoma belcheri",
-      "common_name": "Belcher's lancelet",
-      "tax_id": 7741,
-      "release_date": "2025-12-01",
-      "assembly_level": "Chromosome",
-      "assembly_name": "bb_b_hap1",
-      "total_sequence_length": 410976234,
-      "chromosome_count": 20
-    },
-    {
-      "source_provenance": {
-        "group": "Fungi",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Fungi",
-      "accession": "GCA_020360975.2",
-      "organism_name": "Hirsutella rhossiliensis",
-      "common_name": null,
-      "tax_id": 111463,
-      "release_date": "2025-12-01",
-      "assembly_level": "Complete Genome",
-      "assembly_name": "ASM2036097v2",
-      "total_sequence_length": 80502920,
-      "chromosome_count": 7
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_000003025.7",
-      "organism_name": "Sus scrofa",
-      "common_name": "pig",
-      "tax_id": 9823,
-      "release_date": "2025-12-01",
-      "assembly_level": "Complete Genome",
-      "assembly_name": "T2T-Sscrofa",
-      "total_sequence_length": 2688404542,
-      "chromosome_count": 20
     }
   ],
   "annotations": {
     "in_progress": [
+      {
+        "species": "Anthophora plumipes",
+        "status": "In sequence databases On the FTP",
+        "freeze_date": "2026-12-04",
+        "assembly": "iyAntPlum1.2 (GCF_951804975.1)"
+      },
       {
         "species": "Phorcus turbinatus",
         "status": "Automated processing in progress",
@@ -196108,12 +196007,6 @@
         "status": "Automated processing in progress",
         "freeze_date": "2026-12-04",
         "assembly": "LIB_Ocor1"
-      },
-      {
-        "species": "Anthophora plumipes",
-        "status": "Automated processing in progress",
-        "freeze_date": "2026-12-04",
-        "assembly": "iyAntPlum1.2"
       },
       {
         "species": "Nomascus leucogenys",
@@ -224329,7 +224222,6 @@
       "phylum": "Streptophyta",
       "kingdom": "Viridiplantae"
     },
-    "3591738": {},
     "2891612": {
       "_source": "datasets_taxonomy_v1",
       "fallback_common_name": "beetles",
@@ -224348,8 +224240,6 @@
       "phylum": "Streptophyta",
       "kingdom": "Viridiplantae"
     },
-    "3361322": {},
-    "3705915": {},
     "451675": {
       "_source": "datasets_taxonomy_v1",
       "fallback_common_name": "ray-finned fishes",
@@ -224395,11 +224285,14 @@
       "phylum": "Arthropoda",
       "kingdom": "Metazoa"
     },
+    "3591738": {},
+    "3361322": {},
+    "3705915": {},
     "3570203": {},
     "3267912": {}
   },
   "assembly_sources": {
-    "overlapping_or_superseded_rows_removed": 561,
+    "overlapping_or_superseded_rows_removed": 567,
     "date_conflicts": [
       {
         "accession": "GCA_062067050.1",
@@ -224417,26 +224310,17 @@
         "datasets_date": "2026-08-03"
       }
     ],
-    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/06\"[GRLS]:\"2026/12/06\"[GRLS] OR \"2026/11/06\"[SRDT]:\"2026/12/06\"[SRDT] OR \"2026/11/06\"[UPDT]:\"2026/12/06\"[UPDT])",
-    "matched_uids": 572,
-    "held_uids_rechecked": 55,
-    "generated_at": "2026-12-06T13:27:45.655134+00:00",
-    "datasets_rows": 19909,
-    "assembly_index_rows": 572,
+    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/07\"[GRLS]:\"2026/12/07\"[GRLS] OR \"2026/11/07\"[SRDT]:\"2026/12/07\"[SRDT] OR \"2026/11/07\"[UPDT]:\"2026/12/07\"[UPDT])",
+    "matched_uids": 569,
+    "held_uids_rechecked": 11,
+    "generated_at": "2026-12-07T15:16:33.888879+00:00",
+    "datasets_rows": 19918,
+    "assembly_index_rows": 569,
     "merged_assemblies": 19920,
     "unique_accession_stems": 19920,
     "pending_metadata_accessions": [
       "GCA_062108292.1",
-      "GCA_062109646.1",
-      "GCA_062109780.1",
-      "GCA_062109916.1",
-      "GCA_062110388.1",
-      "GCA_062110389.1",
-      "GCA_062110422.1",
-      "GCA_062110456.1",
-      "GCA_062110545.1",
-      "GCA_062111211.1",
-      "GCA_062111212.1"
+      "GCA_062109646.1"
     ],
     "pending_records": [
       {
@@ -224450,62 +224334,8 @@
         "species": "Oreochromis mossambicus",
         "release_date": "2026-12-04",
         "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_062109780.1",
-        "species": "Lycostomus porphyrophorus",
-        "release_date": "2026-12-04",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_062109916.1",
-        "species": "Apium graveolens",
-        "release_date": "2026-12-04",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_062110388.1",
-        "species": "Sundadanio atomus",
-        "release_date": "2026-12-04",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_062110389.1",
-        "species": "Paedocypris sp. LR15863",
-        "release_date": "2026-12-04",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_062110422.1",
-        "species": "Boraras brigittae",
-        "release_date": "2026-12-04",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_062110456.1",
-        "species": "Rasbora kalochroma",
-        "release_date": "2026-12-04",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_062110545.1",
-        "species": "Cucurbita pepo",
-        "release_date": "2026-12-04",
-        "level": "Complete Genome"
-      },
-      {
-        "accession": "GCA_062111211.1",
-        "species": "Bombus friseanus",
-        "release_date": "2026-12-04",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_062111212.1",
-        "species": "Bombus lepidus",
-        "release_date": "2026-12-04",
-        "level": "Chromosome"
       }
     ],
-    "previous_dashboard_assemblies": 19911
+    "previous_dashboard_assemblies": 19920
   }
 }

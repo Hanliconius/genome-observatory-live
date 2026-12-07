@@ -1,5 +1,5 @@
 {
-  "overlapping_or_superseded_rows_removed": 561,
+  "overlapping_or_superseded_rows_removed": 567,
   "date_conflicts": [
     {
       "accession": "GCA_062067050.1",
@@ -17,26 +17,17 @@
       "datasets_date": "2026-08-03"
     }
   ],
-  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/06\"[GRLS]:\"2026/12/06\"[GRLS] OR \"2026/11/06\"[SRDT]:\"2026/12/06\"[SRDT] OR \"2026/11/06\"[UPDT]:\"2026/12/06\"[UPDT])",
-  "matched_uids": 572,
-  "held_uids_rechecked": 55,
-  "generated_at": "2026-12-06T13:27:45.655134+00:00",
-  "datasets_rows": 19909,
-  "assembly_index_rows": 572,
+  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/07\"[GRLS]:\"2026/12/07\"[GRLS] OR \"2026/11/07\"[SRDT]:\"2026/12/07\"[SRDT] OR \"2026/11/07\"[UPDT]:\"2026/12/07\"[UPDT])",
+  "matched_uids": 569,
+  "held_uids_rechecked": 11,
+  "generated_at": "2026-12-07T15:16:33.888879+00:00",
+  "datasets_rows": 19918,
+  "assembly_index_rows": 569,
   "merged_assemblies": 19920,
   "unique_accession_stems": 19920,
   "pending_metadata_accessions": [
     "GCA_062108292.1",
-    "GCA_062109646.1",
-    "GCA_062109780.1",
-    "GCA_062109916.1",
-    "GCA_062110388.1",
-    "GCA_062110389.1",
-    "GCA_062110422.1",
-    "GCA_062110456.1",
-    "GCA_062110545.1",
-    "GCA_062111211.1",
-    "GCA_062111212.1"
+    "GCA_062109646.1"
   ],
   "pending_records": [
     {
@@ -50,61 +41,7 @@
       "species": "Oreochromis mossambicus",
       "release_date": "2026-12-04",
       "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062109780.1",
-      "species": "Lycostomus porphyrophorus",
-      "release_date": "2026-12-04",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062109916.1",
-      "species": "Apium graveolens",
-      "release_date": "2026-12-04",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062110388.1",
-      "species": "Sundadanio atomus",
-      "release_date": "2026-12-04",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062110389.1",
-      "species": "Paedocypris sp. LR15863",
-      "release_date": "2026-12-04",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062110422.1",
-      "species": "Boraras brigittae",
-      "release_date": "2026-12-04",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062110456.1",
-      "species": "Rasbora kalochroma",
-      "release_date": "2026-12-04",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062110545.1",
-      "species": "Cucurbita pepo",
-      "release_date": "2026-12-04",
-      "level": "Complete Genome"
-    },
-    {
-      "accession": "GCA_062111211.1",
-      "species": "Bombus friseanus",
-      "release_date": "2026-12-04",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062111212.1",
-      "species": "Bombus lepidus",
-      "release_date": "2026-12-04",
-      "level": "Chromosome"
     }
   ],
-  "previous_dashboard_assemblies": 19911
+  "previous_dashboard_assemblies": 19920
 }
