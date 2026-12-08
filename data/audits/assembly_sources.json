@@ -1,5 +1,5 @@
 {
-  "overlapping_or_superseded_rows_removed": 567,
+  "overlapping_or_superseded_rows_removed": 512,
   "date_conflicts": [
     {
       "accession": "GCA_062067050.1",
@@ -17,17 +17,35 @@
       "datasets_date": "2026-08-03"
     }
   ],
-  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/07\"[GRLS]:\"2026/12/07\"[GRLS] OR \"2026/11/07\"[SRDT]:\"2026/12/07\"[SRDT] OR \"2026/11/07\"[UPDT]:\"2026/12/07\"[UPDT])",
-  "matched_uids": 569,
-  "held_uids_rechecked": 11,
-  "generated_at": "2026-12-07T15:16:33.888879+00:00",
+  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/08\"[GRLS]:\"2026/12/08\"[GRLS] OR \"2026/11/08\"[SRDT]:\"2026/12/08\"[SRDT] OR \"2026/11/08\"[UPDT]:\"2026/12/08\"[UPDT])",
+  "matched_uids": 532,
+  "held_uids_rechecked": 2,
+  "generated_at": "2026-12-08T15:29:39.163737+00:00",
   "datasets_rows": 19918,
-  "assembly_index_rows": 569,
-  "merged_assemblies": 19920,
-  "unique_accession_stems": 19920,
+  "assembly_index_rows": 532,
+  "merged_assemblies": 19938,
+  "unique_accession_stems": 19938,
   "pending_metadata_accessions": [
     "GCA_062108292.1",
-    "GCA_062109646.1"
+    "GCA_062109646.1",
+    "GCA_062111842.1",
+    "GCA_990209701.1",
+    "GCA_990209706.1",
+    "GCA_990209710.1",
+    "GCA_990209716.1",
+    "GCA_990209722.1",
+    "GCA_990209723.1",
+    "GCA_990209730.1",
+    "GCA_990209733.1",
+    "GCA_990209734.1",
+    "GCA_990209742.1",
+    "GCA_990209843.1",
+    "GCA_990210448.1",
+    "GCA_990210450.1",
+    "GCA_990210454.1",
+    "GCA_990210456.1",
+    "GCA_990210458.1",
+    "GCA_990210459.1"
   ],
   "pending_records": [
     {
@@ -40,6 +58,114 @@
       "accession": "GCA_062109646.1",
       "species": "Oreochromis mossambicus",
       "release_date": "2026-12-04",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062111842.1",
+      "species": "Pseudexostoma brachysoma",
+      "release_date": "2026-12-06",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990209701.1",
+      "species": "Notomastus sp. A-DWMDYE8QI",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990209706.1",
+      "species": "Harmothoe sp. A-XEH1EC5OP",
+      "release_date": "2026-12-06",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990209710.1",
+      "species": "Verpa conica",
+      "release_date": "2026-12-03",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990209716.1",
+      "species": "Mompha propinquella",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990209722.1",
+      "species": "Argyresthia dilectella",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990209723.1",
+      "species": "Agrotis simplonia",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990209730.1",
+      "species": "Ypsolopha parenthesella",
+      "release_date": "2026-12-06",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990209733.1",
+      "species": "Bathythrix claviger",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990209734.1",
+      "species": "Asarta aethiopella",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990209742.1",
+      "species": "Oxystoma cerdo",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990209843.1",
+      "species": "Harmothoe sp. A-XEH1EC5OP",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990210448.1",
+      "species": "Colostygia olivata",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990210450.1",
+      "species": "Saturnia pavoniella",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990210454.1",
+      "species": "Catoptria petrificella",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990210456.1",
+      "species": "Saturnia pavoniella",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990210458.1",
+      "species": "Xanthorhoe abrasaria",
+      "release_date": "2026-12-05",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990210459.1",
+      "species": "Swammerdamia compunctella",
+      "release_date": "2026-12-05",
       "level": "Chromosome"
     }
   ],
