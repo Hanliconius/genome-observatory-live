@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-08T15:30:01.672959+00:00",
+  "generated_at": "2026-12-09T17:55:24.130552+00:00",
   "metadata_schema_version": 2,
   "summary": {
     "week": {
-      "assemblies": 75,
-      "species": 64,
-      "first_time_species": 56
+      "assemblies": 66,
+      "species": 58,
+      "first_time_species": 50
     },
     "year": {
-      "assemblies": 6460,
-      "species": 3946,
-      "first_time_species": 3347
+      "assemblies": 6466,
+      "species": 3950,
+      "first_time_species": 3351
     },
     "all": {
-      "assemblies": 19938,
-      "species": 11167,
-      "first_time_species": 11167
+      "assemblies": 19945,
+      "species": 11172,
+      "first_time_species": 11172
     }
   },
   "daily": [
@@ -56085,9 +56085,9 @@
     },
     {
       "date": "2026-11-25",
-      "assemblies": 29,
-      "species": 29,
-      "first_time_species": 27
+      "assemblies": 30,
+      "species": 30,
+      "first_time_species": 28
     },
     {
       "date": "2026-11-26",
@@ -56157,12 +56157,18 @@
     },
     {
       "date": "2026-12-07",
+      "assemblies": 6,
+      "species": 5,
+      "first_time_species": 4
+    },
+    {
+      "date": "2026-12-08",
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
@@ -56321,29 +56327,29 @@
     },
     {
       "year": "2026",
-      "assemblies": 6292,
-      "species": 4287,
-      "first_time_species": 3273
+      "assemblies": 6299,
+      "species": 4293,
+      "first_time_species": 3278
     }
   ],
   "groups_week": [
     {
       "group": "Animals",
-      "count": 64
+      "count": 56
     },
     {
       "group": "Plants",
-      "count": 9
+      "count": 7
     },
     {
       "group": "Fungi",
-      "count": 2
+      "count": 3
     }
   ],
   "groups_year": [
     {
       "group": "Animals",
-      "count": 4202
+      "count": 4207
     },
     {
       "group": "Plants",
@@ -56351,7 +56357,7 @@
     },
     {
       "group": "Fungi",
-      "count": 486
+      "count": 487
     },
     {
       "group": "Other",
@@ -56361,15 +56367,15 @@
   "groups_all": [
     {
       "group": "Animals",
-      "count": 11456
+      "count": 11461
     },
     {
       "group": "Plants",
-      "count": 5495
+      "count": 5496
     },
     {
       "group": "Fungi",
-      "count": 2525
+      "count": 2526
     },
     {
       "group": "Other",
@@ -56397,41 +56403,235 @@
   "featured_assembly": {
     "source_provenance": {
       "sources": [
-        "assembly_index"
+        "assembly_index",
+        "datasets"
       ],
-      "metadata_pending": true,
-      "assembly_uid": "40130811",
+      "metadata_pending": false,
+      "assembly_uid": "40164841",
       "group": "Animals",
-      "sequence_release_date": "2026-12-06",
+      "sequence_release_date": "2026-12-07",
       "assembly_publication_date": "2026-12-07"
     },
     "group": "Animals",
-    "accession": "GCA_990209730.1",
-    "organism_name": "Ypsolopha parenthesella",
-    "common_name": "moths & butterflies",
-    "tax_id": 1870434,
-    "release_date": "2026-12-06",
+    "accession": "GCA_062112803.1",
+    "organism_name": "Bulinus truncatus",
+    "common_name": "gastropods",
+    "tax_id": 55810,
+    "release_date": "2026-12-07",
     "assembly_level": "Chromosome",
-    "assembly_name": "ilYpsPare5.hap1.1",
-    "total_sequence_length": 997430611,
-    "chromosome_count": 30,
-    "genus": "Ypsolopha",
-    "family": "Ypsolophidae",
-    "phylum": "Arthropoda",
+    "assembly_name": "ASM62112803v1",
+    "total_sequence_length": 773718374,
+    "chromosome_count": 18,
+    "genus": "Bulinus",
+    "family": "Planorbidae",
+    "phylum": "Mollusca",
     "image": {
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Ypsolopha_parenthesella%2C_Trawscoed%2C_North_Wales%2C_Aug_2015_2_%2820766550318%29.jpg/960px-Ypsolopha_parenthesella%2C_Trawscoed%2C_North_Wales%2C_Aug_2015_2_%2820766550318%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Ypsolopha_parenthesella,_Trawscoed,_North_Wales,_Aug_2015_2_(20766550318).jpg",
-      "credit": "Janet Graham · CC BY 2.0",
-      "matched_name": "Ypsolopha parenthesella"
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_%28Michaud%2C_1829%29_-_Planorbidae_-_Mollusc_shell.jpeg/960px-Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_%28Michaud%2C_1829%29_-_Planorbidae_-_Mollusc_shell.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_(Michaud,_1829)_-_Planorbidae_-_Mollusc_shell.jpeg",
+      "credit": "Michaud, 1829 · CC0",
+      "matched_name": "Bulinus truncatus"
     }
   },
   "recent_assemblies": [
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
+        "assembly_uid": "40164841",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-07",
+        "assembly_publication_date": "2026-12-07"
+      },
+      "group": "Animals",
+      "accession": "GCA_062112803.1",
+      "organism_name": "Bulinus truncatus",
+      "common_name": "gastropods",
+      "tax_id": 55810,
+      "release_date": "2026-12-07",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62112803v1",
+      "total_sequence_length": 773718374,
+      "chromosome_count": 18,
+      "genus": "Bulinus",
+      "family": "Planorbidae",
+      "phylum": "Mollusca",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_%28Michaud%2C_1829%29_-_Planorbidae_-_Mollusc_shell.jpeg/960px-Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_%28Michaud%2C_1829%29_-_Planorbidae_-_Mollusc_shell.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_(Michaud,_1829)_-_Planorbidae_-_Mollusc_shell.jpeg",
+        "credit": "Michaud, 1829 · CC0",
+        "matched_name": "Bulinus truncatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index",
+          "datasets"
+        ],
+        "metadata_pending": false,
+        "assembly_uid": "40164791",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-07",
+        "assembly_publication_date": "2026-12-07"
+      },
+      "group": "Animals",
+      "accession": "GCA_062112802.1",
+      "organism_name": "Bulinus truncatus",
+      "common_name": "gastropods",
+      "tax_id": 55810,
+      "release_date": "2026-12-07",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62112802v1",
+      "total_sequence_length": 728501957,
+      "chromosome_count": 18,
+      "genus": "Bulinus",
+      "family": "Planorbidae",
+      "phylum": "Mollusca",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_%28Michaud%2C_1829%29_-_Planorbidae_-_Mollusc_shell.jpeg/960px-Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_%28Michaud%2C_1829%29_-_Planorbidae_-_Mollusc_shell.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_(Michaud,_1829)_-_Planorbidae_-_Mollusc_shell.jpeg",
+        "credit": "Michaud, 1829 · CC0",
+        "matched_name": "Bulinus truncatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index",
+          "datasets"
+        ],
+        "metadata_pending": false,
+        "assembly_uid": "40169721",
+        "group": "Fungi",
+        "sequence_release_date": "2026-12-07",
+        "assembly_publication_date": "2026-12-07"
+      },
+      "group": "Fungi",
+      "accession": "GCA_062112650.1",
+      "organism_name": "Pichia sp. B9627-1",
+      "common_name": "budding yeasts & allies",
+      "tax_id": 3904689,
+      "release_date": "2026-12-07",
+      "assembly_level": "Chromosome",
+      "assembly_name": "PolyU_Phong_1",
+      "total_sequence_length": 10251524,
+      "chromosome_count": 5,
+      "genus": "Pichia",
+      "family": "Pichiaceae",
+      "phylum": "Ascomycota",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Pichia_pastoris_%28Zhang_2017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pichia_pastoris_(Zhang_2017).jpg",
+        "credit": "Jianguo Zhang and Taiyu Liu · CC BY 4.0",
+        "matched_name": "Pichia"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index",
+          "datasets"
+        ],
+        "metadata_pending": false,
+        "assembly_uid": "40157121",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-07",
+        "assembly_publication_date": "2026-12-07"
+      },
+      "group": "Plants",
+      "accession": "GCA_062112556.1",
+      "organism_name": "Perilla frutescens",
+      "common_name": "beefsteak plant",
+      "tax_id": 48386,
+      "release_date": "2026-12-07",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62112556v1",
+      "total_sequence_length": 1296438721,
+      "chromosome_count": 20,
+      "genus": "Perilla",
+      "family": "Lamiaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Perilla_frutescens%27_foliage.jpg/960px-Perilla_frutescens%27_foliage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Perilla_frutescens%27_foliage.jpg",
+        "credit": "User:Dalgial · CC BY-SA 3.0",
+        "matched_name": "Perilla frutescens"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index",
+          "datasets"
+        ],
+        "metadata_pending": false,
+        "assembly_uid": "40163701",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-07",
+        "assembly_publication_date": "2026-12-07"
+      },
+      "group": "Animals",
+      "accession": "GCA_062112485.1",
+      "organism_name": "Orycteropus afer",
+      "common_name": "aardvark",
+      "tax_id": 9818,
+      "release_date": "2026-12-07",
+      "assembly_level": "Chromosome",
+      "assembly_name": "TAMU_Oaf_1.0",
+      "total_sequence_length": 4214901824,
+      "chromosome_count": 10,
+      "genus": "Orycteropus",
+      "family": "Orycteropodidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Porcs_formiguers_%28Orycteropus_afer%29.jpg/960px-Porcs_formiguers_%28Orycteropus_afer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Porcs_formiguers_(Orycteropus_afer).jpg",
+        "credit": "MontageMan · CC BY 2.0",
+        "matched_name": "Orycteropus afer"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index",
+          "datasets"
+        ],
+        "metadata_pending": false,
+        "assembly_uid": "40163461",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-07",
+        "assembly_publication_date": "2026-12-07"
+      },
+      "group": "Animals",
+      "accession": "GCA_062112483.1",
+      "organism_name": "Choloepus hoffmanni",
+      "common_name": "Hoffmann's two-fingered sloth",
+      "tax_id": 9358,
+      "release_date": "2026-12-07",
+      "assembly_level": "Chromosome",
+      "assembly_name": "TAMU_Cho_1.0",
+      "total_sequence_length": 3106447949,
+      "chromosome_count": 25,
+      "genus": "Choloepus",
+      "family": "Megalonychidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Hoffmann%27s_two-toed_sloth_%28Choloepus_hoffmanni%29_male_1.jpg/960px-Hoffmann%27s_two-toed_sloth_%28Choloepus_hoffmanni%29_male_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Hoffmann%27s_two-toed_sloth_(Choloepus_hoffmanni)_male_1.jpg",
+        "credit": "Charles J. Sharp · CC BY-SA 4.0",
+        "matched_name": "Choloepus hoffmanni"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index",
+          "datasets"
+        ],
+        "metadata_pending": false,
         "assembly_uid": "40130811",
         "group": "Animals",
         "sequence_release_date": "2026-12-06",
@@ -56445,7 +56645,7 @@
       "release_date": "2026-12-06",
       "assembly_level": "Chromosome",
       "assembly_name": "ilYpsPare5.hap1.1",
-      "total_sequence_length": 997430611,
+      "total_sequence_length": 997415283,
       "chromosome_count": 30,
       "genus": "Ypsolopha",
       "family": "Ypsolophidae",
@@ -56460,9 +56660,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130791",
         "group": "Animals",
         "sequence_release_date": "2026-12-06",
@@ -56476,7 +56677,7 @@
       "release_date": "2026-12-06",
       "assembly_level": "Chromosome",
       "assembly_name": "wpHarSpeb1.1",
-      "total_sequence_length": 2384408879,
+      "total_sequence_length": 2384392255,
       "chromosome_count": 18,
       "genus": "Harmothoe",
       "family": "Polynoidae",
@@ -56491,9 +56692,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40102921",
         "group": "Animals",
         "sequence_release_date": "2026-12-06",
@@ -56523,9 +56725,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130871",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56539,7 +56742,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "ilSwaComp1.hap1.1",
-      "total_sequence_length": 348707212,
+      "total_sequence_length": 348690724,
       "chromosome_count": 31,
       "genus": "Swammerdamia",
       "family": "Yponomeutidae",
@@ -56554,9 +56757,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130901",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56570,7 +56774,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "ilXanAbra1.hap1.1",
-      "total_sequence_length": 375486634,
+      "total_sequence_length": 375468871,
       "chromosome_count": 32,
       "genus": "Xanthorhoe",
       "family": "Geometridae",
@@ -56585,9 +56789,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130971",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56601,7 +56806,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "ilSatPavn1.hap1.1",
-      "total_sequence_length": 521380020,
+      "total_sequence_length": 521364720,
       "chromosome_count": 31,
       "genus": "Saturnia",
       "family": "Saturniidae",
@@ -56616,9 +56821,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130921",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56632,7 +56838,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "ilCatPetr1.hap1.1",
-      "total_sequence_length": 510344930,
+      "total_sequence_length": 510329586,
       "chromosome_count": 31,
       "genus": "Catoptria",
       "family": "Crambidae",
@@ -56647,9 +56853,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130941",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56678,9 +56885,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130991",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56694,7 +56902,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "ilColOliv1.hap1.1",
-      "total_sequence_length": 359403042,
+      "total_sequence_length": 359384710,
       "chromosome_count": 32,
       "genus": "Colostygia",
       "family": "Geometridae",
@@ -56709,9 +56917,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130821",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56740,9 +56949,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130761",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56756,7 +56966,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "icOxyCerd1.hap1.1",
-      "total_sequence_length": 1282731094,
+      "total_sequence_length": 1282710657,
       "chromosome_count": 11,
       "genus": "Oxystoma",
       "family": "Brentidae",
@@ -56771,9 +56981,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130851",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56787,7 +56998,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "ilAsaAeth1.hap1.1",
-      "total_sequence_length": 732853604,
+      "total_sequence_length": 732838305,
       "chromosome_count": 31,
       "genus": "Asarta",
       "family": "Pyralidae",
@@ -56802,9 +57013,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130741",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56818,7 +57030,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "iyBatClav1.hap1.1",
-      "total_sequence_length": 230316870,
+      "total_sequence_length": 230284683,
       "chromosome_count": 12,
       "genus": "Bathythrix",
       "family": "Ichneumonidae",
@@ -56833,9 +57045,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130671",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56849,7 +57062,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "ilAgrSimp1.hap1.1",
-      "total_sequence_length": 631347826,
+      "total_sequence_length": 631332471,
       "chromosome_count": 31,
       "genus": "Agrotis",
       "family": "Noctuidae",
@@ -56864,9 +57077,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130681",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56880,7 +57094,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "ilArgDile1.hap1.1",
-      "total_sequence_length": 510829046,
+      "total_sequence_length": 510809762,
       "chromosome_count": 46,
       "genus": "Argyresthia",
       "family": "Argyresthiidae",
@@ -56895,9 +57109,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130841",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56911,7 +57126,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "ilMomProp1.hap1.1",
-      "total_sequence_length": 519400799,
+      "total_sequence_length": 519385462,
       "chromosome_count": 31,
       "genus": "Mompha",
       "family": "Momphidae",
@@ -56926,9 +57141,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130661",
         "group": "Animals",
         "sequence_release_date": "2026-12-05",
@@ -56942,7 +57158,7 @@
       "release_date": "2026-12-05",
       "assembly_level": "Chromosome",
       "assembly_name": "wxNotSpea1.1",
-      "total_sequence_length": 1231428891,
+      "total_sequence_length": 1231412583,
       "chromosome_count": 16,
       "genus": "Notomastus",
       "family": "Capitellidae",
@@ -57267,9 +57483,10 @@
     {
       "source_provenance": {
         "sources": [
-          "assembly_index"
+          "assembly_index",
+          "datasets"
         ],
-        "metadata_pending": true,
+        "metadata_pending": false,
         "assembly_uid": "40130781",
         "group": "Fungi",
         "sequence_release_date": "2026-12-03",
@@ -57283,7 +57500,7 @@
       "release_date": "2026-12-03",
       "assembly_level": "Chromosome",
       "assembly_name": "gpVerConi1.1",
-      "total_sequence_length": 45034695,
+      "total_sequence_length": 44803479,
       "chromosome_count": 25,
       "genus": "Verpa",
       "family": "Morchellaceae",
@@ -61480,6 +61697,38 @@
         "page_url": "https://commons.wikimedia.org/wiki/File:Aspitates_ochrearia.jpg",
         "credit": "This image is created by user Joop de Bakker at Waarneming.nl, a source of nature observations in the Netherlands. · CC BY 3.0",
         "matched_name": "Aspitates ochrearia"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index",
+          "datasets"
+        ],
+        "metadata_pending": false,
+        "assembly_uid": "40145861",
+        "group": "Animals",
+        "sequence_release_date": "2026-11-25",
+        "assembly_publication_date": "2026-12-07"
+      },
+      "group": "Animals",
+      "accession": "GCA_062104577.1",
+      "organism_name": "Cathorops melanopus",
+      "common_name": "dark sea catfish",
+      "tax_id": 1077199,
+      "release_date": "2026-11-25",
+      "assembly_level": "Chromosome",
+      "assembly_name": "fCatMel1.hap1",
+      "total_sequence_length": 1868013005,
+      "chromosome_count": 28,
+      "genus": "Cathorops",
+      "family": "Ariidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cathorops_hypophthalmus_SI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Cathorops_hypophthalmus_SI.jpg",
+        "credit": "D Ross Robertson · Public domain",
+        "matched_name": "Cathorops"
       }
     },
     {
@@ -120796,11 +121045,15 @@
     },
     {
       "source_provenance": {
-        "group": "Animals",
         "sources": [
-          "datasets"
+          "assembly_index"
         ],
-        "metadata_pending": false
+        "metadata_pending": true,
+        "assembly_uid": "34793031",
+        "group": "Animals",
+        "sequence_release_date": "2026-07-16",
+        "assembly_publication_date": "2026-07-16",
+        "biosample_enriched": true
       },
       "group": "Animals",
       "accession": "GCA_059469395.1",
@@ -195796,523 +196049,16 @@
       "assembly_name": "ASM5384339v1",
       "total_sequence_length": 43540238,
       "chromosome_count": 12
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199685.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "E2_v2",
-      "total_sequence_length": 15138326,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199675.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "A827",
-      "total_sequence_length": 15536093,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199665.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Complete Genome",
-      "assembly_name": "G11_v2",
-      "total_sequence_length": 15333787,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199645.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "H718",
-      "total_sequence_length": 15438582,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199635.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "A727",
-      "total_sequence_length": 15667328,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199625.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "D119",
-      "total_sequence_length": 15738432,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199615.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "H44",
-      "total_sequence_length": 15524416,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199605.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Complete Genome",
-      "assembly_name": "RCC4222",
-      "total_sequence_length": 15192876,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199595.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "A1_v2",
-      "total_sequence_length": 15332201,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199575.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Complete Genome",
-      "assembly_name": "RCC685_v2",
-      "total_sequence_length": 15938751,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199565.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "RCC1868_v2",
-      "total_sequence_length": 15685779,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199555.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "C2_v2",
-      "total_sequence_length": 15171383,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199545.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "RCC5417_v2",
-      "total_sequence_length": 15378783,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199525.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "A818",
-      "total_sequence_length": 15602224,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199515.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Complete Genome",
-      "assembly_name": "B8_v2",
-      "total_sequence_length": 15200413,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199505.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "C218",
-      "total_sequence_length": 15761254,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199495.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Complete Genome",
-      "assembly_name": "A8_v2",
-      "total_sequence_length": 15408027,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199475.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "B218",
-      "total_sequence_length": 15702977,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199465.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "RCC4752_v2",
-      "total_sequence_length": 15391428,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199455.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "B518",
-      "total_sequence_length": 15389679,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199445.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "RCC1615_v2",
-      "total_sequence_length": 15405326,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199435.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "E318",
-      "total_sequence_length": 15777776,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199425.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "RCC1613_v2",
-      "total_sequence_length": 15479435,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_964199415.1",
-      "organism_name": "Bathycoccus prasinos",
-      "common_name": null,
-      "tax_id": 41875,
-      "release_date": "2025-12-03",
-      "assembly_level": "Complete Genome",
-      "assembly_name": "G2_v2",
-      "total_sequence_length": 15161107,
-      "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_053813895.1",
-      "organism_name": "Theobroma cacao",
-      "common_name": "cacao",
-      "tax_id": 3641,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ASM5381389v1",
-      "total_sequence_length": 413957861,
-      "chromosome_count": 10
-    },
-    {
-      "source_provenance": {
-        "group": "Plants",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Plants",
-      "accession": "GCA_053813885.1",
-      "organism_name": "Theobroma cacao",
-      "common_name": "cacao",
-      "tax_id": 3641,
-      "release_date": "2025-12-03",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ASM5381388v1",
-      "total_sequence_length": 417693076,
-      "chromosome_count": 10
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_053813585.1",
-      "organism_name": "Premnas biaculeatus",
-      "common_name": "spinecheek anemonefish",
-      "tax_id": 80991,
-      "release_date": "2025-12-03",
-      "assembly_level": "Complete Genome",
-      "assembly_name": "ASM5381358v1",
-      "total_sequence_length": 884393502,
-      "chromosome_count": 24
     }
   ],
   "annotations": {
     "in_progress": [
+      {
+        "species": "Rawlinsonia verreauxii alpina",
+        "status": "Automated processing in progress",
+        "freeze_date": "2026-12-04",
+        "assembly": "Melb_Lvalp"
+      },
       {
         "species": "Crocodylus siamensis",
         "status": "In sequence databases In Gene On the FTP",
@@ -196342,12 +196088,6 @@
         "status": "Automated processing in progress",
         "freeze_date": "2026-12-04",
         "assembly": "LIB_Ocor1"
-      },
-      {
-        "species": "Rawlinsonia verreauxii alpina",
-        "status": "Automated processing in progress",
-        "freeze_date": "2026-12-04",
-        "assembly": "Melb_Lvalp"
       }
     ],
     "recent_completed": [
@@ -196555,11 +196295,6 @@
         "species": "Pelodiscus sinensis",
         "release_date": "2026-10-29",
         "assembly": "ASM5242630v1 (GCF_052426305.1)"
-      },
-      {
-        "species": "Bombyx mandarina",
-        "release_date": "2026-10-27",
-        "assembly": "ASM3026744v2 (GCF_030267445.1)"
       }
     ]
   },
@@ -201983,6 +201718,7 @@
     "Agapetes malipoensis": "2026-11-30",
     "Ricordea yuma": "2026-11-21",
     "Stiphodon ornatus": "2026-11-25",
+    "Cathorops melanopus": "2026-11-25",
     "Chiloglottis trapeziformis": "2026-07-22",
     "Isoetes baodongii": "2026-12-01",
     "Pulsatrix perspicillata": "2026-12-01",
@@ -201999,6 +201735,10 @@
     "Rasbora kalochroma": "2026-12-04",
     "Bombus lepidus": "2026-12-04",
     "Pseudexostoma brachysoma": "2026-12-06",
+    "Choloepus hoffmanni": "2026-12-07",
+    "Perilla frutescens": "2026-12-07",
+    "Pichia sp. B9627-1": "2026-12-07",
+    "Bulinus truncatus": "2026-12-07",
     "Plasmodium chabaudi chabaudi": "2016-11-23",
     "Plasmodium berghei ANKA": "2019-06-14",
     "Plasmodium yoelii": "2014-08-27",
@@ -213837,6 +213577,42 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Swammerdamia_caesiella_BOLD.JPG",
       "credit": "Jeremy deWaard, University of British Columbia · CC BY 3.0",
       "matched_name": "Swammerdamia"
+    },
+    "Cathorops melanopus": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cathorops_hypophthalmus_SI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cathorops_hypophthalmus_SI.jpg",
+      "credit": "D Ross Robertson · Public domain",
+      "matched_name": "Cathorops"
+    },
+    "Choloepus hoffmanni": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Hoffmann%27s_two-toed_sloth_%28Choloepus_hoffmanni%29_male_1.jpg/960px-Hoffmann%27s_two-toed_sloth_%28Choloepus_hoffmanni%29_male_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Hoffmann%27s_two-toed_sloth_(Choloepus_hoffmanni)_male_1.jpg",
+      "credit": "Charles J. Sharp · CC BY-SA 4.0",
+      "matched_name": "Choloepus hoffmanni"
+    },
+    "Orycteropus afer": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Porcs_formiguers_%28Orycteropus_afer%29.jpg/960px-Porcs_formiguers_%28Orycteropus_afer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Porcs_formiguers_(Orycteropus_afer).jpg",
+      "credit": "MontageMan · CC BY 2.0",
+      "matched_name": "Orycteropus afer"
+    },
+    "Perilla frutescens": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Perilla_frutescens%27_foliage.jpg/960px-Perilla_frutescens%27_foliage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Perilla_frutescens%27_foliage.jpg",
+      "credit": "User:Dalgial · CC BY-SA 3.0",
+      "matched_name": "Perilla frutescens"
+    },
+    "Pichia sp. B9627-1": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Pichia_pastoris_%28Zhang_2017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pichia_pastoris_(Zhang_2017).jpg",
+      "credit": "Jianguo Zhang and Taiyu Liu · CC BY 4.0",
+      "matched_name": "Pichia"
+    },
+    "Bulinus truncatus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_%28Michaud%2C_1829%29_-_Planorbidae_-_Mollusc_shell.jpeg/960px-Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_%28Michaud%2C_1829%29_-_Planorbidae_-_Mollusc_shell.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.373336_-_Bulinus_truncatus_contortus_(Michaud,_1829)_-_Planorbidae_-_Mollusc_shell.jpeg",
+      "credit": "Michaud, 1829 · CC0",
+      "matched_name": "Bulinus truncatus"
     }
   },
   "taxonomy_cache": {
@@ -224715,9 +224491,6 @@
       "phylum": "Arthropoda",
       "kingdom": "Metazoa"
     },
-    "3591738": {},
-    "3361322": {},
-    "3705915": {},
     "1194550": {
       "_source": "datasets_taxonomy_v1",
       "fallback_common_name": "ray-finned fishes",
@@ -224727,8 +224500,6 @@
       "phylum": "Chordata",
       "kingdom": "Metazoa"
     },
-    "3570203": {},
-    "3267912": {},
     "3900480": {
       "_source": "datasets_taxonomy_v1",
       "fallback_common_name": "segmented worms",
@@ -224863,10 +224634,69 @@
       "family": "Yponomeutidae",
       "phylum": "Arthropoda",
       "kingdom": "Metazoa"
-    }
+    },
+    "3591738": {},
+    "1077199": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "dark sea catfish",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Cathorops",
+      "family": "Ariidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "3361322": {},
+    "3705915": {},
+    "9358": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "Hoffmann's two-fingered sloth",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Choloepus",
+      "family": "Megalonychidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "9818": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "aardvark",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Orycteropus",
+      "family": "Orycteropodidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "48386": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "beefsteak plant",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Perilla",
+      "family": "Lamiaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "3904689": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "budding yeasts & allies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Pichia",
+      "family": "Pichiaceae",
+      "phylum": "Ascomycota",
+      "kingdom": "Fungi"
+    },
+    "55810": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "gastropods",
+      "fallback_common_name_source": "group_name",
+      "genus": "Bulinus",
+      "family": "Planorbidae",
+      "phylum": "Mollusca",
+      "kingdom": "Metazoa"
+    },
+    "3570203": {},
+    "3267912": {}
   },
   "assembly_sources": {
-    "overlapping_or_superseded_rows_removed": 512,
+    "overlapping_or_superseded_rows_removed": 538,
     "date_conflicts": [
       {
         "accession": "GCA_062067050.1",
@@ -224884,37 +224714,26 @@
         "datasets_date": "2026-08-03"
       }
     ],
-    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/08\"[GRLS]:\"2026/12/08\"[GRLS] OR \"2026/11/08\"[SRDT]:\"2026/12/08\"[SRDT] OR \"2026/11/08\"[UPDT]:\"2026/12/08\"[UPDT])",
-    "matched_uids": 532,
-    "held_uids_rechecked": 2,
-    "generated_at": "2026-12-08T15:29:39.163737+00:00",
-    "datasets_rows": 19918,
-    "assembly_index_rows": 532,
-    "merged_assemblies": 19938,
-    "unique_accession_stems": 19938,
+    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/09\"[GRLS]:\"2026/12/09\"[GRLS] OR \"2026/11/09\"[SRDT]:\"2026/12/09\"[SRDT] OR \"2026/11/09\"[UPDT]:\"2026/12/09\"[UPDT])",
+    "matched_uids": 541,
+    "held_uids_rechecked": 20,
+    "generated_at": "2026-12-09T17:55:08.748096+00:00",
+    "datasets_rows": 19942,
+    "assembly_index_rows": 541,
+    "merged_assemblies": 19945,
+    "unique_accession_stems": 19945,
     "pending_metadata_accessions": [
+      "GCA_059469395.1",
       "GCA_062108292.1",
-      "GCA_062109646.1",
-      "GCA_062111842.1",
-      "GCA_990209701.1",
-      "GCA_990209706.1",
-      "GCA_990209710.1",
-      "GCA_990209716.1",
-      "GCA_990209722.1",
-      "GCA_990209723.1",
-      "GCA_990209730.1",
-      "GCA_990209733.1",
-      "GCA_990209734.1",
-      "GCA_990209742.1",
-      "GCA_990209843.1",
-      "GCA_990210448.1",
-      "GCA_990210450.1",
-      "GCA_990210454.1",
-      "GCA_990210456.1",
-      "GCA_990210458.1",
-      "GCA_990210459.1"
+      "GCA_062109646.1"
     ],
     "pending_records": [
+      {
+        "accession": "GCA_059469395.1",
+        "species": "Acomys dimidiatus",
+        "release_date": "2026-07-16",
+        "level": "Chromosome"
+      },
       {
         "accession": "GCA_062108292.1",
         "species": "Hemidactylus mabouia",
@@ -224926,116 +224745,8 @@
         "species": "Oreochromis mossambicus",
         "release_date": "2026-12-04",
         "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_062111842.1",
-        "species": "Pseudexostoma brachysoma",
-        "release_date": "2026-12-06",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990209701.1",
-        "species": "Notomastus sp. A-DWMDYE8QI",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990209706.1",
-        "species": "Harmothoe sp. A-XEH1EC5OP",
-        "release_date": "2026-12-06",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990209710.1",
-        "species": "Verpa conica",
-        "release_date": "2026-12-03",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990209716.1",
-        "species": "Mompha propinquella",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990209722.1",
-        "species": "Argyresthia dilectella",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990209723.1",
-        "species": "Agrotis simplonia",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990209730.1",
-        "species": "Ypsolopha parenthesella",
-        "release_date": "2026-12-06",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990209733.1",
-        "species": "Bathythrix claviger",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990209734.1",
-        "species": "Asarta aethiopella",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990209742.1",
-        "species": "Oxystoma cerdo",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990209843.1",
-        "species": "Harmothoe sp. A-XEH1EC5OP",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990210448.1",
-        "species": "Colostygia olivata",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990210450.1",
-        "species": "Saturnia pavoniella",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990210454.1",
-        "species": "Catoptria petrificella",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990210456.1",
-        "species": "Saturnia pavoniella",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990210458.1",
-        "species": "Xanthorhoe abrasaria",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
-      },
-      {
-        "accession": "GCA_990210459.1",
-        "species": "Swammerdamia compunctella",
-        "release_date": "2026-12-05",
-        "level": "Chromosome"
       }
     ],
-    "previous_dashboard_assemblies": 19920
+    "previous_dashboard_assemblies": 19938
   }
 }
