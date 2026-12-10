@@ -1,5 +1,5 @@
 {
-  "overlapping_or_superseded_rows_removed": 538,
+  "overlapping_or_superseded_rows_removed": 529,
   "date_conflicts": [
     {
       "accession": "GCA_062067050.1",
@@ -17,24 +17,61 @@
       "datasets_date": "2026-08-03"
     }
   ],
-  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/09\"[GRLS]:\"2026/12/09\"[GRLS] OR \"2026/11/09\"[SRDT]:\"2026/12/09\"[SRDT] OR \"2026/11/09\"[UPDT]:\"2026/12/09\"[UPDT])",
-  "matched_uids": 541,
-  "held_uids_rechecked": 20,
-  "generated_at": "2026-12-09T17:55:08.748096+00:00",
-  "datasets_rows": 19942,
-  "assembly_index_rows": 541,
-  "merged_assemblies": 19945,
-  "unique_accession_stems": 19945,
+  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/10\"[GRLS]:\"2026/12/10\"[GRLS] OR \"2026/11/10\"[SRDT]:\"2026/12/10\"[SRDT] OR \"2026/11/10\"[UPDT]:\"2026/12/10\"[UPDT])",
+  "matched_uids": 568,
+  "held_uids_rechecked": 3,
+  "generated_at": "2026-12-10T19:39:59.673531+00:00",
+  "datasets_rows": 19937,
+  "assembly_index_rows": 568,
+  "merged_assemblies": 19976,
+  "unique_accession_stems": 19976,
   "pending_metadata_accessions": [
-    "GCA_059469395.1",
+    "GCA_016647705.2",
     "GCA_062108292.1",
-    "GCA_062109646.1"
+    "GCA_062109646.1",
+    "GCA_062113235.1",
+    "GCA_062113317.1",
+    "GCA_062113356.1",
+    "GCA_062113591.1",
+    "GCA_062113592.1",
+    "GCA_062114173.1",
+    "GCA_062114555.1",
+    "GCA_062114559.1",
+    "GCA_062114565.1",
+    "GCA_062114571.1",
+    "GCA_062114586.1",
+    "GCA_062114591.1",
+    "GCA_062114592.1",
+    "GCA_062114663.1",
+    "GCA_062114664.1",
+    "GCA_062114716.1",
+    "GCA_062114717.1",
+    "GCA_062114718.1",
+    "GCA_062115316.1",
+    "GCA_062115317.1",
+    "GCA_062115318.1",
+    "GCA_062115319.1",
+    "GCA_062115320.1",
+    "GCA_062115321.1",
+    "GCA_062115322.1",
+    "GCA_062115323.1",
+    "GCA_062115327.1",
+    "GCA_062115334.1",
+    "GCA_062115336.1",
+    "GCA_062115337.1",
+    "GCA_062115346.1",
+    "GCA_062115349.1",
+    "GCA_917499995.1",
+    "GCA_964147875.1",
+    "GCA_964204685.1",
+    "GCA_965153465.1",
+    "GCA_986550925.1"
   ],
   "pending_records": [
     {
-      "accession": "GCA_059469395.1",
-      "species": "Acomys dimidiatus",
-      "release_date": "2026-07-16",
+      "accession": "GCA_016647705.2",
+      "species": "Eucommia ulmoides",
+      "release_date": "2026-12-08",
       "level": "Chromosome"
     },
     {
@@ -48,7 +85,229 @@
       "species": "Oreochromis mossambicus",
       "release_date": "2026-12-04",
       "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062113235.1",
+      "species": "Crotalus pyrrhus",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062113317.1",
+      "species": "Anabropsis maguanensis",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062113356.1",
+      "species": "Rosa roxburghii",
+      "release_date": "2026-12-08",
+      "level": "Complete Genome"
+    },
+    {
+      "accession": "GCA_062113591.1",
+      "species": "Mimus polyglottos",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062113592.1",
+      "species": "Mimus polyglottos",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114173.1",
+      "species": "Helicobasidium mompa",
+      "release_date": "2026-12-08",
+      "level": "Complete Genome"
+    },
+    {
+      "accession": "GCA_062114555.1",
+      "species": "Asperuginoides axillaris",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114559.1",
+      "species": "Cletus punctiger",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114565.1",
+      "species": "Planorbella trivolvis",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114571.1",
+      "species": "Hordeum vulgare f. agriocrithon",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114586.1",
+      "species": "Hordeum vulgare f. agriocrithon",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114591.1",
+      "species": "Hordeum vulgare f. agriocrithon",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114592.1",
+      "species": "Alternaria solani f. sp. lactucae",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114663.1",
+      "species": "Indoplanorbis exustus",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114664.1",
+      "species": "Biomphalaria straminea",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114716.1",
+      "species": "Nepeta cataria",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114717.1",
+      "species": "Nepeta tuberosa",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062114718.1",
+      "species": "Nepeta racemosa",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115316.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115317.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115318.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115319.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115320.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115321.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115322.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115323.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115327.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115334.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115336.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Complete Genome"
+    },
+    {
+      "accession": "GCA_062115337.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115346.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062115349.1",
+      "species": "Phytophthora ramorum",
+      "release_date": "2026-12-08",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_917499995.1",
+      "species": "Ichneumon xanthorius",
+      "release_date": "2021-10-15",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_964147875.1",
+      "species": "Cepaea nemoralis",
+      "release_date": "2024-06-06",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_964204685.1",
+      "species": "Caenorhabditis sp. DF5070",
+      "release_date": "2024-07-27",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_965153465.1",
+      "species": "Orthotrichum diaphanum",
+      "release_date": "2025-03-02",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_986550925.1",
+      "species": "Astatotilapia calliptera",
+      "release_date": "2026-08-22",
+      "level": "Chromosome"
     }
   ],
-  "previous_dashboard_assemblies": 19938
+  "previous_dashboard_assemblies": 19945
 }
