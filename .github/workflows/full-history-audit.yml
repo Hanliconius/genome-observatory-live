@@ -108,6 +108,41 @@ jobs:
           print(json.dumps(result,indent=2))
           print("PUBLISHED_SPECIES_MILESTONE_END")
           PY
+      - name: Identify 20000th published assembly (date then accession)
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from collections import Counter
+          d=json.loads(Path("data/dashboard.json").read_text(encoding="utf-8"))
+          target=20000
+          n=int(d["summary"]["all"]["assemblies"])
+          daily=sorted(d["daily"],key=lambda r:r["date"])
+          counted=sum(int(r["assemblies"]) for r in daily)
+          if counted!=n:raise RuntimeError(f"Daily counts {counted} != dashboard {n}")
+          if n<target:raise RuntimeError(f"Milestone not reached: {n}")
+          previous=0
+          for row in daily:
+              count=int(row["assemblies"])
+              if previous+count >= target:
+                  day=row["date"]
+                  in_day=target-previous
+                  break
+              previous+=count
+          else:raise RuntimeError("Milestone day missing")
+          rows=[r for r in d.get("recent_assemblies",[]) if r.get("release_date")==day and r.get("accession")]
+          rows.sort(key=lambda r:r["accession"])
+          if len(rows)!=count:raise RuntimeError(f"Only {len(rows)} recent records for {day}, expected {count}")
+          if len({r["accession"].split(".")[0] for r in rows})!=len(rows):raise RuntimeError("Duplicate accession stems on milestone day")
+          selected=rows[in_day-1]
+          fields=("accession","organism_name","release_date","tax_id","common_name","assembly_level","assembly_name","submitter","bioproject_accession")
+          cleaned=lambda r:{k:r.get(k) for k in fields if r.get(k) is not None}
+          result={"snapshot_generated_at":d.get("generated_at"),"published_assemblies":n,"milestone_rank":target,"ordering":"All qualifying published assemblies sorted by release_date then accession","milestone_date":day,"assemblies_before_day":previous,"assemblies_on_day":count,"rank_on_day":in_day,"milestone":cleaned(selected),"neighboring_records":[{"overall_rank":previous+i+1,**cleaned(r)} for i,r in enumerate(rows) if abs(previous+i+1-target)<=3]}
+          Path("audit-results/published_assembly_milestone_20000.json").write_text(json.dumps(result,indent=2)+"\\n")
+          print("PUBLISHED_ASSEMBLY_20000_BEGIN")
+          print(json.dumps(result,indent=2))
+          print("PUBLISHED_ASSEMBLY_20000_END")
+          PY
       - name: Add audit report to job summary
         if: always()
         run: |
