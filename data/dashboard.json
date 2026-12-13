@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T19:39:22.110575+00:00",
+  "generated_at": "2026-12-13T19:03:13.549124+00:00",
   "metadata_schema_version": 2,
   "summary": {
     "week": {
-      "assemblies": 98,
-      "species": 66,
-      "first_time_species": 45
+      "assemblies": 96,
+      "species": 64,
+      "first_time_species": 44
     },
     "year": {
-      "assemblies": 6543,
-      "species": 3993,
+      "assemblies": 6544,
+      "species": 3994,
       "first_time_species": 3389
     },
     "all": {
-      "assemblies": 20025,
+      "assemblies": 20026,
       "species": 11208,
       "first_time_species": 11208
     }
@@ -55043,7 +55043,7 @@
       "date": "2026-06-04",
       "assemblies": 70,
       "species": 50,
-      "first_time_species": 34
+      "first_time_species": 33
     },
     {
       "date": "2026-06-05",
@@ -56181,12 +56181,18 @@
     },
     {
       "date": "2026-12-11",
+      "assemblies": 1,
+      "species": 1,
+      "first_time_species": 1
+    },
+    {
+      "date": "2026-12-12",
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
@@ -56345,15 +56351,15 @@
     },
     {
       "year": "2026",
-      "assemblies": 6385,
-      "species": 4348,
+      "assemblies": 6386,
+      "species": 4349,
       "first_time_species": 3318
     }
   ],
   "groups_week": [
     {
       "group": "Animals",
-      "count": 49
+      "count": 47
     },
     {
       "group": "Plants",
@@ -56371,7 +56377,7 @@
   "groups_year": [
     {
       "group": "Animals",
-      "count": 4244
+      "count": 4245
     },
     {
       "group": "Plants",
@@ -56389,7 +56395,7 @@
   "groups_all": [
     {
       "group": "Animals",
-      "count": 11498
+      "count": 11499
     },
     {
       "group": "Plants",
@@ -56432,32 +56438,65 @@
         "assembly_index"
       ],
       "metadata_pending": true,
-      "assembly_uid": "40561551",
+      "assembly_uid": "40667021",
       "group": "Animals",
-      "sequence_release_date": "2026-12-10",
-      "assembly_publication_date": "2026-12-10"
+      "sequence_release_date": "2026-12-11",
+      "assembly_publication_date": "2026-12-11",
+      "biosample_enriched": true
     },
     "group": "Animals",
-    "accession": "GCA_062122263.1",
-    "organism_name": "Lepidogalaxias salamandroides",
-    "common_name": "salamanderfish",
-    "tax_id": 89578,
-    "release_date": "2026-12-10",
+    "accession": "GCA_062122818.1",
+    "organism_name": "Dendroctonus rufipennis",
+    "common_name": "spruce beetle",
+    "tax_id": 77170,
+    "release_date": "2026-12-11",
     "assembly_level": "Chromosome",
-    "assembly_name": "ASM62122263v1",
-    "total_sequence_length": 590430181,
-    "chromosome_count": 20,
-    "genus": "Lepidogalaxias",
-    "family": null,
-    "phylum": "Chordata",
+    "assembly_name": "Druf_M_20221006",
+    "total_sequence_length": 270609421,
+    "chromosome_count": 2,
+    "genus": "Dendroctonus",
+    "family": "Curculionidae",
+    "phylum": "Arthropoda",
     "image": {
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Lepidogalaxias.png/960px-Lepidogalaxias.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Lepidogalaxias.png",
-      "credit": "Magdaléna Kostková · CC0",
-      "matched_name": "Lepidogalaxias salamandroides"
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Dendroctonus_micans_beetles.jpg/960px-Dendroctonus_micans_beetles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Dendroctonus_micans_beetles.jpg",
+      "credit": "Jacques Regad, Département de la Santé des Forêts, France · CC BY 3.0 us",
+      "matched_name": "Dendroctonus rufipennis"
     }
   },
   "recent_assemblies": [
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "40667021",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-11",
+        "assembly_publication_date": "2026-12-11",
+        "biosample_enriched": true
+      },
+      "group": "Animals",
+      "accession": "GCA_062122818.1",
+      "organism_name": "Dendroctonus rufipennis",
+      "common_name": "spruce beetle",
+      "tax_id": 77170,
+      "release_date": "2026-12-11",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Druf_M_20221006",
+      "total_sequence_length": 270609421,
+      "chromosome_count": 2,
+      "genus": "Dendroctonus",
+      "family": "Curculionidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Dendroctonus_micans_beetles.jpg/960px-Dendroctonus_micans_beetles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Dendroctonus_micans_beetles.jpg",
+        "credit": "Jacques Regad, Département de la Santé des Forêts, France · CC BY 3.0 us",
+        "matched_name": "Dendroctonus rufipennis"
+      }
+    },
     {
       "source_provenance": {
         "sources": [
@@ -56480,14 +56519,14 @@
       "total_sequence_length": 590430181,
       "chromosome_count": 20,
       "genus": "Lepidogalaxias",
-      "family": null,
       "phylum": "Chordata",
       "image": {
         "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Lepidogalaxias.png/960px-Lepidogalaxias.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "page_url": "https://commons.wikimedia.org/wiki/File:Lepidogalaxias.png",
         "credit": "Magdaléna Kostková · CC0",
         "matched_name": "Lepidogalaxias salamandroides"
-      }
+      },
+      "family": null
     },
     {
       "source_provenance": {
@@ -70528,15 +70567,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37968731",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-12",
-        "assembly_publication_date": "2026-11-12"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062084529.1",
@@ -70560,15 +70595,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37968721",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-12",
-        "assembly_publication_date": "2026-11-12"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062084528.1",
@@ -70624,15 +70655,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37937721",
-        "group": "Plants",
-        "sequence_release_date": "2026-11-11",
-        "assembly_publication_date": "2026-11-12"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_990135664.1",
@@ -119677,15 +119704,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "35048991",
-        "group": "Plants",
-        "sequence_release_date": "2026-08-10",
-        "assembly_publication_date": "2026-08-11"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_059994275.1",
@@ -140076,9 +140099,9 @@
       },
       "group": "Animals",
       "accession": "GCA_057929085.1",
-      "organism_name": "Spinibarbus hollandi",
+      "organism_name": "Spinibarbus caldwelli",
       "common_name": null,
-      "tax_id": 172906,
+      "tax_id": 221414,
       "release_date": "2026-06-04",
       "assembly_level": "Chromosome",
       "assembly_name": "SYSU_Shol_1.0",
@@ -189037,15 +189060,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37950481",
-        "group": "Animals",
-        "sequence_release_date": "2026-01-27",
-        "assembly_publication_date": "2026-11-12"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_965234305.1",
@@ -195520,15 +195539,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "30856731",
-        "group": "Animals",
-        "sequence_release_date": "2025-12-23",
-        "assembly_publication_date": "2025-12-23"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_054136105.1",
@@ -197801,177 +197816,6 @@
       "assembly_name": "kaMicSqua1.1",
       "total_sequence_length": 188886422,
       "chromosome_count": 10
-    },
-    {
-      "source_provenance": {
-        "group": "Other",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Other",
-      "accession": "GCA_977109205.1",
-      "organism_name": "Symbiodinium microadriaticum",
-      "common_name": null,
-      "tax_id": 2951,
-      "release_date": "2025-12-07",
-      "assembly_level": "Chromosome",
-      "assembly_name": "pySymMicr2.1",
-      "total_sequence_length": 829957248,
-      "chromosome_count": 95
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977090075.1",
-      "organism_name": "Rhinesomus triqueter",
-      "common_name": "smooth trunkfish",
-      "tax_id": 1182262,
-      "release_date": "2025-12-07",
-      "assembly_level": "Chromosome",
-      "assembly_name": "fRhiTri1.1",
-      "total_sequence_length": 846516348,
-      "chromosome_count": 24
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977090065.1",
-      "organism_name": "Heterogynis canalensis",
-      "common_name": null,
-      "tax_id": 1085962,
-      "release_date": "2025-12-07",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ilHetCana1.hap1.1",
-      "total_sequence_length": 775690068,
-      "chromosome_count": 14
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977090035.1",
-      "organism_name": "Heterogynis canalensis",
-      "common_name": null,
-      "tax_id": 1085962,
-      "release_date": "2025-12-07",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ilHetCana1.hap2.1",
-      "total_sequence_length": 765211060,
-      "chromosome_count": 14
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977090025.1",
-      "organism_name": "Dichrorampha plumbana",
-      "common_name": null,
-      "tax_id": 2561217,
-      "release_date": "2025-12-07",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ilDicPlub1.hap1.1",
-      "total_sequence_length": 1252732407,
-      "chromosome_count": 28
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977090015.1",
-      "organism_name": "Dichrorampha plumbana",
-      "common_name": null,
-      "tax_id": 2561217,
-      "release_date": "2025-12-07",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ilDicPlub1.hap2.1",
-      "total_sequence_length": 1081881134,
-      "chromosome_count": 26
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977089985.1",
-      "organism_name": "Parasmittina trispinosa",
-      "common_name": null,
-      "tax_id": 2844366,
-      "release_date": "2025-12-07",
-      "assembly_level": "Chromosome",
-      "assembly_name": "tzParTris1.hap1.1",
-      "total_sequence_length": 587671586,
-      "chromosome_count": 11
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977089965.1",
-      "organism_name": "Branchiomma bombyx",
-      "common_name": null,
-      "tax_id": 1367176,
-      "release_date": "2025-12-07",
-      "assembly_level": "Chromosome",
-      "assembly_name": "wsBraBomb5.1",
-      "total_sequence_length": 1268214306,
-      "chromosome_count": 14
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_964417605.2",
-      "organism_name": "Macrothele cretica",
-      "common_name": null,
-      "tax_id": 1518524,
-      "release_date": "2025-12-07",
-      "assembly_level": "Chromosome",
-      "assembly_name": "qqMacCret1.3",
-      "total_sequence_length": 3980117677,
-      "chromosome_count": 47
     }
   ],
   "annotations": {
@@ -197983,10 +197827,16 @@
         "assembly": "ROS_Cfam_2.0_pri"
       },
       {
-        "species": "Larix occidentalis",
-        "status": "Automated processing in progress",
-        "freeze_date": "2026-12-09",
-        "assembly": "vpLarOcci1_p1.1"
+        "species": "Rawlinsonia verreauxii alpina",
+        "status": "In sequence databases In Gene On the FTP",
+        "freeze_date": "2026-12-04",
+        "assembly": "Melb_Lvalp (GCF_050084865.1)"
+      },
+      {
+        "species": "Osmia cornuta",
+        "status": "In sequence databases In Gene On the FTP",
+        "freeze_date": "2026-12-04",
+        "assembly": "LIB_Ocor1 (GCF_062053318.1)"
       },
       {
         "species": "Helianthus annuus",
@@ -197995,16 +197845,10 @@
         "assembly": "ASM4247745v1"
       },
       {
-        "species": "Osmia cornuta",
-        "status": "In sequence databases On the FTP",
-        "freeze_date": "2026-12-04",
-        "assembly": "LIB_Ocor1 (GCF_062053318.1)"
-      },
-      {
-        "species": "Rawlinsonia verreauxii alpina",
-        "status": "In sequence databases On the FTP",
-        "freeze_date": "2026-12-04",
-        "assembly": "Melb_Lvalp (GCF_050084865.1)"
+        "species": "Larix occidentalis",
+        "status": "Automated processing in progress",
+        "freeze_date": "2026-12-09",
+        "assembly": "vpLarOcci1_p1.1"
       },
       {
         "species": "Crocodylus siamensis",
@@ -202982,7 +202826,6 @@
     "Solanum sitiens": "2026-06-04",
     "Solanum juglandifolium": "2026-06-04",
     "Solanum ochranthum": "2026-06-04",
-    "Spinibarbus hollandi": "2026-06-04",
     "Liasis olivaceus olivaceus": "2026-06-04",
     "Lutjanus malabaricus": "2026-06-04",
     "Liparis atlanticus": "2026-06-04",
@@ -203684,6 +203527,7 @@
     "Crypticerya genistae": "2026-12-09",
     "Drepanis coccinea": "2026-12-09",
     "Lepidogalaxias salamandroides": "2026-12-10",
+    "Dendroctonus rufipennis": "2026-12-11",
     "Plasmodium chabaudi chabaudi": "2016-11-23",
     "Plasmodium berghei ANKA": "2019-06-14",
     "Plasmodium yoelii": "2014-08-27",
@@ -215918,6 +215762,12 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Potamogeton_praelongus.jpeg",
       "credit": "Kristian Peters -- Fabelfroh 09:03, 11 October 2006 (UTC) · CC BY-SA 3.0",
       "matched_name": "Potamogeton praelongus"
+    },
+    "Dendroctonus rufipennis": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Dendroctonus_micans_beetles.jpg/960px-Dendroctonus_micans_beetles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Dendroctonus_micans_beetles.jpg",
+      "credit": "Jacques Regad, Département de la Santé des Forêts, France · CC BY 3.0 us",
+      "matched_name": "Dendroctonus rufipennis"
     }
   },
   "taxonomy_cache": {
@@ -227537,10 +227387,19 @@
       "family": "Potamogetonaceae",
       "phylum": "Streptophyta",
       "kingdom": "Viridiplantae"
+    },
+    "77170": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "spruce beetle",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Dendroctonus",
+      "family": "Curculionidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
     }
   },
   "assembly_sources": {
-    "overlapping_or_superseded_rows_removed": 596,
+    "overlapping_or_superseded_rows_removed": 585,
     "date_conflicts": [
       {
         "accession": "GCA_062067050.1",
@@ -227563,18 +227422,19 @@
         "datasets_date": "2026-10-21"
       }
     ],
-    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/12\"[GRLS]:\"2026/12/12\"[GRLS] OR \"2026/11/12\"[SRDT]:\"2026/12/12\"[SRDT] OR \"2026/11/12\"[UPDT]:\"2026/12/12\"[UPDT])",
-    "matched_uids": 611,
-    "held_uids_rechecked": 7,
-    "generated_at": "2026-12-12T19:38:23.635442+00:00",
+    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/13\"[GRLS]:\"2026/12/13\"[GRLS] OR \"2026/11/13\"[SRDT]:\"2026/12/13\"[SRDT] OR \"2026/11/13\"[UPDT]:\"2026/12/13\"[UPDT])",
+    "matched_uids": 601,
+    "held_uids_rechecked": 16,
+    "generated_at": "2026-12-13T19:03:02.962725+00:00",
     "datasets_rows": 20010,
-    "assembly_index_rows": 611,
-    "merged_assemblies": 20025,
-    "unique_accession_stems": 20025,
+    "assembly_index_rows": 601,
+    "merged_assemblies": 20026,
+    "unique_accession_stems": 20026,
     "pending_metadata_accessions": [
       "GCA_062108292.1",
       "GCA_062109646.1",
       "GCA_062122263.1",
+      "GCA_062122818.1",
       "GCA_977066015.2",
       "GCA_986639505.1",
       "GCA_990135488.1",
@@ -227606,6 +227466,12 @@
         "accession": "GCA_062122263.1",
         "species": "Lepidogalaxias salamandroides",
         "release_date": "2026-12-10",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062122818.1",
+        "species": "Dendroctonus rufipennis",
+        "release_date": "2026-12-11",
         "level": "Chromosome"
       },
       {
@@ -227687,6 +227553,6 @@
         "level": "Chromosome"
       }
     ],
-    "previous_dashboard_assemblies": 19976
+    "previous_dashboard_assemblies": 20025
   }
 }
