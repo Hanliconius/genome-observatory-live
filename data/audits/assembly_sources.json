@@ -1,5 +1,5 @@
 {
-  "overlapping_or_superseded_rows_removed": 581,
+  "overlapping_or_superseded_rows_removed": 585,
   "date_conflicts": [
     {
       "accession": "GCA_062067050.1",
@@ -22,143 +22,241 @@
       "datasets_date": "2026-10-21"
     }
   ],
-  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/14\"[GRLS]:\"2026/12/14\"[GRLS] OR \"2026/11/14\"[SRDT]:\"2026/12/14\"[SRDT] OR \"2026/11/14\"[UPDT]:\"2026/12/14\"[UPDT])",
-  "matched_uids": 598,
-  "held_uids_rechecked": 17,
-  "generated_at": "2026-12-14T20:50:07.743912+00:00",
-  "datasets_rows": 20010,
-  "assembly_index_rows": 598,
-  "merged_assemblies": 20027,
-  "unique_accession_stems": 20027,
+  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/16\"[GRLS]:\"2026/12/16\"[GRLS] OR \"2026/11/16\"[SRDT]:\"2026/12/16\"[SRDT] OR \"2026/11/16\"[UPDT]:\"2026/12/16\"[UPDT])",
+  "matched_uids": 617,
+  "held_uids_rechecked": 18,
+  "generated_at": "2026-12-16T00:21:42.782860+00:00",
+  "datasets_rows": 20027,
+  "assembly_index_rows": 617,
+  "merged_assemblies": 20059,
+  "unique_accession_stems": 20059,
   "pending_metadata_accessions": [
-    "GCA_062108292.1",
-    "GCA_062109646.1",
-    "GCA_062122263.1",
-    "GCA_062122818.1",
-    "GCA_062123564.1",
-    "GCA_977066015.2",
-    "GCA_986639505.1",
-    "GCA_990135488.1",
-    "GCA_990135665.1",
-    "GCA_990210553.1",
-    "GCA_990210554.1",
-    "GCA_990210556.1",
-    "GCA_990210749.1",
-    "GCA_990210755.1",
-    "GCA_990210756.1",
-    "GCA_990210761.1",
-    "GCA_990210764.1",
-    "GCA_990210766.1"
+    "GCA_987086435.1",
+    "GCA_990135484.1",
+    "GCA_990135486.1",
+    "GCA_990135487.1",
+    "GCA_990135659.1",
+    "GCA_990211475.1",
+    "GCA_990211477.1",
+    "GCA_990211478.1",
+    "GCA_990211479.1",
+    "GCA_990211484.1",
+    "GCA_990211485.1",
+    "GCA_990211487.1",
+    "GCA_990211495.1",
+    "GCA_990211497.1",
+    "GCA_990211498.1",
+    "GCA_990211499.1",
+    "GCA_990211514.1",
+    "GCA_990211598.1",
+    "GCA_990211783.1",
+    "GCA_990211786.1",
+    "GCA_990211789.1",
+    "GCA_990211825.1",
+    "GCA_990211826.1",
+    "GCA_990211835.1",
+    "GCA_990211870.1",
+    "GCA_990211875.1",
+    "GCA_990211885.1",
+    "GCA_990211888.1",
+    "GCA_990211895.1",
+    "GCA_990211899.1",
+    "GCA_990211900.1",
+    "GCA_990211904.1"
   ],
   "pending_records": [
     {
-      "accession": "GCA_062108292.1",
-      "species": "Hemidactylus mabouia",
-      "release_date": "2026-12-03",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062109646.1",
-      "species": "Oreochromis mossambicus",
-      "release_date": "2026-12-04",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_062122263.1",
-      "species": "Lepidogalaxias salamandroides",
+      "accession": "GCA_987086435.1",
+      "species": "Raja radula",
       "release_date": "2026-12-10",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_062122818.1",
-      "species": "Dendroctonus rufipennis",
-      "release_date": "2026-12-11",
+      "accession": "GCA_990135484.1",
+      "species": "Agriopis bajaria",
+      "release_date": "2026-12-10",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_062123564.1",
-      "species": "Metasequoia glyptostroboides",
+      "accession": "GCA_990135486.1",
+      "species": "Korscheltellus fusconebulosus",
+      "release_date": "2026-12-10",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990135487.1",
+      "species": "Korscheltellus fusconebulosus",
+      "release_date": "2026-12-10",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990135659.1",
+      "species": "Astrophyton muricatum",
+      "release_date": "2026-12-10",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211475.1",
+      "species": "Clubiona trivialis",
+      "release_date": "2026-12-10",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211477.1",
+      "species": "Aethes kyrkii",
+      "release_date": "2026-12-10",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211478.1",
+      "species": "Aethes kyrkii",
+      "release_date": "2026-12-10",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211479.1",
+      "species": "Clepsis spectrana",
+      "release_date": "2026-12-10",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211484.1",
+      "species": "Coenonympha tullia",
+      "release_date": "2026-12-10",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211485.1",
+      "species": "Rosalia alpina",
+      "release_date": "2026-12-10",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211487.1",
+      "species": "Rosalia alpina",
+      "release_date": "2026-12-10",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211495.1",
+      "species": "Parnassius apollo",
+      "release_date": "2026-12-13",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211497.1",
+      "species": "Gomphus vulgatissimus",
+      "release_date": "2026-12-13",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211498.1",
+      "species": "Chrysocrambus craterella",
+      "release_date": "2026-12-13",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211499.1",
+      "species": "Aproaerema sangiella",
+      "release_date": "2026-12-13",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211514.1",
+      "species": "Eana derivana",
+      "release_date": "2026-12-13",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211598.1",
+      "species": "Loboptera troglobia",
+      "release_date": "2026-12-13",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211783.1",
+      "species": "Apamea platinea",
+      "release_date": "2026-12-13",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211786.1",
+      "species": "Phalera bucephaloides",
+      "release_date": "2026-12-13",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990211789.1",
+      "species": "Ancylis paludana",
       "release_date": "2026-12-12",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_977066015.2",
-      "species": "Ostreococcus tauri",
-      "release_date": "2026-12-09",
-      "level": "Complete Genome"
-    },
-    {
-      "accession": "GCA_986639505.1",
-      "species": "Tinca tinca",
-      "release_date": "2026-11-30",
+      "accession": "GCA_990211825.1",
+      "species": "Pegusa lascaris",
+      "release_date": "2026-12-13",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990135488.1",
-      "species": "Pelagomonas sp. RCC1062",
-      "release_date": "2026-12-09",
+      "accession": "GCA_990211826.1",
+      "species": "Bonellia viridis",
+      "release_date": "2026-12-13",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990135665.1",
-      "species": "Castanea sativa",
-      "release_date": "2026-12-07",
+      "accession": "GCA_990211835.1",
+      "species": "Photedes fluxa",
+      "release_date": "2026-12-13",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990210553.1",
-      "species": "Udea uliginosalis",
-      "release_date": "2026-12-07",
+      "accession": "GCA_990211870.1",
+      "species": "Cinclus cinclus",
+      "release_date": "2026-12-13",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990210554.1",
-      "species": "Aphodius pusillus",
-      "release_date": "2026-12-07",
+      "accession": "GCA_990211875.1",
+      "species": "Benthosema glaciale",
+      "release_date": "2026-12-13",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990210556.1",
-      "species": "Ephestia welseriella",
-      "release_date": "2026-12-07",
+      "accession": "GCA_990211885.1",
+      "species": "Benthosema glaciale",
+      "release_date": "2026-12-13",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990210749.1",
-      "species": "Haliclona sp. A-9NQMB700M",
-      "release_date": "2026-12-08",
+      "accession": "GCA_990211888.1",
+      "species": "Cinclus cinclus",
+      "release_date": "2026-12-13",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990210755.1",
-      "species": "Rhigognostis incarnatella",
-      "release_date": "2026-12-08",
+      "accession": "GCA_990211895.1",
+      "species": "Coccothraustes coccothraustes",
+      "release_date": "2026-12-13",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990210756.1",
-      "species": "Medicago littoralis",
-      "release_date": "2026-12-08",
+      "accession": "GCA_990211899.1",
+      "species": "Ciona sp. A-HT8O99VYG",
+      "release_date": "2026-12-13",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990210761.1",
-      "species": "Hadena irregularis",
-      "release_date": "2026-12-08",
+      "accession": "GCA_990211900.1",
+      "species": "Chloris chloris",
+      "release_date": "2026-12-13",
       "level": "Chromosome"
     },
     {
-      "accession": "GCA_990210764.1",
-      "species": "Dioryctria sylvestrella",
-      "release_date": "2026-12-08",
-      "level": "Chromosome"
-    },
-    {
-      "accession": "GCA_990210766.1",
-      "species": "Potamogeton praelongus",
-      "release_date": "2026-12-08",
+      "accession": "GCA_990211904.1",
+      "species": "Chloris chloris",
+      "release_date": "2026-12-13",
       "level": "Chromosome"
     }
   ],
-  "previous_dashboard_assemblies": 20026
+  "previous_dashboard_assemblies": 20027
 }
