@@ -1,5 +1,5 @@
 {
-  "overlapping_or_superseded_rows_removed": 622,
+  "overlapping_or_superseded_rows_removed": 614,
   "date_conflicts": [
     {
       "accession": "GCA_062067050.1",
@@ -12,30 +12,32 @@
       "datasets_date": "2025-02-15"
     },
     {
-      "accession": "GCA_059791555.1",
-      "index_date": "2026-08-04",
-      "datasets_date": "2026-08-03"
-    },
-    {
       "accession": "GCA_062053318.1",
       "index_date": "2026-10-22",
       "datasets_date": "2026-10-21"
     }
   ],
-  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/16\"[GRLS]:\"2026/12/16\"[GRLS] OR \"2026/11/16\"[SRDT]:\"2026/12/16\"[SRDT] OR \"2026/11/16\"[UPDT]:\"2026/12/16\"[UPDT])",
-  "matched_uids": 626,
-  "held_uids_rechecked": 32,
-  "generated_at": "2026-12-16T15:25:21.461775+00:00",
+  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/17\"[GRLS]:\"2026/12/17\"[GRLS] OR \"2026/11/17\"[SRDT]:\"2026/12/17\"[SRDT] OR \"2026/11/17\"[UPDT]:\"2026/12/17\"[UPDT])",
+  "matched_uids": 625,
+  "held_uids_rechecked": 5,
+  "generated_at": "2026-12-17T10:57:45.789348+00:00",
   "datasets_rows": 20059,
-  "assembly_index_rows": 626,
-  "merged_assemblies": 20063,
-  "unique_accession_stems": 20063,
+  "assembly_index_rows": 625,
+  "merged_assemblies": 20070,
+  "unique_accession_stems": 20070,
   "pending_metadata_accessions": [
     "GCA_029574335.2",
     "GCA_062126900.1",
     "GCA_062126925.1",
     "GCA_062126926.1",
-    "GCA_062126992.1"
+    "GCA_062126992.1",
+    "GCA_062128523.1",
+    "GCA_062128524.1",
+    "GCA_062128525.1",
+    "GCA_062128526.1",
+    "GCA_062128564.1",
+    "GCA_062128669.1",
+    "GCA_062128719.1"
   ],
   "pending_records": [
     {
@@ -67,7 +69,49 @@
       "species": "Chrysochus chinensis",
       "release_date": "2026-12-14",
       "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062128523.1",
+      "species": "Malus rockii",
+      "release_date": "2026-12-15",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062128524.1",
+      "species": "Malus rockii",
+      "release_date": "2026-12-15",
+      "level": "Complete Genome"
+    },
+    {
+      "accession": "GCA_062128525.1",
+      "species": "Malus rockii",
+      "release_date": "2026-12-15",
+      "level": "Complete Genome"
+    },
+    {
+      "accession": "GCA_062128526.1",
+      "species": "Ocimum basilicum",
+      "release_date": "2026-12-15",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062128564.1",
+      "species": "Paragonimus proliferus",
+      "release_date": "2026-12-15",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062128669.1",
+      "species": "Eothenomys miletus",
+      "release_date": "2026-12-15",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062128719.1",
+      "species": "Colletotrichum navitas",
+      "release_date": "2026-12-15",
+      "level": "Complete Genome"
     }
   ],
-  "previous_dashboard_assemblies": 20059
+  "previous_dashboard_assemblies": 20063
 }

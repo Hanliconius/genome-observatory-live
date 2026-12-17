@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-16T15:25:37.031375+00:00",
+  "generated_at": "2026-12-17T10:57:59.379320+00:00",
   "metadata_schema_version": 2,
   "summary": {
     "week": {
-      "assemblies": 39,
-      "species": 32,
-      "first_time_species": 26
+      "assemblies": 33,
+      "species": 27,
+      "first_time_species": 19
     },
     "year": {
-      "assemblies": 6581,
-      "species": 4023,
-      "first_time_species": 3413
+      "assemblies": 6563,
+      "species": 4009,
+      "first_time_species": 3401
     },
     "all": {
-      "assemblies": 20063,
-      "species": 11232,
-      "first_time_species": 11232
+      "assemblies": 20070,
+      "species": 11235,
+      "first_time_species": 11235
     }
   },
   "daily": [
@@ -56205,12 +56205,18 @@
     },
     {
       "date": "2026-12-15",
+      "assemblies": 7,
+      "species": 5,
+      "first_time_species": 3
+    },
+    {
+      "date": "2026-12-16",
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
@@ -56369,33 +56375,37 @@
     },
     {
       "year": "2026",
-      "assemblies": 6423,
-      "species": 4379,
-      "first_time_species": 3342
+      "assemblies": 6430,
+      "species": 4384,
+      "first_time_species": 3345
     }
   ],
   "groups_week": [
     {
       "group": "Animals",
-      "count": 37
+      "count": 26
     },
     {
       "group": "Plants",
-      "count": 2
+      "count": 6
+    },
+    {
+      "group": "Fungi",
+      "count": 1
     }
   ],
   "groups_year": [
     {
       "group": "Animals",
-      "count": 4280
+      "count": 4262
     },
     {
       "group": "Plants",
-      "count": 1652
+      "count": 1651
     },
     {
       "group": "Fungi",
-      "count": 496
+      "count": 497
     },
     {
       "group": "Other",
@@ -56405,15 +56415,15 @@
   "groups_all": [
     {
       "group": "Animals",
-      "count": 11534
+      "count": 11536
     },
     {
       "group": "Plants",
-      "count": 5516
+      "count": 5520
     },
     {
       "group": "Fungi",
-      "count": 2535
+      "count": 2536
     },
     {
       "group": "Other",
@@ -56448,33 +56458,257 @@
         "assembly_index"
       ],
       "metadata_pending": true,
-      "assembly_uid": "41256301",
-      "group": "Animals",
-      "sequence_release_date": "2026-12-14",
-      "assembly_publication_date": "2026-12-14",
+      "assembly_uid": "41445591",
+      "group": "Fungi",
+      "sequence_release_date": "2026-12-15",
+      "assembly_publication_date": "2026-12-15",
       "biosample_enriched": true
     },
-    "group": "Animals",
-    "accession": "GCA_062126992.1",
-    "organism_name": "Chrysochus chinensis",
-    "common_name": "beetles",
-    "tax_id": 224318,
-    "release_date": "2026-12-14",
-    "assembly_level": "Chromosome",
-    "assembly_name": "ASM62126992v1",
-    "total_sequence_length": 2260233943,
-    "chromosome_count": 10,
-    "genus": "Chrysochus",
-    "family": "Chrysomelidae",
-    "phylum": "Arthropoda",
+    "group": "Fungi",
+    "accession": "GCA_062128719.1",
+    "organism_name": "Colletotrichum navitas",
+    "common_name": "ascomycete fungi",
+    "tax_id": 681940,
+    "release_date": "2026-12-15",
+    "assembly_level": "Complete Genome",
+    "assembly_name": "CBS125086_T2T",
+    "total_sequence_length": 65587743,
+    "chromosome_count": 16,
+    "genus": "Colletotrichum",
+    "family": "Glomerellaceae",
+    "phylum": "Ascomycota",
     "image": {
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Chrysochus_chinensis.jpg/960px-Chrysochus_chinensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Chrysochus_chinensis.jpg",
-      "credit": "iNaturalist user: bsmouse · CC BY 4.0",
-      "matched_name": "Chrysochus chinensis"
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Colletotrichum_lindemuthianum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Colletotrichum_lindemuthianum.jpg",
+      "credit": "David B. Langston, University of Georgia, Bugwood.org · CC BY 3.0",
+      "matched_name": "Colletotrichum"
     }
   },
   "recent_assemblies": [
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "41445591",
+        "group": "Fungi",
+        "sequence_release_date": "2026-12-15",
+        "assembly_publication_date": "2026-12-15",
+        "biosample_enriched": true
+      },
+      "group": "Fungi",
+      "accession": "GCA_062128719.1",
+      "organism_name": "Colletotrichum navitas",
+      "common_name": "ascomycete fungi",
+      "tax_id": 681940,
+      "release_date": "2026-12-15",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "CBS125086_T2T",
+      "total_sequence_length": 65587743,
+      "chromosome_count": 16,
+      "genus": "Colletotrichum",
+      "family": "Glomerellaceae",
+      "phylum": "Ascomycota",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Colletotrichum_lindemuthianum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Colletotrichum_lindemuthianum.jpg",
+        "credit": "David B. Langston, University of Georgia, Bugwood.org · CC BY 3.0",
+        "matched_name": "Colletotrichum"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "41434381",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-15",
+        "assembly_publication_date": "2026-12-15",
+        "biosample_enriched": true
+      },
+      "group": "Animals",
+      "accession": "GCA_062128669.1",
+      "organism_name": "Eothenomys miletus",
+      "common_name": "Yunnan red-backed vole",
+      "tax_id": 259054,
+      "release_date": "2026-12-15",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62128669v1",
+      "total_sequence_length": 2824766793,
+      "chromosome_count": 28,
+      "genus": "Eothenomys",
+      "family": "Cricetidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Eothenomys_melanogaster_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Eothenomys_melanogaster_1.jpg",
+        "credit": "Paul Huet (1803-1869) · Public domain",
+        "matched_name": "Eothenomys"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "41425471",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-15",
+        "assembly_publication_date": "2026-12-15",
+        "biosample_enriched": true
+      },
+      "group": "Animals",
+      "accession": "GCA_062128564.1",
+      "organism_name": "Paragonimus proliferus",
+      "common_name": "flatworms",
+      "tax_id": 463144,
+      "release_date": "2026-12-15",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Pproliferus_genome_v1.0",
+      "total_sequence_length": 1091036153,
+      "chromosome_count": 11,
+      "genus": "Paragonimus",
+      "family": "Troglotrematidae",
+      "phylum": "Platyhelminthes",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Paragonimus_westermanii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Paragonimus_westermanii.jpg",
+        "credit": "original work – Patrick Manson (1844–1922)\nderivate work – Ash-and-smoke · Public domain",
+        "matched_name": "Paragonimus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "41404511",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-15",
+        "assembly_publication_date": "2026-12-15",
+        "biosample_enriched": true
+      },
+      "group": "Plants",
+      "accession": "GCA_062128526.1",
+      "organism_name": "Ocimum basilicum",
+      "common_name": "sweet basil",
+      "tax_id": 39350,
+      "release_date": "2026-12-15",
+      "assembly_level": "Chromosome",
+      "assembly_name": "RUT_ObNewton_V2",
+      "total_sequence_length": 2101088754,
+      "chromosome_count": 26,
+      "genus": "Ocimum",
+      "family": "Lamiaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Basil-Basilico-Ocimum_basilicum-albahaca.jpg/960px-Basil-Basilico-Ocimum_basilicum-albahaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Basil-Basilico-Ocimum_basilicum-albahaca.jpg",
+        "credit": "Castielli · CC BY-SA 3.0",
+        "matched_name": "Ocimum basilicum"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "41403701",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-15",
+        "assembly_publication_date": "2026-12-15",
+        "biosample_enriched": true
+      },
+      "group": "Plants",
+      "accession": "GCA_062128525.1",
+      "organism_name": "Malus rockii",
+      "common_name": "eudicots",
+      "tax_id": 470517,
+      "release_date": "2026-12-15",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "ASM62128525v1",
+      "total_sequence_length": 610270435,
+      "chromosome_count": 17,
+      "genus": "Malus",
+      "family": "Rosaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Malus_rockii_kz03.jpg/960px-Malus_rockii_kz03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Malus_rockii_kz03.jpg",
+        "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0",
+        "matched_name": "Malus rockii"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "41427851",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-15",
+        "assembly_publication_date": "2026-12-15",
+        "biosample_enriched": true
+      },
+      "group": "Plants",
+      "accession": "GCA_062128524.1",
+      "organism_name": "Malus rockii",
+      "common_name": "eudicots",
+      "tax_id": 470517,
+      "release_date": "2026-12-15",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "ASM62128524v1",
+      "total_sequence_length": 658402240,
+      "chromosome_count": 17,
+      "genus": "Malus",
+      "family": "Rosaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Malus_rockii_kz03.jpg/960px-Malus_rockii_kz03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Malus_rockii_kz03.jpg",
+        "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0",
+        "matched_name": "Malus rockii"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "41403531",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-15",
+        "assembly_publication_date": "2026-12-15",
+        "biosample_enriched": true
+      },
+      "group": "Plants",
+      "accession": "GCA_062128523.1",
+      "organism_name": "Malus rockii",
+      "common_name": "eudicots",
+      "tax_id": 470517,
+      "release_date": "2026-12-15",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62128523v1",
+      "total_sequence_length": 629432765,
+      "chromosome_count": 17,
+      "genus": "Malus",
+      "family": "Rosaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Malus_rockii_kz03.jpg/960px-Malus_rockii_kz03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Malus_rockii_kz03.jpg",
+        "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0",
+        "matched_name": "Malus rockii"
+      }
+    },
     {
       "source_provenance": {
         "sources": [
@@ -70879,15 +71113,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38119031",
-        "group": "Plants",
-        "sequence_release_date": "2026-11-16",
-        "assembly_publication_date": "2026-11-16"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_062087892.1",
@@ -70911,15 +71141,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38118481",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-16",
-        "assembly_publication_date": "2026-11-16"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062087863.1",
@@ -70943,15 +71169,11 @@
     },
     {
       "source_provenance": {
+        "group": "Fungi",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38118491",
-        "group": "Fungi",
-        "sequence_release_date": "2026-11-16",
-        "assembly_publication_date": "2026-11-16"
+        "metadata_pending": false
       },
       "group": "Fungi",
       "accession": "GCA_062087862.1",
@@ -70975,15 +71197,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38118411",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-16",
-        "assembly_publication_date": "2026-11-16"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062087850.1",
@@ -71007,15 +71225,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38118311",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-16",
-        "assembly_publication_date": "2026-11-16"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062087848.1",
@@ -71039,15 +71253,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38114851",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-16",
-        "assembly_publication_date": "2026-11-16"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062087655.1",
@@ -71071,15 +71281,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38114821",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-16",
-        "assembly_publication_date": "2026-11-16"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062087654.1",
@@ -122428,15 +122634,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "34942741",
-        "group": "Plants",
-        "sequence_release_date": "2026-08-04",
-        "assembly_publication_date": "2026-08-04"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_059791555.1",
@@ -198831,28 +199033,28 @@
   "annotations": {
     "in_progress": [
       {
+        "species": "Helianthus annuus",
+        "status": "In sequence databases On the FTP",
+        "freeze_date": "2026-12-09",
+        "assembly": "ASM4247745v1 (GCF_042477455.1)"
+      },
+      {
         "species": "Canis lupus familiaris",
         "status": "Automated processing in progress",
         "freeze_date": "2026-12-11",
         "assembly": "ROS_Cfam_2.0_pri"
       },
       {
-        "species": "Larix occidentalis",
-        "status": "In sequence databases On the FTP",
-        "freeze_date": "2026-12-09",
-        "assembly": "vpLarOcci1_p1.1 (GCF_054347415.1)"
-      },
-      {
-        "species": "Helianthus annuus",
-        "status": "Automated processing in progress",
-        "freeze_date": "2026-12-09",
-        "assembly": "ASM4247745v1"
-      },
-      {
         "species": "Cavia porcellus",
         "status": "Automated processing in progress",
         "freeze_date": "2026-12-14",
         "assembly": "ASM62101037v1"
+      },
+      {
+        "species": "Larix occidentalis",
+        "status": "In sequence databases On the FTP",
+        "freeze_date": "2026-12-09",
+        "assembly": "vpLarOcci1_p1.1 (GCF_054347415.1)"
       },
       {
         "species": "Crocodylus siamensis",
@@ -199031,16 +199233,6 @@
         "species": "Hydra viridissima",
         "release_date": "2026-11-05",
         "assembly": "HvirCarnegie_v1 (GCF_058129835.1)"
-      },
-      {
-        "species": "Colias eurytheme",
-        "release_date": "2026-11-04",
-        "assembly": "ilColEury1 Martin Lab GWU primary (GCF_061535395.1)"
-      },
-      {
-        "species": "Crocodylus siamensis",
-        "release_date": "2026-11-04",
-        "assembly": "ASM5211081v1"
       }
     ]
   },
@@ -204514,6 +204706,9 @@
     "Dendroctonus rufipennis": "2026-12-11",
     "Metasequoia glyptostroboides": "2026-12-12",
     "Chrysochus chinensis": "2026-12-14",
+    "Paragonimus proliferus": "2026-12-15",
+    "Eothenomys miletus": "2026-12-15",
+    "Colletotrichum navitas": "2026-12-15",
     "Plasmodium chabaudi chabaudi": "2016-11-23",
     "Plasmodium berghei ANKA": "2019-06-14",
     "Plasmodium yoelii": "2014-08-27",
@@ -216956,6 +217151,36 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Chrysochus_chinensis.jpg",
       "credit": "iNaturalist user: bsmouse · CC BY 4.0",
       "matched_name": "Chrysochus chinensis"
+    },
+    "Malus rockii": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Malus_rockii_kz03.jpg/960px-Malus_rockii_kz03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Malus_rockii_kz03.jpg",
+      "credit": "Krzysztof Ziarnek, Kenraiz · CC BY-SA 4.0",
+      "matched_name": "Malus rockii"
+    },
+    "Ocimum basilicum": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Basil-Basilico-Ocimum_basilicum-albahaca.jpg/960px-Basil-Basilico-Ocimum_basilicum-albahaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Basil-Basilico-Ocimum_basilicum-albahaca.jpg",
+      "credit": "Castielli · CC BY-SA 3.0",
+      "matched_name": "Ocimum basilicum"
+    },
+    "Paragonimus proliferus": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Paragonimus_westermanii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Paragonimus_westermanii.jpg",
+      "credit": "original work – Patrick Manson (1844–1922)\nderivate work – Ash-and-smoke · Public domain",
+      "matched_name": "Paragonimus"
+    },
+    "Eothenomys miletus": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Eothenomys_melanogaster_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Eothenomys_melanogaster_1.jpg",
+      "credit": "Paul Huet (1803-1869) · Public domain",
+      "matched_name": "Eothenomys"
+    },
+    "Colletotrichum navitas": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Colletotrichum_lindemuthianum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Colletotrichum_lindemuthianum.jpg",
+      "credit": "David B. Langston, University of Georgia, Bugwood.org · CC BY 3.0",
+      "matched_name": "Colletotrichum"
     }
   },
   "taxonomy_cache": {
@@ -228854,10 +229079,55 @@
       "family": "Chrysomelidae",
       "phylum": "Arthropoda",
       "kingdom": "Metazoa"
+    },
+    "470517": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Malus",
+      "family": "Rosaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "39350": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "sweet basil",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Ocimum",
+      "family": "Lamiaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "463144": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "flatworms",
+      "fallback_common_name_source": "group_name",
+      "genus": "Paragonimus",
+      "family": "Troglotrematidae",
+      "phylum": "Platyhelminthes",
+      "kingdom": "Metazoa"
+    },
+    "259054": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "Yunnan red-backed vole",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Eothenomys",
+      "family": "Cricetidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "681940": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "ascomycete fungi",
+      "fallback_common_name_source": "group_name",
+      "genus": "Colletotrichum",
+      "family": "Glomerellaceae",
+      "phylum": "Ascomycota",
+      "kingdom": "Fungi"
     }
   },
   "assembly_sources": {
-    "overlapping_or_superseded_rows_removed": 622,
+    "overlapping_or_superseded_rows_removed": 614,
     "date_conflicts": [
       {
         "accession": "GCA_062067050.1",
@@ -228870,30 +229140,32 @@
         "datasets_date": "2025-02-15"
       },
       {
-        "accession": "GCA_059791555.1",
-        "index_date": "2026-08-04",
-        "datasets_date": "2026-08-03"
-      },
-      {
         "accession": "GCA_062053318.1",
         "index_date": "2026-10-22",
         "datasets_date": "2026-10-21"
       }
     ],
-    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/16\"[GRLS]:\"2026/12/16\"[GRLS] OR \"2026/11/16\"[SRDT]:\"2026/12/16\"[SRDT] OR \"2026/11/16\"[UPDT]:\"2026/12/16\"[UPDT])",
-    "matched_uids": 626,
-    "held_uids_rechecked": 32,
-    "generated_at": "2026-12-16T15:25:21.461775+00:00",
+    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/17\"[GRLS]:\"2026/12/17\"[GRLS] OR \"2026/11/17\"[SRDT]:\"2026/12/17\"[SRDT] OR \"2026/11/17\"[UPDT]:\"2026/12/17\"[UPDT])",
+    "matched_uids": 625,
+    "held_uids_rechecked": 5,
+    "generated_at": "2026-12-17T10:57:45.789348+00:00",
     "datasets_rows": 20059,
-    "assembly_index_rows": 626,
-    "merged_assemblies": 20063,
-    "unique_accession_stems": 20063,
+    "assembly_index_rows": 625,
+    "merged_assemblies": 20070,
+    "unique_accession_stems": 20070,
     "pending_metadata_accessions": [
       "GCA_029574335.2",
       "GCA_062126900.1",
       "GCA_062126925.1",
       "GCA_062126926.1",
-      "GCA_062126992.1"
+      "GCA_062126992.1",
+      "GCA_062128523.1",
+      "GCA_062128524.1",
+      "GCA_062128525.1",
+      "GCA_062128526.1",
+      "GCA_062128564.1",
+      "GCA_062128669.1",
+      "GCA_062128719.1"
     ],
     "pending_records": [
       {
@@ -228925,8 +229197,50 @@
         "species": "Chrysochus chinensis",
         "release_date": "2026-12-14",
         "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062128523.1",
+        "species": "Malus rockii",
+        "release_date": "2026-12-15",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062128524.1",
+        "species": "Malus rockii",
+        "release_date": "2026-12-15",
+        "level": "Complete Genome"
+      },
+      {
+        "accession": "GCA_062128525.1",
+        "species": "Malus rockii",
+        "release_date": "2026-12-15",
+        "level": "Complete Genome"
+      },
+      {
+        "accession": "GCA_062128526.1",
+        "species": "Ocimum basilicum",
+        "release_date": "2026-12-15",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062128564.1",
+        "species": "Paragonimus proliferus",
+        "release_date": "2026-12-15",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062128669.1",
+        "species": "Eothenomys miletus",
+        "release_date": "2026-12-15",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062128719.1",
+        "species": "Colletotrichum navitas",
+        "release_date": "2026-12-15",
+        "level": "Complete Genome"
       }
     ],
-    "previous_dashboard_assemblies": 20059
+    "previous_dashboard_assemblies": 20063
   }
 }
