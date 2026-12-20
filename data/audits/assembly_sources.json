@@ -1,5 +1,5 @@
 {
-  "overlapping_or_superseded_rows_removed": 502,
+  "overlapping_or_superseded_rows_removed": 494,
   "date_conflicts": [
     {
       "accession": "GCA_062067050.1",
@@ -17,14 +17,14 @@
       "datasets_date": "2026-10-21"
     }
   ],
-  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/19\"[GRLS]:\"2026/12/19\"[GRLS] OR \"2026/11/19\"[SRDT]:\"2026/12/19\"[SRDT] OR \"2026/11/19\"[UPDT]:\"2026/12/19\"[UPDT])",
-  "matched_uids": 544,
-  "held_uids_rechecked": 12,
-  "generated_at": "2026-12-19T10:01:39.427488+00:00",
+  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/20\"[GRLS]:\"2026/12/20\"[GRLS] OR \"2026/11/20\"[SRDT]:\"2026/12/20\"[SRDT] OR \"2026/11/20\"[UPDT]:\"2026/12/20\"[UPDT])",
+  "matched_uids": 540,
+  "held_uids_rechecked": 44,
+  "generated_at": "2026-12-20T10:07:57.289518+00:00",
   "datasets_rows": 20059,
-  "assembly_index_rows": 544,
-  "merged_assemblies": 20101,
-  "unique_accession_stems": 20101,
+  "assembly_index_rows": 540,
+  "merged_assemblies": 20103,
+  "unique_accession_stems": 20103,
   "pending_metadata_accessions": [
     "GCA_029574335.2",
     "GCA_056551065.2",
@@ -68,6 +68,10 @@
     "GCA_062131094.1",
     "GCA_062131511.1",
     "GCA_062132388.1",
+    "GCA_062133654.1",
+    "GCA_062133925.1",
+    "GCA_062133926.1",
+    "GCA_062133927.1",
     "GCA_990211770.1",
     "GCA_990211847.1"
   ],
@@ -325,6 +329,30 @@
       "level": "Complete Genome"
     },
     {
+      "accession": "GCA_062133654.1",
+      "species": "Pistacia atlantica",
+      "release_date": "2026-12-18",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062133925.1",
+      "species": "Rhodiola rosea",
+      "release_date": "2026-12-18",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062133926.1",
+      "species": "Petaurus papuanus",
+      "release_date": "2026-12-18",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062133927.1",
+      "species": "Petaurus papuanus",
+      "release_date": "2026-12-18",
+      "level": "Chromosome"
+    },
+    {
       "accession": "GCA_990211770.1",
       "species": "Phalera bucephaloides",
       "release_date": "2026-12-14",
@@ -337,5 +365,5 @@
       "level": "Chromosome"
     }
   ],
-  "previous_dashboard_assemblies": 20070
+  "previous_dashboard_assemblies": 20101
 }

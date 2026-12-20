@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-19T10:02:15.181678+00:00",
+  "generated_at": "2026-12-20T10:08:15.054890+00:00",
   "metadata_schema_version": 2,
   "summary": {
     "week": {
-      "assemblies": 59,
-      "species": 43,
-      "first_time_species": 31
+      "assemblies": 44,
+      "species": 31,
+      "first_time_species": 21
     },
     "year": {
       "assemblies": 6572,
-      "species": 4015,
-      "first_time_species": 3408
+      "species": 4016,
+      "first_time_species": 3407
     },
     "all": {
-      "assemblies": 20101,
-      "species": 11253,
-      "first_time_species": 11253
+      "assemblies": 20103,
+      "species": 11254,
+      "first_time_species": 11254
     }
   },
   "daily": [
@@ -54657,9 +54657,9 @@
     },
     {
       "date": "2026-04-01",
-      "assemblies": 53,
-      "species": 37,
-      "first_time_species": 29
+      "assemblies": 51,
+      "species": 36,
+      "first_time_species": 28
     },
     {
       "date": "2026-04-02",
@@ -56223,12 +56223,18 @@
     },
     {
       "date": "2026-12-18",
+      "assemblies": 4,
+      "species": 3,
+      "first_time_species": 2
+    },
+    {
+      "date": "2026-12-19",
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
@@ -56387,19 +56393,19 @@
     },
     {
       "year": "2026",
-      "assemblies": 6461,
-      "species": 4406,
-      "first_time_species": 3363
+      "assemblies": 6463,
+      "species": 4408,
+      "first_time_species": 3364
     }
   ],
   "groups_week": [
     {
       "group": "Animals",
-      "count": 49
+      "count": 32
     },
     {
       "group": "Plants",
-      "count": 9
+      "count": 11
     },
     {
       "group": "Fungi",
@@ -56409,11 +56415,11 @@
   "groups_year": [
     {
       "group": "Animals",
-      "count": 4269
+      "count": 4268
     },
     {
       "group": "Plants",
-      "count": 1654
+      "count": 1656
     },
     {
       "group": "Fungi",
@@ -56421,7 +56427,7 @@
     },
     {
       "group": "Other",
-      "count": 152
+      "count": 151
     }
   ],
   "groups_all": [
@@ -56431,7 +56437,7 @@
     },
     {
       "group": "Plants",
-      "count": 5523
+      "count": 5525
     },
     {
       "group": "Fungi",
@@ -56470,33 +56476,158 @@
         "assembly_index"
       ],
       "metadata_pending": true,
-      "assembly_uid": "41794691",
+      "assembly_uid": "41991981",
       "group": "Animals",
-      "sequence_release_date": "2026-12-17",
-      "assembly_publication_date": "2026-12-17",
-      "biosample_enriched": true
+      "sequence_release_date": "2026-12-18",
+      "assembly_publication_date": "2026-12-18"
     },
     "group": "Animals",
-    "accession": "GCA_062131511.1",
-    "organism_name": "Zyginidia eremita",
-    "common_name": "true bugs",
-    "tax_id": 3737399,
-    "release_date": "2026-12-17",
+    "accession": "GCA_062133927.1",
+    "organism_name": "Petaurus papuanus",
+    "common_name": "marsupials",
+    "tax_id": 3370536,
+    "release_date": "2026-12-18",
     "assembly_level": "Chromosome",
-    "assembly_name": "ASM62131511v1",
-    "total_sequence_length": 1322081695,
-    "chromosome_count": 10,
-    "genus": "Zyginidia",
-    "family": "Cicadellidae",
-    "phylum": "Arthropoda",
+    "assembly_name": "ASM62133927v1",
+    "total_sequence_length": 3378332572,
+    "chromosome_count": 11,
+    "genus": "Petaurus",
+    "family": "Petauridae",
+    "phylum": "Chordata",
     "image": {
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Zyginidia_eremita_%2810.3897-zookeys.736.20883%29_Figure_5.jpg/960px-Zyginidia_eremita_%2810.3897-zookeys.736.20883%29_Figure_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Zyginidia_eremita_(10.3897-zookeys.736.20883)_Figure_5.jpg",
-      "credit": "Li Q, Hu H, Triapitsyn S, Yi L, Lu J (2018) Anagrus dmitrievi sp. n. (Hymenoptera, Mymaridae), an egg parasitoid of Zyginidia eremita (Hemiptera, Cicadellidae), a pest of maize in Xinjiang, China. ZooKeys 736: 43-57. https://doi.org/10.3897/zookeys.736.20883 · CC BY 4.0",
-      "matched_name": "Zyginidia eremita"
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Distribution_Petaurus_papuanus.jpg/960px-Distribution_Petaurus_papuanus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Distribution_Petaurus_papuanus.jpg",
+      "credit": "Haplochromis · CC BY-SA 4.0",
+      "matched_name": "Petaurus papuanus"
     }
   },
   "recent_assemblies": [
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "41991981",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-18"
+      },
+      "group": "Animals",
+      "accession": "GCA_062133927.1",
+      "organism_name": "Petaurus papuanus",
+      "common_name": "marsupials",
+      "tax_id": 3370536,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62133927v1",
+      "total_sequence_length": 3378332572,
+      "chromosome_count": 11,
+      "genus": "Petaurus",
+      "family": "Petauridae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Distribution_Petaurus_papuanus.jpg/960px-Distribution_Petaurus_papuanus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Distribution_Petaurus_papuanus.jpg",
+        "credit": "Haplochromis · CC BY-SA 4.0",
+        "matched_name": "Petaurus papuanus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "41991951",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-18"
+      },
+      "group": "Animals",
+      "accession": "GCA_062133926.1",
+      "organism_name": "Petaurus papuanus",
+      "common_name": "marsupials",
+      "tax_id": 3370536,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62133926v1",
+      "total_sequence_length": 3311178520,
+      "chromosome_count": 11,
+      "genus": "Petaurus",
+      "family": "Petauridae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Distribution_Petaurus_papuanus.jpg/960px-Distribution_Petaurus_papuanus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Distribution_Petaurus_papuanus.jpg",
+        "credit": "Haplochromis · CC BY-SA 4.0",
+        "matched_name": "Petaurus papuanus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "41990351",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-18",
+        "biosample_enriched": true
+      },
+      "group": "Plants",
+      "accession": "GCA_062133925.1",
+      "organism_name": "Rhodiola rosea",
+      "common_name": "eudicots",
+      "tax_id": 203015,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62133925v1",
+      "total_sequence_length": 572609175,
+      "chromosome_count": 11,
+      "genus": "Rhodiola",
+      "family": "Crassulaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Rhodiola_rosea_%28Montage_s3%29.jpg/960px-Rhodiola_rosea_%28Montage_s3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Rhodiola_rosea_(Montage_s3).jpg",
+        "credit": "Alpsdake · CC BY-SA 4.0",
+        "matched_name": "Rhodiola rosea"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "41977681",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-18",
+        "biosample_enriched": true
+      },
+      "group": "Plants",
+      "accession": "GCA_062133654.1",
+      "organism_name": "Pistacia atlantica",
+      "common_name": "eudicots",
+      "tax_id": 434234,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62133654v1",
+      "total_sequence_length": 353653458,
+      "chromosome_count": 15,
+      "genus": "Pistacia",
+      "family": "Anacardiaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pistacia_atlantica_%28Ein_Ovdat%29.JPG/960px-Pistacia_atlantica_%28Ein_Ovdat%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pistacia_atlantica_(Ein_Ovdat).JPG",
+        "credit": "איתן פרמן · CC BY-SA 3.0",
+        "matched_name": "Pistacia atlantica"
+      }
+    },
     {
       "source_provenance": {
         "sources": [
@@ -70030,15 +70161,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38234371",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-19",
-        "assembly_publication_date": "2026-11-19"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062093096.1",
@@ -70062,15 +70189,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38234381",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-19",
-        "assembly_publication_date": "2026-11-19"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062093095.1",
@@ -100878,15 +101001,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "35803881",
-        "group": "Animals",
-        "sequence_release_date": "2026-09-14",
-        "assembly_publication_date": "2026-09-15"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_988265205.1",
@@ -131932,15 +132051,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "34520481",
-        "group": "Animals",
-        "sequence_release_date": "2026-07-04",
-        "assembly_publication_date": "2026-07-06"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_984569965.1",
@@ -132183,15 +132298,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38204141",
-        "group": "Animals",
-        "sequence_release_date": "2026-07-03",
-        "assembly_publication_date": "2026-11-19"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062091701.1",
@@ -132206,15 +132317,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38203841",
-        "group": "Animals",
-        "sequence_release_date": "2026-07-03",
-        "assembly_publication_date": "2026-11-19"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062091672.1",
@@ -132229,15 +132336,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38203391",
-        "group": "Animals",
-        "sequence_release_date": "2026-07-03",
-        "assembly_publication_date": "2026-11-19"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062091653.1",
@@ -132252,15 +132355,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38203051",
-        "group": "Animals",
-        "sequence_release_date": "2026-07-03",
-        "assembly_publication_date": "2026-11-19"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062091627.1",
@@ -146058,15 +146157,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "33502991",
-        "group": "Plants",
-        "sequence_release_date": "2026-05-14",
-        "assembly_publication_date": "2026-05-14"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_057512225.1",
@@ -169680,52 +169775,6 @@
       "assembly_name": "fHetAcr1.hap2",
       "total_sequence_length": 681452074,
       "chromosome_count": 24
-    },
-    {
-      "source_provenance": {
-        "sources": [
-          "assembly_index",
-          "datasets"
-        ],
-        "metadata_pending": false,
-        "assembly_uid": "32615201",
-        "group": "Animals",
-        "sequence_release_date": "2026-04-01",
-        "assembly_publication_date": "2026-04-01"
-      },
-      "group": "Animals",
-      "accession": "GCA_056506805.1",
-      "organism_name": "Pristigenys meyeri",
-      "common_name": null,
-      "tax_id": 1609310,
-      "release_date": "2026-04-01",
-      "assembly_level": "Chromosome",
-      "assembly_name": "fPriMey1.hap1",
-      "total_sequence_length": 833899124,
-      "chromosome_count": 24
-    },
-    {
-      "source_provenance": {
-        "sources": [
-          "assembly_index",
-          "datasets"
-        ],
-        "metadata_pending": false,
-        "assembly_uid": "32615191",
-        "group": "Animals",
-        "sequence_release_date": "2026-04-01",
-        "assembly_publication_date": "2026-04-01"
-      },
-      "group": "Animals",
-      "accession": "GCA_056506795.1",
-      "organism_name": "Pristigenys meyeri",
-      "common_name": null,
-      "tax_id": 1609310,
-      "release_date": "2026-04-01",
-      "assembly_level": "Chromosome",
-      "assembly_name": "fPriMey1.hap2",
-      "total_sequence_length": 839101591,
-      "chromosome_count": 25
     },
     {
       "source_provenance": {
@@ -199497,6 +199546,18 @@
   "annotations": {
     "in_progress": [
       {
+        "species": "Cavia porcellus",
+        "status": "In sequence databases On the FTP",
+        "freeze_date": "2026-12-14",
+        "assembly": "ASM62101037v1 (GCF_062101037.1)"
+      },
+      {
+        "species": "Centroscyllium fabricii",
+        "status": "Automated processing in progress",
+        "freeze_date": "2026-12-17",
+        "assembly": "sCenFab1_p1.2"
+      },
+      {
         "species": "Ichthyophis bannanicus",
         "status": "Automated processing in progress",
         "freeze_date": "2026-12-17",
@@ -199507,12 +199568,6 @@
         "status": "In sequence databases",
         "freeze_date": "2026-12-11",
         "assembly": "ROS_Cfam_2.0_pri (GCF_062019780.1)"
-      },
-      {
-        "species": "Cavia porcellus",
-        "status": "In sequence databases On the FTP",
-        "freeze_date": "2026-12-14",
-        "assembly": "ASM62101037v1 (GCF_062101037.1)"
       },
       {
         "species": "Desmognathus fuscus",
@@ -199531,12 +199586,6 @@
         "status": "In sequence databases In Gene On the FTP",
         "freeze_date": "2026-12-09",
         "assembly": "vpLarOcci1_p1.1 (GCF_054347415.1)"
-      },
-      {
-        "species": "Centroscyllium fabricii",
-        "status": "Automated processing in progress",
-        "freeze_date": "2026-12-17",
-        "assembly": "sCenFab1_p1.2"
       },
       {
         "species": "Helianthus annuus",
@@ -204270,7 +204319,6 @@
     "Pseudocrenilabrus nicholsi": "2026-04-01",
     "Steatocranus casuarius": "2026-04-01",
     "Choerodon rubescens": "2026-04-01",
-    "Pristigenys meyeri": "2026-04-01",
     "Heteroscarus acroptilus": "2026-04-01",
     "Trachinops noarlungae": "2026-04-01",
     "Lethrinus laticaudatus": "2026-04-01",
@@ -205199,6 +205247,8 @@
     "Hynobius yiwuensis": "2026-12-17",
     "Zyginidia eremita": "2026-12-17",
     "Rhabditophanes diutinus": "2026-12-17",
+    "Rhodiola rosea": "2026-12-18",
+    "Petaurus papuanus": "2026-12-18",
     "Plasmodium chabaudi chabaudi": "2016-11-23",
     "Plasmodium berghei ANKA": "2019-06-14",
     "Plasmodium yoelii": "2014-08-27",
@@ -217780,6 +217830,24 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Elk-telemark.jpg",
       "credit": "Badzil · CC BY-SA 3.0",
       "matched_name": "Alces alces"
+    },
+    "Pistacia atlantica": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pistacia_atlantica_%28Ein_Ovdat%29.JPG/960px-Pistacia_atlantica_%28Ein_Ovdat%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pistacia_atlantica_(Ein_Ovdat).JPG",
+      "credit": "איתן פרמן · CC BY-SA 3.0",
+      "matched_name": "Pistacia atlantica"
+    },
+    "Rhodiola rosea": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Rhodiola_rosea_%28Montage_s3%29.jpg/960px-Rhodiola_rosea_%28Montage_s3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Rhodiola_rosea_(Montage_s3).jpg",
+      "credit": "Alpsdake · CC BY-SA 4.0",
+      "matched_name": "Rhodiola rosea"
+    },
+    "Petaurus papuanus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Distribution_Petaurus_papuanus.jpg/960px-Distribution_Petaurus_papuanus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Distribution_Petaurus_papuanus.jpg",
+      "credit": "Haplochromis · CC BY-SA 4.0",
+      "matched_name": "Petaurus papuanus"
     }
   },
   "taxonomy_cache": {
@@ -229885,10 +229953,37 @@
       "family": "Cervidae",
       "phylum": "Chordata",
       "kingdom": "Metazoa"
+    },
+    "434234": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Pistacia",
+      "family": "Anacardiaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "203015": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Rhodiola",
+      "family": "Crassulaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "3370536": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "marsupials",
+      "fallback_common_name_source": "group_name",
+      "genus": "Petaurus",
+      "family": "Petauridae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
     }
   },
   "assembly_sources": {
-    "overlapping_or_superseded_rows_removed": 502,
+    "overlapping_or_superseded_rows_removed": 494,
     "date_conflicts": [
       {
         "accession": "GCA_062067050.1",
@@ -229906,14 +230001,14 @@
         "datasets_date": "2026-10-21"
       }
     ],
-    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/19\"[GRLS]:\"2026/12/19\"[GRLS] OR \"2026/11/19\"[SRDT]:\"2026/12/19\"[SRDT] OR \"2026/11/19\"[UPDT]:\"2026/12/19\"[UPDT])",
-    "matched_uids": 544,
-    "held_uids_rechecked": 12,
-    "generated_at": "2026-12-19T10:01:39.427488+00:00",
+    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/20\"[GRLS]:\"2026/12/20\"[GRLS] OR \"2026/11/20\"[SRDT]:\"2026/12/20\"[SRDT] OR \"2026/11/20\"[UPDT]:\"2026/12/20\"[UPDT])",
+    "matched_uids": 540,
+    "held_uids_rechecked": 44,
+    "generated_at": "2026-12-20T10:07:57.289518+00:00",
     "datasets_rows": 20059,
-    "assembly_index_rows": 544,
-    "merged_assemblies": 20101,
-    "unique_accession_stems": 20101,
+    "assembly_index_rows": 540,
+    "merged_assemblies": 20103,
+    "unique_accession_stems": 20103,
     "pending_metadata_accessions": [
       "GCA_029574335.2",
       "GCA_056551065.2",
@@ -229957,6 +230052,10 @@
       "GCA_062131094.1",
       "GCA_062131511.1",
       "GCA_062132388.1",
+      "GCA_062133654.1",
+      "GCA_062133925.1",
+      "GCA_062133926.1",
+      "GCA_062133927.1",
       "GCA_990211770.1",
       "GCA_990211847.1"
     ],
@@ -230214,6 +230313,30 @@
         "level": "Complete Genome"
       },
       {
+        "accession": "GCA_062133654.1",
+        "species": "Pistacia atlantica",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062133925.1",
+        "species": "Rhodiola rosea",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062133926.1",
+        "species": "Petaurus papuanus",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062133927.1",
+        "species": "Petaurus papuanus",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
         "accession": "GCA_990211770.1",
         "species": "Phalera bucephaloides",
         "release_date": "2026-12-14",
@@ -230226,6 +230349,6 @@
         "level": "Chromosome"
       }
     ],
-    "previous_dashboard_assemblies": 20070
+    "previous_dashboard_assemblies": 20101
   }
 }
