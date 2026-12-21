@@ -1,5 +1,5 @@
 {
-  "overlapping_or_superseded_rows_removed": 494,
+  "overlapping_or_superseded_rows_removed": 450,
   "date_conflicts": [
     {
       "accession": "GCA_062067050.1",
@@ -17,14 +17,14 @@
       "datasets_date": "2026-10-21"
     }
   ],
-  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/20\"[GRLS]:\"2026/12/20\"[GRLS] OR \"2026/11/20\"[SRDT]:\"2026/12/20\"[SRDT] OR \"2026/11/20\"[UPDT]:\"2026/12/20\"[UPDT])",
-  "matched_uids": 540,
-  "held_uids_rechecked": 44,
-  "generated_at": "2026-12-20T10:07:57.289518+00:00",
+  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/21\"[GRLS]:\"2026/12/21\"[GRLS] OR \"2026/11/21\"[SRDT]:\"2026/12/21\"[SRDT] OR \"2026/11/21\"[UPDT]:\"2026/12/21\"[UPDT])",
+  "matched_uids": 497,
+  "held_uids_rechecked": 48,
+  "generated_at": "2026-12-21T11:47:33.333156+00:00",
   "datasets_rows": 20059,
-  "assembly_index_rows": 540,
-  "merged_assemblies": 20103,
-  "unique_accession_stems": 20103,
+  "assembly_index_rows": 497,
+  "merged_assemblies": 20104,
+  "unique_accession_stems": 20104,
   "pending_metadata_accessions": [
     "GCA_029574335.2",
     "GCA_056551065.2",
@@ -66,6 +66,7 @@
     "GCA_062130329.1",
     "GCA_062130444.1",
     "GCA_062131094.1",
+    "GCA_062131158.1",
     "GCA_062131511.1",
     "GCA_062132388.1",
     "GCA_062133654.1",
@@ -317,6 +318,12 @@
       "level": "Chromosome"
     },
     {
+      "accession": "GCA_062131158.1",
+      "species": "Andrias jiangxiensis",
+      "release_date": "2026-12-17",
+      "level": "Chromosome"
+    },
+    {
       "accession": "GCA_062131511.1",
       "species": "Zyginidia eremita",
       "release_date": "2026-12-17",
@@ -365,5 +372,5 @@
       "level": "Chromosome"
     }
   ],
-  "previous_dashboard_assemblies": 20101
+  "previous_dashboard_assemblies": 20103
 }
