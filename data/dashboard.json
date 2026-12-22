@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T11:47:49.649587+00:00",
+  "generated_at": "2026-12-22T11:34:13.948606+00:00",
   "metadata_schema_version": 2,
   "summary": {
     "week": {
-      "assemblies": 40,
-      "species": 28,
-      "first_time_species": 21
+      "assemblies": 32,
+      "species": 22,
+      "first_time_species": 17
     },
     "year": {
-      "assemblies": 6573,
-      "species": 4017,
-      "first_time_species": 3408
+      "assemblies": 6534,
+      "species": 3996,
+      "first_time_species": 3387
     },
     "all": {
       "assemblies": 20104,
@@ -56244,6 +56244,12 @@
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
+    },
+    {
+      "date": "2026-12-22",
+      "assemblies": 0,
+      "species": 0,
+      "first_time_species": 0
     }
   ],
   "yearly": [
@@ -56407,33 +56413,29 @@
   "groups_week": [
     {
       "group": "Animals",
-      "count": 29
+      "count": 26
     },
     {
       "group": "Plants",
-      "count": 10
-    },
-    {
-      "group": "Fungi",
-      "count": 1
+      "count": 6
     }
   ],
   "groups_year": [
     {
       "group": "Animals",
-      "count": 4269
+      "count": 4252
     },
     {
       "group": "Plants",
-      "count": 1656
+      "count": 1638
     },
     {
       "group": "Fungi",
-      "count": 497
+      "count": 494
     },
     {
       "group": "Other",
-      "count": 151
+      "count": 150
     }
   ],
   "groups_all": [
@@ -56485,7 +56487,8 @@
       "assembly_uid": "41991981",
       "group": "Animals",
       "sequence_release_date": "2026-12-18",
-      "assembly_publication_date": "2026-12-18"
+      "assembly_publication_date": "2026-12-18",
+      "biosample_enriched": true
     },
     "group": "Animals",
     "accession": "GCA_062133927.1",
@@ -56517,7 +56520,8 @@
         "assembly_uid": "41991981",
         "group": "Animals",
         "sequence_release_date": "2026-12-18",
-        "assembly_publication_date": "2026-12-18"
+        "assembly_publication_date": "2026-12-18",
+        "biosample_enriched": true
       },
       "group": "Animals",
       "accession": "GCA_062133927.1",
@@ -56548,7 +56552,8 @@
         "assembly_uid": "41991951",
         "group": "Animals",
         "sequence_release_date": "2026-12-18",
-        "assembly_publication_date": "2026-12-18"
+        "assembly_publication_date": "2026-12-18",
+        "biosample_enriched": true
       },
       "group": "Animals",
       "accession": "GCA_062133926.1",
@@ -80533,11 +80538,15 @@
     },
     {
       "source_provenance": {
-        "group": "Animals",
         "sources": [
+          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false
+        "metadata_pending": false,
+        "assembly_uid": "36980021",
+        "group": "Animals",
+        "sequence_release_date": "2026-10-25",
+        "assembly_publication_date": "2026-10-26"
       },
       "group": "Animals",
       "accession": "GCA_062058196.1",
@@ -80673,11 +80682,15 @@
     },
     {
       "source_provenance": {
-        "group": "Animals",
         "sources": [
+          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false
+        "metadata_pending": false,
+        "assembly_uid": "36979881",
+        "group": "Animals",
+        "sequence_release_date": "2026-10-25",
+        "assembly_publication_date": "2026-10-26"
       },
       "group": "Animals",
       "accession": "GCA_062058191.1",
@@ -80701,11 +80714,15 @@
     },
     {
       "source_provenance": {
-        "group": "Animals",
         "sources": [
+          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false
+        "metadata_pending": false,
+        "assembly_uid": "36979811",
+        "group": "Animals",
+        "sequence_release_date": "2026-10-25",
+        "assembly_publication_date": "2026-10-26"
       },
       "group": "Animals",
       "accession": "GCA_062058190.1",
@@ -80729,11 +80746,15 @@
     },
     {
       "source_provenance": {
-        "group": "Animals",
         "sources": [
+          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false
+        "metadata_pending": false,
+        "assembly_uid": "36979721",
+        "group": "Animals",
+        "sequence_release_date": "2026-10-25",
+        "assembly_publication_date": "2026-10-26"
       },
       "group": "Animals",
       "accession": "GCA_062058189.1",
@@ -197807,11 +197828,15 @@
     },
     {
       "source_provenance": {
-        "group": "Animals",
         "sources": [
+          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false
+        "metadata_pending": false,
+        "assembly_uid": "30855461",
+        "group": "Animals",
+        "sequence_release_date": "2025-12-22",
+        "assembly_publication_date": "2025-12-23"
       },
       "group": "Animals",
       "accession": "GCA_054131545.1",
@@ -199424,16 +199449,22 @@
   "annotations": {
     "in_progress": [
       {
-        "species": "Leptobrachium boringii",
+        "species": "Desmognathus fuscus",
         "status": "Automated processing in progress",
         "freeze_date": "2026-12-17",
-        "assembly": "ASM5413154v1"
+        "assembly": "aDesFus1-2.1"
       },
       {
         "species": "Cavia porcellus",
         "status": "In sequence databases On the FTP",
         "freeze_date": "2026-12-14",
         "assembly": "ASM62101037v1 (GCF_062101037.1)"
+      },
+      {
+        "species": "Leptobrachium boringii",
+        "status": "Automated processing in progress",
+        "freeze_date": "2026-12-17",
+        "assembly": "ASM5413154v1"
       },
       {
         "species": "Centroscyllium fabricii",
@@ -199449,21 +199480,9 @@
       },
       {
         "species": "Canis lupus familiaris",
-        "status": "In sequence databases",
+        "status": "In sequence databases On the FTP",
         "freeze_date": "2026-12-11",
         "assembly": "ROS_Cfam_2.0_pri (GCF_062019780.1)"
-      },
-      {
-        "species": "Desmognathus fuscus",
-        "status": "Automated processing in progress",
-        "freeze_date": "2026-12-17",
-        "assembly": "aDesFus1-2.1"
-      },
-      {
-        "species": "Larix occidentalis",
-        "status": "In sequence databases In Gene On the FTP",
-        "freeze_date": "2026-12-09",
-        "assembly": "vpLarOcci1_p1.1 (GCF_054347415.1)"
       },
       {
         "species": "Helianthus annuus",
@@ -199479,6 +199498,11 @@
       }
     ],
     "recent_completed": [
+      {
+        "species": "Larix occidentalis",
+        "release_date": "2026-12-14",
+        "assembly": "vpLarOcci1_p1.1 (GCF_054347415.1)"
+      },
       {
         "species": "Rawlinsonia verreauxii alpina",
         "release_date": "2026-12-09",
@@ -207879,7 +207903,7 @@
     "Lepadogaster candolii": "2025-07-09",
     "Choneiulus palmatus": "2025-05-10",
     "Polycarpa mamillaris": "2025-05-10",
-    "Pleroma turbinatum": "2025-08-03",
+    "Saccocalyx tetractinus": "2025-08-03",
     "Corbitella plagiariorum": "2025-05-10",
     "Cygnus cygnus": "2025-05-10",
     "Mareca strepera": "2025-05-10",
@@ -229877,7 +229901,7 @@
     }
   },
   "assembly_sources": {
-    "overlapping_or_superseded_rows_removed": 450,
+    "overlapping_or_superseded_rows_removed": 463,
     "date_conflicts": [
       {
         "accession": "GCA_062067050.1",
@@ -229895,12 +229919,12 @@
         "datasets_date": "2026-10-21"
       }
     ],
-    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/21\"[GRLS]:\"2026/12/21\"[GRLS] OR \"2026/11/21\"[SRDT]:\"2026/12/21\"[SRDT] OR \"2026/11/21\"[UPDT]:\"2026/12/21\"[UPDT])",
-    "matched_uids": 497,
-    "held_uids_rechecked": 48,
-    "generated_at": "2026-12-21T11:47:33.333156+00:00",
+    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/22\"[GRLS]:\"2026/12/22\"[GRLS] OR \"2026/11/22\"[SRDT]:\"2026/12/22\"[SRDT] OR \"2026/11/22\"[UPDT]:\"2026/12/22\"[UPDT])",
+    "matched_uids": 510,
+    "held_uids_rechecked": 49,
+    "generated_at": "2026-12-22T11:33:59.826758+00:00",
     "datasets_rows": 20059,
-    "assembly_index_rows": 497,
+    "assembly_index_rows": 510,
     "merged_assemblies": 20104,
     "unique_accession_stems": 20104,
     "pending_metadata_accessions": [
@@ -230250,6 +230274,6 @@
         "level": "Chromosome"
       }
     ],
-    "previous_dashboard_assemblies": 20103
+    "previous_dashboard_assemblies": 20104
   }
 }
