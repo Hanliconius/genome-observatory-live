@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-23T11:28:33.947476+00:00",
+  "generated_at": "2026-12-24T11:29:03.046343+00:00",
   "metadata_schema_version": 2,
   "summary": {
     "week": {
-      "assemblies": 13,
-      "species": 12,
-      "first_time_species": 9
+      "assemblies": 51,
+      "species": 47,
+      "first_time_species": 39
     },
     "year": {
-      "assemblies": 6517,
-      "species": 3984,
-      "first_time_species": 3374
+      "assemblies": 6568,
+      "species": 4029,
+      "first_time_species": 3415
     },
     "all": {
-      "assemblies": 20109,
-      "species": 11258,
-      "first_time_species": 11258
+      "assemblies": 20148,
+      "species": 11299,
+      "first_time_species": 11299
     }
   },
   "daily": [
@@ -46395,9 +46395,9 @@
     },
     {
       "date": "2022-06-24",
-      "assemblies": 31,
-      "species": 30,
-      "first_time_species": 22
+      "assemblies": 30,
+      "species": 29,
+      "first_time_species": 21
     },
     {
       "date": "2022-06-25",
@@ -52401,8 +52401,8 @@
     },
     {
       "date": "2025-03-21",
-      "assemblies": 25,
-      "species": 20,
+      "assemblies": 24,
+      "species": 19,
       "first_time_species": 14
     },
     {
@@ -53091,7 +53091,7 @@
     },
     {
       "date": "2025-07-14",
-      "assemblies": 49,
+      "assemblies": 34,
       "species": 24,
       "first_time_species": 16
     },
@@ -54627,9 +54627,9 @@
     },
     {
       "date": "2026-03-27",
-      "assemblies": 8,
-      "species": 6,
-      "first_time_species": 4
+      "assemblies": 7,
+      "species": 5,
+      "first_time_species": 3
     },
     {
       "date": "2026-03-28",
@@ -56211,9 +56211,9 @@
     },
     {
       "date": "2026-12-16",
-      "assemblies": 24,
-      "species": 15,
-      "first_time_species": 11
+      "assemblies": 39,
+      "species": 27,
+      "first_time_species": 20
     },
     {
       "date": "2026-12-17",
@@ -56223,21 +56223,21 @@
     },
     {
       "date": "2026-12-18",
-      "assemblies": 4,
-      "species": 3,
-      "first_time_species": 2
+      "assemblies": 18,
+      "species": 15,
+      "first_time_species": 11
     },
     {
       "date": "2026-12-19",
-      "assemblies": 0,
-      "species": 0,
-      "first_time_species": 0
+      "assemblies": 5,
+      "species": 5,
+      "first_time_species": 5
     },
     {
       "date": "2026-12-20",
-      "assemblies": 0,
-      "species": 0,
-      "first_time_species": 0
+      "assemblies": 8,
+      "species": 8,
+      "first_time_species": 8
     },
     {
       "date": "2026-12-21",
@@ -56247,12 +56247,18 @@
     },
     {
       "date": "2026-12-22",
+      "assemblies": 15,
+      "species": 14,
+      "first_time_species": 12
+    },
+    {
+      "date": "2026-12-23",
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "assemblies": 0,
       "species": 0,
       "first_time_species": 0
@@ -56387,9 +56393,9 @@
     },
     {
       "year": "2022",
-      "assemblies": 1295,
-      "species": 1115,
-      "first_time_species": 858
+      "assemblies": 1294,
+      "species": 1114,
+      "first_time_species": 857
     },
     {
       "year": "2023",
@@ -56405,53 +56411,57 @@
     },
     {
       "year": "2025",
-      "assemblies": 4132,
-      "species": 3121,
+      "assemblies": 4116,
+      "species": 3120,
       "first_time_species": 2462
     },
     {
       "year": "2026",
-      "assemblies": 6469,
-      "species": 4414,
-      "first_time_species": 3368
+      "assemblies": 6525,
+      "species": 4464,
+      "first_time_species": 3410
     }
   ],
   "groups_week": [
     {
       "group": "Animals",
-      "count": 11
+      "count": 39
     },
     {
       "group": "Plants",
+      "count": 10
+    },
+    {
+      "group": "Other",
       "count": 2
     }
   ],
   "groups_year": [
     {
       "group": "Animals",
-      "count": 4244
+      "count": 4286
     },
     {
       "group": "Plants",
-      "count": 1632
+      "count": 1642
     },
     {
       "group": "Fungi",
-      "count": 491
+      "count": 487
     },
     {
       "group": "Other",
-      "count": 150
+      "count": 153
     }
   ],
   "groups_all": [
     {
       "group": "Animals",
-      "count": 11570
+      "count": 11611
     },
     {
       "group": "Plants",
-      "count": 5525
+      "count": 5520
     },
     {
       "group": "Fungi",
@@ -56459,7 +56469,7 @@
     },
     {
       "group": "Other",
-      "count": 478
+      "count": 481
     }
   ],
   "milestones": [
@@ -56490,32 +56500,441 @@
         "assembly_index"
       ],
       "metadata_pending": true,
-      "assembly_uid": "42518711",
+      "assembly_uid": "42641861",
       "group": "Animals",
-      "sequence_release_date": "2026-12-21",
-      "assembly_publication_date": "2026-12-21"
+      "sequence_release_date": "2026-12-22",
+      "assembly_publication_date": "2026-12-22",
+      "biosample_enriched": true
     },
     "group": "Animals",
-    "accession": "GCA_062135927.1",
-    "organism_name": "Meles leucurus",
-    "common_name": "Asian badger",
-    "tax_id": 702266,
-    "release_date": "2026-12-21",
+    "accession": "GCA_062137231.1",
+    "organism_name": "Contortylenchus reversus",
+    "common_name": "nematodes",
+    "tax_id": 3902241,
+    "release_date": "2026-12-22",
     "assembly_level": "Chromosome",
-    "assembly_name": "Meles_leucurus_1.0",
-    "total_sequence_length": 2640640190,
-    "chromosome_count": 23,
-    "genus": "Meles",
-    "family": "Mustelidae",
-    "phylum": "Chordata",
+    "assembly_name": "ASM62137231v1",
+    "total_sequence_length": 79973825,
+    "chromosome_count": 9,
+    "genus": "Contortylenchus",
+    "family": "Allantonematidae",
+    "phylum": "Nematoda",
     "image": {
-      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Meles_leucurus_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC06812.jpg/960px-Meles_leucurus_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC06812.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page_url": "https://commons.wikimedia.org/wiki/File:Meles_leucurus_-_National_Museum_of_Nature_and_Science,_Tokyo_-_DSC06812.jpg",
-      "credit": "Daderot · CC0",
-      "matched_name": "Meles leucurus"
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/M_hypothenemi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:M_hypothenemi.jpg",
+      "credit": "Biche86 · CC BY 3.0",
+      "matched_name": "Allantonematidae"
     }
   },
   "recent_assemblies": [
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42660111",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990215668.1",
+      "organism_name": "Todarodes sagittatus",
+      "common_name": "cephalopods",
+      "tax_id": 200939,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "xcTodSagi1.1",
+      "total_sequence_length": 3100014786,
+      "chromosome_count": 46,
+      "genus": "Todarodes",
+      "family": "Ommastrephidae",
+      "phylum": "Mollusca",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42658881",
+        "group": "Other",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Other",
+      "accession": "GCA_990215362.1",
+      "organism_name": "Pelagomonas sp. RCC341",
+      "common_name": "pelagophytes",
+      "tax_id": 296671,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "uoPelSpef1.1",
+      "total_sequence_length": 30564475,
+      "chromosome_count": 7,
+      "genus": "Pelagomonas",
+      "family": "Pelagomonadaceae",
+      "phylum": null,
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42658581",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990215293.1",
+      "organism_name": "Pomatoschistus sp. A-PLUQMTHZJ",
+      "common_name": "ray-finned fishes",
+      "tax_id": 3900513,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "fPomSpa1.1",
+      "total_sequence_length": 907135379,
+      "chromosome_count": 20,
+      "genus": "Pomatoschistus",
+      "family": "Gobiidae",
+      "phylum": "Chordata",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42658861",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Plants",
+      "accession": "GCA_990215170.1",
+      "organism_name": "Carthamus tinctorius",
+      "common_name": "safflower",
+      "tax_id": 4222,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "daCarTinc1.hap1.1",
+      "total_sequence_length": 1100242526,
+      "chromosome_count": 12,
+      "genus": "Carthamus",
+      "family": "Asteraceae",
+      "phylum": "Streptophyta",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42658461",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Plants",
+      "accession": "GCA_990215027.1",
+      "organism_name": "Medicago murex",
+      "common_name": "eudicots",
+      "tax_id": 75627,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "drMedMure1.hap1.1",
+      "total_sequence_length": 416963657,
+      "chromosome_count": 7,
+      "genus": "Medicago",
+      "family": "Fabaceae",
+      "phylum": "Streptophyta",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42658201",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990215006.1",
+      "organism_name": "Smicromyrme rufipes",
+      "common_name": "small velvet ant",
+      "tax_id": 1507365,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "iySmiRufi1.1",
+      "total_sequence_length": 316575735,
+      "chromosome_count": 14,
+      "genus": "Smicromyrme",
+      "family": "Mutillidae",
+      "phylum": "Arthropoda",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42658111",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Plants",
+      "accession": "GCA_990214943.1",
+      "organism_name": "Medicago rugosa",
+      "common_name": "eudicots",
+      "tax_id": 70972,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "drMedRugo1.hap1.1",
+      "total_sequence_length": 898298221,
+      "chromosome_count": 15,
+      "genus": "Medicago",
+      "family": "Fabaceae",
+      "phylum": "Streptophyta",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42657781",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990214935.1",
+      "organism_name": "Apiletria luella",
+      "common_name": "moths & butterflies",
+      "tax_id": 3437240,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilApiLuel1.hap1.1",
+      "total_sequence_length": 690183913,
+      "chromosome_count": 27,
+      "genus": "Apiletria",
+      "family": "Autostichidae",
+      "phylum": "Arthropoda",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42657871",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990214933.1",
+      "organism_name": "Sapromyza sexpunctata",
+      "common_name": "flies",
+      "tax_id": 189943,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "idSapSexp1.hap1.1",
+      "total_sequence_length": 693125882,
+      "chromosome_count": 7,
+      "genus": "Sapromyza",
+      "family": "Lauxaniidae",
+      "phylum": "Arthropoda",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42657311",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Plants",
+      "accession": "GCA_990214833.1",
+      "organism_name": "Lupinus pilosus",
+      "common_name": "eudicots",
+      "tax_id": 53237,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "drLupPilo1.hap1.1",
+      "total_sequence_length": 467280451,
+      "chromosome_count": 21,
+      "genus": "Lupinus",
+      "family": "Fabaceae",
+      "phylum": "Streptophyta",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42657631",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Plants",
+      "accession": "GCA_990214781.1",
+      "organism_name": "Bartramia pomiformis",
+      "common_name": "mosses",
+      "tax_id": 52976,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "cbBarPomi1.1",
+      "total_sequence_length": 309036117,
+      "chromosome_count": 8,
+      "genus": "Bartramia",
+      "family": "Bartramiaceae",
+      "phylum": "Streptophyta",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42657031",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990214492.1",
+      "organism_name": "Labrus merula",
+      "common_name": "brown wrasse",
+      "tax_id": 202587,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "fLabMer1.1",
+      "total_sequence_length": 714116459,
+      "chromosome_count": 24,
+      "genus": "Labrus",
+      "family": "Labridae",
+      "phylum": "Chordata",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42641861",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22",
+        "biosample_enriched": true
+      },
+      "group": "Animals",
+      "accession": "GCA_062137231.1",
+      "organism_name": "Contortylenchus reversus",
+      "common_name": "nematodes",
+      "tax_id": 3902241,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62137231v1",
+      "total_sequence_length": 79973825,
+      "chromosome_count": 9,
+      "genus": "Contortylenchus",
+      "family": "Allantonematidae",
+      "phylum": "Nematoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/M_hypothenemi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:M_hypothenemi.jpg",
+        "credit": "Biche86 · CC BY 3.0",
+        "matched_name": "Allantonematidae"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42635141",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22",
+        "biosample_enriched": true
+      },
+      "group": "Animals",
+      "accession": "GCA_062137131.1",
+      "organism_name": "Contortylenchus reversus",
+      "common_name": "nematodes",
+      "tax_id": 3902241,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM62137131v1",
+      "total_sequence_length": 79398700,
+      "chromosome_count": 9,
+      "genus": "Contortylenchus",
+      "family": "Allantonematidae",
+      "phylum": "Nematoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/M_hypothenemi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:M_hypothenemi.jpg",
+        "credit": "Biche86 · CC BY 3.0",
+        "matched_name": "Allantonematidae"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42668831",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-22",
+        "assembly_publication_date": "2026-12-22",
+        "biosample_enriched": true
+      },
+      "group": "Animals",
+      "accession": "GCA_032164215.3",
+      "organism_name": "Sternotherus odoratus",
+      "common_name": "turtles",
+      "tax_id": 142480,
+      "release_date": "2026-12-22",
+      "assembly_level": "Chromosome",
+      "assembly_name": "rSteOdo2_a1.2",
+      "total_sequence_length": 1815366417,
+      "chromosome_count": 27,
+      "genus": "Sternotherus",
+      "family": "Kinosternidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Stinkpot_Turtle.jpg/960px-Stinkpot_Turtle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Stinkpot_Turtle.jpg",
+        "credit": "Ontley · CC BY-SA 3.0",
+        "matched_name": "Sternotherus odoratus"
+      }
+    },
     {
       "source_provenance": {
         "sources": [
@@ -56673,6 +57092,834 @@
         "page_url": "https://commons.wikimedia.org/wiki/File:Phylogeny_key_for_Sinocyclocheilus_genus.png",
         "credit": "Yang Na · CC BY 4.0",
         "matched_name": "Sinocyclocheilus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42609171",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-20",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Plants",
+      "accession": "GCA_990213659.1",
+      "organism_name": "Sulla coronaria",
+      "common_name": "French honeysuckle",
+      "tax_id": 299721,
+      "release_date": "2026-12-20",
+      "assembly_level": "Chromosome",
+      "assembly_name": "drSulCoro1.hap1.1",
+      "total_sequence_length": 685426329,
+      "chromosome_count": 8,
+      "genus": "Sulla",
+      "family": "Fabaceae",
+      "phylum": "Streptophyta",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42609221",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-20",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213658.1",
+      "organism_name": "Depressaria badiella",
+      "common_name": "moths & butterflies",
+      "tax_id": 1869786,
+      "release_date": "2026-12-20",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilDepBadi1.hap1.1",
+      "total_sequence_length": 548834046,
+      "chromosome_count": 30,
+      "genus": "Depressaria",
+      "family": "Depressariidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Depressaria_badiella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Depressaria_badiella.JPG",
+        "credit": "HÜBNER, J. · Public domain",
+        "matched_name": "Depressaria badiella"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42609141",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-20",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213649.1",
+      "organism_name": "Pyrgus cinarae",
+      "common_name": "butterflies",
+      "tax_id": 983592,
+      "release_date": "2026-12-20",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilPyrCina1.hap1.1",
+      "total_sequence_length": 919665371,
+      "chromosome_count": 31,
+      "genus": "Pyrgus",
+      "family": "Hesperiidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Pyrgus_cinarae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pyrgus_cinarae.jpg",
+        "credit": "Zeynel Cebeci · CC BY 3.0",
+        "matched_name": "Pyrgus cinarae"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42609131",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-20",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213648.1",
+      "organism_name": "Auchmis detersa",
+      "common_name": "moths & butterflies",
+      "tax_id": 988075,
+      "release_date": "2026-12-20",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilAucDete1.hap1.1",
+      "total_sequence_length": 617934518,
+      "chromosome_count": 32,
+      "genus": "Auchmis",
+      "family": "Noctuidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Auchmis_detersa.jpg/960px-Auchmis_detersa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Auchmis_detersa.jpg",
+        "credit": "Dumi · CC BY-SA 3.0",
+        "matched_name": "Auchmis detersa"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42609161",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-20",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213646.1",
+      "organism_name": "Caryocolum viscariella",
+      "common_name": "moths & butterflies",
+      "tax_id": 1100934,
+      "release_date": "2026-12-20",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilCarVisc1.hap1.1",
+      "total_sequence_length": 679160759,
+      "chromosome_count": 30,
+      "genus": "Caryocolum",
+      "family": "Gelechiidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Caryocolum_viscariella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Caryocolum_viscariella.JPG",
+        "credit": "Stainton · Public domain",
+        "matched_name": "Caryocolum viscariella"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608731",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-20",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Plants",
+      "accession": "GCA_990213638.1",
+      "organism_name": "Aira praecox",
+      "common_name": "monocots",
+      "tax_id": 281066,
+      "release_date": "2026-12-20",
+      "assembly_level": "Chromosome",
+      "assembly_name": "lpAirPrae1.hap1.1",
+      "total_sequence_length": 2885655886,
+      "chromosome_count": 7,
+      "genus": "Aira",
+      "family": "Poaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Airapraecox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Airapraecox.jpg",
+        "credit": "Gordon Leppig &amp; Andrea J. Pickart · Public domain",
+        "matched_name": "Aira praecox"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608721",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-20",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213637.1",
+      "organism_name": "Neomys fodiens",
+      "common_name": "Eurasian water shrew",
+      "tax_id": 62282,
+      "release_date": "2026-12-20",
+      "assembly_level": "Chromosome",
+      "assembly_name": "mNeoFod1.hap1.1",
+      "total_sequence_length": 2146139936,
+      "chromosome_count": 27,
+      "genus": "Neomys",
+      "family": "Soricidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Neomys_fodiens_TF_090829.jpg/960px-Neomys_fodiens_TF_090829.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Neomys_fodiens_TF_090829.jpg",
+        "credit": "Accipiter (R. Altenkamp, Berlin) · CC BY-SA 3.0",
+        "matched_name": "Neomys fodiens"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42614111",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-20",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_943590905.2",
+      "organism_name": "Sphaerophoria taeniata",
+      "common_name": "flies",
+      "tax_id": 2735243,
+      "release_date": "2026-12-20",
+      "assembly_level": "Chromosome",
+      "assembly_name": "idSphTaen1.2",
+      "total_sequence_length": 609030179,
+      "chromosome_count": 5,
+      "genus": "Sphaerophoria",
+      "family": "Syrphidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sphaerophoria_taeniata_01%28js%29%2C_Lodz_%28Poland%29.jpg/960px-Sphaerophoria_taeniata_01%28js%29%2C_Lodz_%28Poland%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Sphaerophoria_taeniata_01(js),_Lodz_(Poland).jpg",
+        "credit": "Jerzystrzelecki · CC BY-SA 4.0",
+        "matched_name": "Sphaerophoria taeniata"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608611",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-19",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213623.1",
+      "organism_name": "Archinemapogon yildizae",
+      "common_name": "moths & butterflies",
+      "tax_id": 1594441,
+      "release_date": "2026-12-19",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilArcYild1.hap2.1",
+      "total_sequence_length": 509485328,
+      "chromosome_count": 31,
+      "genus": "Archinemapogon",
+      "family": "Tineidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Archinemapogon_yildizae_%2827365559168%29.jpg/960px-Archinemapogon_yildizae_%2827365559168%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Archinemapogon_yildizae_(27365559168).jpg",
+        "credit": "Ilia Ustyantsev from Russia · CC BY-SA 2.0",
+        "matched_name": "Archinemapogon yildizae"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608761",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-19",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213617.1",
+      "organism_name": "Pammene clanculana",
+      "common_name": "moths & butterflies",
+      "tax_id": 2561574,
+      "release_date": "2026-12-19",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilPamClan1.hap1.1",
+      "total_sequence_length": 686387401,
+      "chromosome_count": 28,
+      "genus": "Pammene",
+      "family": "Tortricidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Pammene.aurana.-.lindsey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Pammene.aurana.-.lindsey.jpg",
+        "credit": "James K. Lindsey · CC BY-SA 3.0",
+        "matched_name": "Pammene"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608081",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-19",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213598.1",
+      "organism_name": "Filatima spurcella",
+      "common_name": "moths & butterflies",
+      "tax_id": 2561337,
+      "release_date": "2026-12-19",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilFilSpur1.hap1.1",
+      "total_sequence_length": 667508027,
+      "chromosome_count": 31,
+      "genus": "Filatima",
+      "family": "Gelechiidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Filatima_spurcella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Filatima_spurcella.jpg",
+        "credit": "DUPONCHEL · Public domain",
+        "matched_name": "Filatima spurcella"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608031",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-19",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213507.1",
+      "organism_name": "Eremophila alpestris",
+      "common_name": "horned lark",
+      "tax_id": 135430,
+      "release_date": "2026-12-19",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bEreAlp2.pri.cur",
+      "total_sequence_length": 1347275254,
+      "chromosome_count": 41,
+      "genus": "Eremophila",
+      "family": "Alaudidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Horned_Lark_%28Eremophila_alpestris%29_%2812391512375%29.jpg/960px-Horned_Lark_%28Eremophila_alpestris%29_%2812391512375%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Horned_Lark_(Eremophila_alpestris)_(12391512375).jpg",
+        "credit": "Andrew C · CC BY 2.0",
+        "matched_name": "Eremophila alpestris"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608401",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-19",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_986643585.1",
+      "organism_name": "Spinibarbichthys denticulatus",
+      "common_name": "ray-finned fishes",
+      "tax_id": 75369,
+      "release_date": "2026-12-19",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Spinibarbus_denticulatus_genome_assembly",
+      "total_sequence_length": 1772328033,
+      "chromosome_count": 50,
+      "genus": "Spinibarbichthys",
+      "family": "Cyprinidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Cyprinus_carpio.jpeg/960px-Cyprinus_carpio.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Cyprinus_carpio.jpeg",
+        "credit": "Dezidor · CC BY-SA 3.0",
+        "matched_name": "Cyprinidae"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608071",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213599.1",
+      "organism_name": "Cephimallota crassiflavella",
+      "common_name": "moths & butterflies",
+      "tax_id": 1085954,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilCepCras1.hap1.1",
+      "total_sequence_length": 297880628,
+      "chromosome_count": 32,
+      "genus": "Cephimallota",
+      "family": "Tineidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Nemapogon_granella01.jpg/960px-Nemapogon_granella01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Nemapogon_granella01.jpg",
+        "credit": "CC BY-SA 3.0",
+        "matched_name": "Tineidae"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42607971",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213506.1",
+      "organism_name": "Dicentrarchus labrax",
+      "common_name": "European seabass",
+      "tax_id": 13489,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "fDicLab3.1 alternate haplotype",
+      "total_sequence_length": 691570381,
+      "chromosome_count": 24,
+      "genus": "Dicentrarchus",
+      "family": "Moronidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Dicentrarchus_labrax_LoroParqueTenerife_seabass_IMG_4959.JPG/960px-Dicentrarchus_labrax_LoroParqueTenerife_seabass_IMG_4959.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Dicentrarchus_labrax_LoroParqueTenerife_seabass_IMG_4959.JPG",
+        "credit": "Bjoertvedt · CC BY-SA 4.0",
+        "matched_name": "Dicentrarchus labrax"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42607951",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990213253.1",
+      "organism_name": "Natrix natrix natrix",
+      "common_name": "snakes",
+      "tax_id": 2563697,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "rNatNat1.hap1",
+      "total_sequence_length": 1712910859,
+      "chromosome_count": 19,
+      "genus": "Natrix",
+      "family": "Natricidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Oostelijke_ringslang_-_grass_snake_-_Natrix_natrix_natrix_3.tif/lossy-page1-960px-Oostelijke_ringslang_-_grass_snake_-_Natrix_natrix_natrix_3.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Oostelijke_ringslang_-_grass_snake_-_Natrix_natrix_natrix_3.tif",
+        "credit": "Bouke ten Cate · CC BY 4.0",
+        "matched_name": "Natrix natrix natrix"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42607961",
+        "group": "Other",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Other",
+      "accession": "GCA_990213194.1",
+      "organism_name": "Bacillariophyceae sp. RCC11405",
+      "common_name": "diatoms",
+      "tax_id": 3465514,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "uoBacSpeb1.1",
+      "total_sequence_length": 42792160,
+      "chromosome_count": 26,
+      "genus": null,
+      "family": null,
+      "phylum": "Bacillariophyta",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42609651",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22",
+        "biosample_enriched": true
+      },
+      "group": "Animals",
+      "accession": "GCA_990212514.1",
+      "organism_name": "Tylosurus crocodilus",
+      "common_name": "hound needlefish",
+      "tax_id": 129077,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Tylosurus crocodilus_haplotype_1_assembly",
+      "total_sequence_length": 968976704,
+      "chromosome_count": 24,
+      "genus": "Tylosurus",
+      "family": "Belonidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Tylosurus_crocodilus.jpg/960px-Tylosurus_crocodilus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Tylosurus_crocodilus.jpg",
+        "credit": "The Geographical Society of Baltimore · Public domain",
+        "matched_name": "Tylosurus crocodilus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42609731",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990212511.1",
+      "organism_name": "Lycodes reticulatus",
+      "common_name": "Arctic eelpout",
+      "tax_id": 215418,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "fLycRet1.hap1",
+      "total_sequence_length": 865356677,
+      "chromosome_count": 24,
+      "genus": "Lycodes",
+      "family": "Zoarcidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lycodes_reticulatus1.jpg/960px-Lycodes_reticulatus1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lycodes_reticulatus1.jpg",
+        "credit": "Unknown authorUnknown author · Public domain",
+        "matched_name": "Lycodes reticulatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42609561",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990212509.1",
+      "organism_name": "Gasterosteus aculeatus",
+      "common_name": "three-spined stickleback",
+      "tax_id": 69293,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "fGacAcu404.hap2",
+      "total_sequence_length": 471333584,
+      "chromosome_count": 20,
+      "genus": "Gasterosteus",
+      "family": "Gasterosteidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gasterosteus_aculeatus_-_Epinoche_-_Three-spined_stickleback.jpg/960px-Gasterosteus_aculeatus_-_Epinoche_-_Three-spined_stickleback.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Gasterosteus_aculeatus_-_Epinoche_-_Three-spined_stickleback.jpg",
+        "credit": "Gilles San Martin · CC BY-SA 2.0",
+        "matched_name": "Gasterosteus aculeatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42610151",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990212507.1",
+      "organism_name": "Strix nebulosa lapponica",
+      "common_name": "birds",
+      "tax_id": 507975,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bStrNeb3.hap1",
+      "total_sequence_length": 1554002107,
+      "chromosome_count": 42,
+      "genus": "Strix",
+      "family": "Strigidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Strix_nebulosa_lapponica_MHNT.ZOO.2010.11.158.1.jpg/960px-Strix_nebulosa_lapponica_MHNT.ZOO.2010.11.158.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Strix_nebulosa_lapponica_MHNT.ZOO.2010.11.158.1.jpg",
+        "credit": "Roger Culos · CC BY-SA 4.0",
+        "matched_name": "Strix nebulosa lapponica"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42610061",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990212506.1",
+      "organism_name": "Strix nebulosa lapponica",
+      "common_name": "birds",
+      "tax_id": 507975,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bStrNeb3.hap2",
+      "total_sequence_length": 1241908235,
+      "chromosome_count": 40,
+      "genus": "Strix",
+      "family": "Strigidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Strix_nebulosa_lapponica_MHNT.ZOO.2010.11.158.1.jpg/960px-Strix_nebulosa_lapponica_MHNT.ZOO.2010.11.158.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Strix_nebulosa_lapponica_MHNT.ZOO.2010.11.158.1.jpg",
+        "credit": "Roger Culos · CC BY-SA 4.0",
+        "matched_name": "Strix nebulosa lapponica"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608581",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990212499.1",
+      "organism_name": "Turdus pilaris",
+      "common_name": "birds",
+      "tax_id": 357736,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bTurPil1.hap2",
+      "total_sequence_length": 1171531934,
+      "chromosome_count": 30,
+      "genus": "Turdus",
+      "family": "Turdidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Bj%C3%B6rktrast_%28Turdus_pilaris%29-4.jpg/960px-Bj%C3%B6rktrast_%28Turdus_pilaris%29-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bj%C3%B6rktrast_(Turdus_pilaris)-4.jpg",
+        "credit": "Frankie Fouganthin · CC BY-SA 4.0",
+        "matched_name": "Turdus pilaris"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608521",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990212498.1",
+      "organism_name": "Caranx sexfasciatus",
+      "common_name": "bigeye trevally",
+      "tax_id": 173346,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Caranx sexfasciatus_haplotype_2_assembly",
+      "total_sequence_length": 618952528,
+      "chromosome_count": 24,
+      "genus": "Caranx",
+      "family": "Carangidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bigeye_trevally_BoraBora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bigeye_trevally_BoraBora.jpg",
+        "credit": "zsispeo · CC BY-SA 2.0",
+        "matched_name": "Caranx sexfasciatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608531",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990212496.1",
+      "organism_name": "Caranx sexfasciatus",
+      "common_name": "bigeye trevally",
+      "tax_id": 173346,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Caranx sexfasciatus_haplotype_1_assembly",
+      "total_sequence_length": 621297957,
+      "chromosome_count": 24,
+      "genus": "Caranx",
+      "family": "Carangidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bigeye_trevally_BoraBora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bigeye_trevally_BoraBora.jpg",
+        "credit": "zsispeo · CC BY-SA 2.0",
+        "matched_name": "Caranx sexfasciatus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42613541",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Plants",
+      "accession": "GCA_981459445.2",
+      "organism_name": "Hypericum elodes",
+      "common_name": "eudicots",
+      "tax_id": 673926,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ddHypElod1.2",
+      "total_sequence_length": 431157130,
+      "chromosome_count": 10,
+      "genus": "Hypericum",
+      "family": "Hypericaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Hypericum_helodes_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Hypericum_helodes_1.jpg",
+        "credit": "Ghislain118 (AD) http://www.fleurs-des-montagnes.net · CC BY-SA 3.0",
+        "matched_name": "Hypericum elodes"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42607991",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-18",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_976776435.2",
+      "organism_name": "Cataglyphis piliscapa",
+      "common_name": "ants",
+      "tax_id": 1933149,
+      "release_date": "2026-12-18",
+      "assembly_level": "Chromosome",
+      "assembly_name": "Cp_genome_assembly_V3",
+      "total_sequence_length": 260023362,
+      "chromosome_count": 27,
+      "genus": "Cataglyphis",
+      "family": "Formicidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cataglyphis_bicolor_casent0104612_profile_1.jpg/960px-Cataglyphis_bicolor_casent0104612_profile_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Cataglyphis_bicolor_casent0104612_profile_1.jpg",
+        "credit": "April Nobile · CC BY 4.0",
+        "matched_name": "Cataglyphis"
       }
     },
     {
@@ -56924,6 +58171,466 @@
         "page_url": "https://commons.wikimedia.org/wiki/File:Hynobius_yiwuensis_273764299.jpg",
         "credit": "Yi CHEN · CC BY 4.0",
         "matched_name": "Hynobius yiwuensis"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42609081",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990212334.1",
+      "organism_name": "Rangifer tarandus",
+      "common_name": "reindeer",
+      "tax_id": 9870,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "mRanTar2.hap1",
+      "total_sequence_length": 3080736672,
+      "chromosome_count": 36,
+      "genus": "Rangifer",
+      "family": "Cervidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Caribou.jpg/960px-Caribou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Caribou.jpg",
+        "credit": "Dean Biggins (U.S. Fish and Wildlife Service) · Public domain",
+        "matched_name": "Rangifer tarandus"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608501",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990212098.1",
+      "organism_name": "Pica pica",
+      "common_name": "Eurasian magpie",
+      "tax_id": 34924,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bPicPic1.hap2",
+      "total_sequence_length": 1101571798,
+      "chromosome_count": 40,
+      "genus": "Pica",
+      "family": "Corvidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Eurasian_magpie_%2810860%29.jpg/960px-Eurasian_magpie_%2810860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_(10860).jpg",
+        "credit": "Rhododendrites · CC BY-SA 4.0",
+        "matched_name": "Pica pica"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608461",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990212091.1",
+      "organism_name": "Pica pica",
+      "common_name": "Eurasian magpie",
+      "tax_id": 34924,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bPicPic1.hap1",
+      "total_sequence_length": 1254388683,
+      "chromosome_count": 42,
+      "genus": "Pica",
+      "family": "Corvidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Eurasian_magpie_%2810860%29.jpg/960px-Eurasian_magpie_%2810860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_(10860).jpg",
+        "credit": "Rhododendrites · CC BY-SA 4.0",
+        "matched_name": "Pica pica"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42612271",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990211991.1",
+      "organism_name": "Pyrrhula pyrrhula",
+      "common_name": "Eurasian bullfinch",
+      "tax_id": 37607,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bPyrPyh1.hap2",
+      "total_sequence_length": 1072050036,
+      "chromosome_count": 40,
+      "genus": "Pyrrhula",
+      "family": "Fringillidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bullfinch_male.jpg/960px-Bullfinch_male.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg",
+        "credit": "Francis Franklin · CC BY-SA 3.0",
+        "matched_name": "Pyrrhula pyrrhula"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42611921",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990211985.1",
+      "organism_name": "Pyrrhula pyrrhula",
+      "common_name": "Eurasian bullfinch",
+      "tax_id": 37607,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bPyrPyh1.hap1",
+      "total_sequence_length": 1132164115,
+      "chromosome_count": 42,
+      "genus": "Pyrrhula",
+      "family": "Fringillidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bullfinch_male.jpg/960px-Bullfinch_male.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg",
+        "credit": "Francis Franklin · CC BY-SA 3.0",
+        "matched_name": "Pyrrhula pyrrhula"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42612031",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990211983.1",
+      "organism_name": "Lanius collurio",
+      "common_name": "red-backed shrike",
+      "tax_id": 56324,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bLanCol1.hap2",
+      "total_sequence_length": 1114805424,
+      "chromosome_count": 31,
+      "genus": "Lanius",
+      "family": "Laniidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Lanius_collurio_-_Red-backed_shrike_09.jpg/960px-Lanius_collurio_-_Red-backed_shrike_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lanius_collurio_-_Red-backed_shrike_09.jpg",
+        "credit": "Zeynel Cebeci · CC BY-SA 4.0",
+        "matched_name": "Lanius collurio"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42612741",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990211977.1",
+      "organism_name": "Lanius collurio",
+      "common_name": "red-backed shrike",
+      "tax_id": 56324,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bLanCol1.hap1",
+      "total_sequence_length": 1146987876,
+      "chromosome_count": 35,
+      "genus": "Lanius",
+      "family": "Laniidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Lanius_collurio_-_Red-backed_shrike_09.jpg/960px-Lanius_collurio_-_Red-backed_shrike_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Lanius_collurio_-_Red-backed_shrike_09.jpg",
+        "credit": "Zeynel Cebeci · CC BY-SA 4.0",
+        "matched_name": "Lanius collurio"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42612831",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990211971.1",
+      "organism_name": "Chersotis alpestris",
+      "common_name": "moths & butterflies",
+      "tax_id": 1869571,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilCheAlpe1.hap1.1",
+      "total_sequence_length": 499427411,
+      "chromosome_count": 31,
+      "genus": "Chersotis",
+      "family": "Noctuidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Noctuidae_-_Chersotis_alpestris-001.JPG/960px-Noctuidae_-_Chersotis_alpestris-001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Noctuidae_-_Chersotis_alpestris-001.JPG",
+        "credit": "Hectonichus · CC BY-SA 3.0",
+        "matched_name": "Chersotis alpestris"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42612911",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Plants",
+      "accession": "GCA_990211970.1",
+      "organism_name": "Carum carvi",
+      "common_name": "eudicots",
+      "tax_id": 48032,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "drCarCarv1.hap1.1",
+      "total_sequence_length": 1853731651,
+      "chromosome_count": 10,
+      "genus": "Carum",
+      "family": "Apiaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Carum_carvi_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Carum_carvi_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-172.jpg",
+        "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen · Public domain",
+        "matched_name": "Carum carvi"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42612511",
+        "group": "Plants",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Plants",
+      "accession": "GCA_990211968.1",
+      "organism_name": "Galium saxatile",
+      "common_name": "eudicots",
+      "tax_id": 715714,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "daGalSaxa1.hap1.1",
+      "total_sequence_length": 2462066707,
+      "chromosome_count": 44,
+      "genus": "Galium",
+      "family": "Rubiaceae",
+      "phylum": "Streptophyta",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Galium_harcynicum_detail.jpeg/960px-Galium_harcynicum_detail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Galium_harcynicum_detail.jpeg",
+        "credit": "Kristian Peters -- Fabelfroh 08:01, 29 June 2007 (UTC) · CC BY-SA 3.0",
+        "matched_name": "Galium saxatile"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42612341",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990211967.1",
+      "organism_name": "Eucosma conterminana",
+      "common_name": "moths & butterflies",
+      "tax_id": 1417251,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilEucCont1.hap1.1",
+      "total_sequence_length": 596333933,
+      "chromosome_count": 28,
+      "genus": "Eucosma",
+      "family": "Tortricidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Eucosma_conterminana.jpg/960px-Eucosma_conterminana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Eucosma_conterminana.jpg",
+        "credit": "Donald Hobern · CC BY 2.0",
+        "matched_name": "Eucosma conterminana"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42612371",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_990211966.1",
+      "organism_name": "Adela croesella",
+      "common_name": "moths & butterflies",
+      "tax_id": 1869408,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ilAdeCroe3.hap1.1",
+      "total_sequence_length": 801407544,
+      "chromosome_count": 24,
+      "genus": "Adela",
+      "family": "Adelidae",
+      "phylum": "Arthropoda",
+      "image": {
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Adela_croesella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Adela_croesella.jpg",
+        "credit": "SIP Haapala · Copyrighted free use",
+        "matched_name": "Adela croesella"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42612211",
+        "group": "Other",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Other",
+      "accession": "GCA_990211958.1",
+      "organism_name": "Brockmanniella brockmannii",
+      "common_name": "diatoms",
+      "tax_id": 655750,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "uoBroBroc1.1",
+      "total_sequence_length": 133046260,
+      "chromosome_count": 25,
+      "genus": "Brockmanniella",
+      "family": "Cymatosiraceae",
+      "phylum": "Bacillariophyta",
+      "image": null
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608511",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_965655245.3",
+      "organism_name": "Luscinia svecica",
+      "common_name": "bluethroat",
+      "tax_id": 52792,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "bLusSve1.hap2",
+      "total_sequence_length": 1171166758,
+      "chromosome_count": 40,
+      "genus": "Luscinia",
+      "family": "Muscicapidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Bl%C3%A5hake_Bluethroat_%2820162398078%29.jpg/960px-Bl%C3%A5hake_Bluethroat_%2820162398078%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Bl%C3%A5hake_Bluethroat_(20162398078).jpg",
+        "credit": "Åsa Berndtsson · CC BY 2.0",
+        "matched_name": "Luscinia svecica"
+      }
+    },
+    {
+      "source_provenance": {
+        "sources": [
+          "assembly_index"
+        ],
+        "metadata_pending": true,
+        "assembly_uid": "42608561",
+        "group": "Animals",
+        "sequence_release_date": "2026-12-16",
+        "assembly_publication_date": "2026-12-22"
+      },
+      "group": "Animals",
+      "accession": "GCA_951394145.3",
+      "organism_name": "Rangifer tarandus platyrhynchus",
+      "common_name": "Svalbard reindeer",
+      "tax_id": 3082113,
+      "release_date": "2026-12-16",
+      "assembly_level": "Chromosome",
+      "assembly_name": "mRanTar1.hap2",
+      "total_sequence_length": 2820903286,
+      "chromosome_count": 34,
+      "genus": "Rangifer",
+      "family": "Cervidae",
+      "phylum": "Chordata",
+      "image": {
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Svalbardrein_pho.jpg/960px-Svalbardrein_pho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Svalbardrein_pho.jpg",
+        "credit": "Per Harald Olsen · CC BY 2.5",
+        "matched_name": "Rangifer tarandus platyrhynchus"
       }
     },
     {
@@ -68948,15 +70655,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38382981",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-22",
-        "assembly_publication_date": "2026-11-22"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062097557.1",
@@ -69944,15 +71647,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38250251",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-20",
-        "assembly_publication_date": "2026-11-20"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062094730.1",
@@ -69976,15 +71675,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38250341",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-20",
-        "assembly_publication_date": "2026-11-20"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062094728.1",
@@ -71640,15 +73335,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38142181",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-17",
-        "assembly_publication_date": "2026-11-17"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062089263.1",
@@ -72910,7 +74601,7 @@
       "tax_id": 9615,
       "release_date": "2026-11-12",
       "assembly_level": "Chromosome",
-      "assembly_name": "ASM62019780v2",
+      "assembly_name": "ROS_Cfam_2.1_pri",
       "total_sequence_length": 2469753731,
       "chromosome_count": 40,
       "genus": "Canis",
@@ -75724,15 +77415,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37460051",
-        "group": "Plants",
-        "sequence_release_date": "2026-11-03",
-        "assembly_publication_date": "2026-11-03"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_062074988.1",
@@ -75812,15 +77499,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37386771",
-        "group": "Animals",
-        "sequence_release_date": "2026-11-02",
-        "assembly_publication_date": "2026-11-02"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062072219.1",
@@ -75844,15 +77527,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "38445621",
-        "group": "Plants",
-        "sequence_release_date": "2026-11-02",
-        "assembly_publication_date": "2026-11-23"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_062072165.2",
@@ -76436,15 +78115,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37297301",
-        "group": "Plants",
-        "sequence_release_date": "2026-10-30",
-        "assembly_publication_date": "2026-10-30"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_062070565.1",
@@ -76468,15 +78143,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37297191",
-        "group": "Plants",
-        "sequence_release_date": "2026-10-30",
-        "assembly_publication_date": "2026-10-30"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_062070564.1",
@@ -76556,15 +78227,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37296961",
-        "group": "Plants",
-        "sequence_release_date": "2026-10-30",
-        "assembly_publication_date": "2026-10-30"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_062070560.1",
@@ -76588,15 +78255,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37296911",
-        "group": "Plants",
-        "sequence_release_date": "2026-10-30",
-        "assembly_publication_date": "2026-10-30"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_062070559.1",
@@ -77292,15 +78955,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37224921",
-        "group": "Animals",
-        "sequence_release_date": "2026-10-29",
-        "assembly_publication_date": "2026-10-29"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062068082.1",
@@ -77324,15 +78983,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37224791",
-        "group": "Animals",
-        "sequence_release_date": "2026-10-29",
-        "assembly_publication_date": "2026-10-29"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062068081.1",
@@ -77356,15 +79011,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37224721",
-        "group": "Animals",
-        "sequence_release_date": "2026-10-29",
-        "assembly_publication_date": "2026-10-29"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062068080.1",
@@ -78864,15 +80515,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37107711",
-        "group": "Animals",
-        "sequence_release_date": "2026-10-27",
-        "assembly_publication_date": "2026-10-27"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062064444.1",
@@ -87044,15 +88691,11 @@
     },
     {
       "source_provenance": {
+        "group": "Plants",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "36632731",
-        "group": "Plants",
-        "sequence_release_date": "2026-10-14",
-        "assembly_publication_date": "2026-10-15"
+        "metadata_pending": false
       },
       "group": "Plants",
       "accession": "GCA_062041539.1",
@@ -94723,15 +96366,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "36092411",
-        "group": "Animals",
-        "sequence_release_date": "2026-09-24",
-        "assembly_publication_date": "2026-09-24"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_062000183.1",
@@ -95129,15 +96768,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "36081641",
-        "group": "Animals",
-        "sequence_release_date": "2026-09-23",
-        "assembly_publication_date": "2026-09-24"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_061612815.1",
@@ -95161,15 +96796,11 @@
     },
     {
       "source_provenance": {
+        "group": "Animals",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "36081571",
-        "group": "Animals",
-        "sequence_release_date": "2026-09-23",
-        "assembly_publication_date": "2026-09-24"
+        "metadata_pending": false
       },
       "group": "Animals",
       "accession": "GCA_061612805.1",
@@ -170246,25 +171877,6 @@
         "metadata_pending": false
       },
       "group": "Animals",
-      "accession": "GCA_965655245.2",
-      "organism_name": "Luscinia svecica",
-      "common_name": "bluethroat",
-      "tax_id": 52792,
-      "release_date": "2026-03-27",
-      "assembly_level": "Chromosome",
-      "assembly_name": "bLusSve1.2.hap2",
-      "total_sequence_length": 1171166758,
-      "chromosome_count": 40
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
       "accession": "GCA_056363955.1",
       "organism_name": "Pteronotus mesoamericanus",
       "common_name": null,
@@ -186169,15 +187781,11 @@
     },
     {
       "source_provenance": {
+        "group": "Other",
         "sources": [
-          "assembly_index",
           "datasets"
         ],
-        "metadata_pending": false,
-        "assembly_uid": "37167121",
-        "group": "Other",
-        "sequence_release_date": "2026-01-30",
-        "assembly_publication_date": "2026-10-28"
+        "metadata_pending": false
       },
       "group": "Other",
       "accession": "GCA_062066454.1",
@@ -197979,7 +199587,7 @@
         "metadata_pending": false,
         "assembly_uid": "30855461",
         "group": "Animals",
-        "sequence_release_date": "2025-12-22",
+        "sequence_release_date": "2025-12-23",
         "assembly_publication_date": "2025-12-23"
       },
       "group": "Animals",
@@ -198790,339 +200398,10 @@
       "assembly_name": "MPM_Gkuhli_v0.4",
       "total_sequence_length": 2404302788,
       "chromosome_count": 21
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_977007525.2",
-      "organism_name": "Caenorhabditis nigoni",
-      "common_name": null,
-      "tax_id": 1611254,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ZF1220-2",
-      "total_sequence_length": 129518960,
-      "chromosome_count": 6
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054100705.1",
-      "organism_name": "Neoeptesicus chiriquinus",
-      "common_name": "Chiriquinan serotine",
-      "tax_id": 3371121,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "mEptChi1.hap1",
-      "total_sequence_length": 2167981810,
-      "chromosome_count": 26
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054099845.1",
-      "organism_name": "Steatornis caripensis",
-      "common_name": "oilbird",
-      "tax_id": 48435,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "bSteCar1.hap2",
-      "total_sequence_length": 1200758481,
-      "chromosome_count": 30
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054099775.1",
-      "organism_name": "Steatornis caripensis",
-      "common_name": "oilbird",
-      "tax_id": 48435,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "bSteCar1.hap1",
-      "total_sequence_length": 1367945121,
-      "chromosome_count": 32
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054099755.1",
-      "organism_name": "Cephalophula zebra",
-      "common_name": "zebra duiker",
-      "tax_id": 129233,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "mCepZeb1.hap2",
-      "total_sequence_length": 3843731259,
-      "chromosome_count": 29
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054099735.1",
-      "organism_name": "Cephalophula zebra",
-      "common_name": "zebra duiker",
-      "tax_id": 129233,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "mCepZeb1.hap1",
-      "total_sequence_length": 3923865145,
-      "chromosome_count": 29
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054099715.1",
-      "organism_name": "Dermatemys mawii",
-      "common_name": null,
-      "tax_id": 55550,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "rDerMaw1.hap2",
-      "total_sequence_length": 1926746312,
-      "chromosome_count": 28
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054099655.1",
-      "organism_name": "Dermatemys mawii",
-      "common_name": null,
-      "tax_id": 55550,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "rDerMaw1.hap1",
-      "total_sequence_length": 1951700107,
-      "chromosome_count": 28
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054099605.1",
-      "organism_name": "Neoeptesicus chiriquinus",
-      "common_name": "Chiriquinan serotine",
-      "tax_id": 3371121,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "mEptChi1.hap2",
-      "total_sequence_length": 1994995676,
-      "chromosome_count": 24
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054085095.1",
-      "organism_name": "Cotesia vestalis",
-      "common_name": "diamondback moth parasitoid",
-      "tax_id": 217443,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ASM5408509v1",
-      "total_sequence_length": 199209824,
-      "chromosome_count": 10
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054084135.1",
-      "organism_name": "Copsychus sechellarum",
-      "common_name": null,
-      "tax_id": 797021,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "bCopSec1.hap2",
-      "total_sequence_length": 1040605357,
-      "chromosome_count": 36
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054084125.1",
-      "organism_name": "Copsychus sechellarum",
-      "common_name": null,
-      "tax_id": 797021,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "bCopSec1.hap1",
-      "total_sequence_length": 1384301290,
-      "chromosome_count": 39
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054083465.1",
-      "organism_name": "Evynnis cardinalis",
-      "common_name": "threadfin porgy",
-      "tax_id": 497151,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ASM5408346v1",
-      "total_sequence_length": 736275687,
-      "chromosome_count": 24
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054083455.1",
-      "organism_name": "Acanthopagrus schlegelii",
-      "common_name": "black porgy",
-      "tax_id": 72011,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ASM5408345v1",
-      "total_sequence_length": 701205424,
-      "chromosome_count": 24
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054083395.1",
-      "organism_name": "Rhabdosargus sarba",
-      "common_name": "goldlined seabream",
-      "tax_id": 182642,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ASM5408339v1",
-      "total_sequence_length": 730886135,
-      "chromosome_count": 24
-    },
-    {
-      "source_provenance": {
-        "group": "Animals",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Animals",
-      "accession": "GCA_054083375.1",
-      "organism_name": "Masticbarbus longipinnis",
-      "common_name": "longfin barb",
-      "tax_id": 1776112,
-      "release_date": "2025-12-18",
-      "assembly_level": "Chromosome",
-      "assembly_name": "ASM5408337v1",
-      "total_sequence_length": 936007541,
-      "chromosome_count": 25
-    },
-    {
-      "source_provenance": {
-        "group": "Other",
-        "sources": [
-          "datasets"
-        ],
-        "metadata_pending": false
-      },
-      "group": "Other",
-      "accession": "GCA_054083355.1",
-      "organism_name": "Pythium sp. B7052-1",
-      "common_name": null,
-      "tax_id": 3470061,
-      "release_date": "2025-12-18",
-      "assembly_level": "Complete Genome",
-      "assembly_name": "ASM5408335v1",
-      "total_sequence_length": 59877637,
-      "chromosome_count": 18
     }
   ],
   "annotations": {
     "in_progress": [
-      {
-        "species": "Leptobrachium boringii",
-        "status": "In sequence databases On the FTP",
-        "freeze_date": "2026-12-17",
-        "assembly": "ASM5413154v1 (GCF_054131545.1)"
-      },
       {
         "species": "Desmognathus fuscus",
         "status": "Automated processing in progress",
@@ -199134,6 +200413,18 @@
         "status": "Automated processing in progress",
         "freeze_date": "2026-12-17",
         "assembly": "sCenFab1_p1.2"
+      },
+      {
+        "species": "Warramaba virgo",
+        "status": "Automated processing in progress",
+        "freeze_date": "2026-12-22",
+        "assembly": "CSIRO-AGI_Wvir_V1"
+      },
+      {
+        "species": "Leptobrachium boringii",
+        "status": "In sequence databases On the FTP",
+        "freeze_date": "2026-12-17",
+        "assembly": "ASM5413154v1 (GCF_054131545.1)"
       },
       {
         "species": "Cavia porcellus",
@@ -204794,6 +206085,7 @@
     "Sinocyclocheilus wumengshanensis": "2026-12-21",
     "Mytella strigata": "2026-12-21",
     "Meles leucurus": "2026-12-21",
+    "Contortylenchus reversus": "2026-12-22",
     "Plasmodium chabaudi chabaudi": "2016-11-23",
     "Plasmodium berghei ANKA": "2019-06-14",
     "Plasmodium yoelii": "2014-08-27",
@@ -205238,7 +206530,7 @@
     "Acentria ephemerella": "2022-06-10",
     "Acrobasis suavella": "2022-06-10",
     "Trichoderma citrinoviride": "2022-05-24",
-    "Sphaerophoria taeniata": "2022-06-24",
+    "Sphaerophoria taeniata": "2026-12-20",
     "Anopheles cruzii": "2024-12-05",
     "Sabethes cyaneus": "2022-09-15",
     "Anopheles aquasalis": "2024-07-23",
@@ -207861,7 +209153,7 @@
     "Lucilia caesar": "2025-08-04",
     "Gypsonoma nitidulana": "2025-08-04",
     "Apotomis sauciana": "2025-08-04",
-    "Luscinia svecica": "2026-03-27",
+    "Luscinia svecica": "2026-12-16",
     "Melangyna compositarum": "2025-08-23",
     "Hybos femoratus": "2025-08-23",
     "Solidago canadensis": "2025-08-22",
@@ -208121,6 +209413,7 @@
     "Stenoptilia islandicus": "2025-10-26",
     "Macrosteles quadrilineatus": "2025-10-26",
     "Morimus orientalis": "2025-10-10",
+    "Cataglyphis piliscapa": "2026-12-18",
     "Chionodes distinctella": "2025-10-08",
     "Anser albifrons": "2025-10-26",
     "Grimmia atrata": "2025-10-26",
@@ -208904,6 +210197,7 @@
     "Silene acaulis": "2026-03-01",
     "Homalothecium mandonii": "2026-03-01",
     "Holothuria poli": "2026-03-01",
+    "Hypericum elodes": "2026-12-18",
     "Calliopum aeneum": "2026-03-01",
     "Amara convexiuscula": "2026-03-01",
     "Favorinus blianus": "2026-03-01",
@@ -209668,6 +210962,7 @@
     "Scoparia basistrigalis": "2026-08-24",
     "Campanula latifolia": "2026-08-31",
     "Corallodiscus lanuginosus": "2026-08-22",
+    "Spinibarbichthys denticulatus": "2026-12-19",
     "Sitona cylindricollis": "2026-08-22",
     "Silene dioica": "2026-09-01",
     "Marasmius cohaerens": "2026-07-11",
@@ -210557,7 +211852,44 @@
     "Photedes fluxa": "2026-12-13",
     "Alces alces": "2026-12-15",
     "Benthosema glaciale": "2026-12-13",
-    "Ciona sp. A-HT8O99VYG": "2026-12-13"
+    "Ciona sp. A-HT8O99VYG": "2026-12-13",
+    "Brockmanniella brockmannii": "2026-12-16",
+    "Adela croesella": "2026-12-16",
+    "Eucosma conterminana": "2026-12-16",
+    "Galium saxatile": "2026-12-16",
+    "Carum carvi": "2026-12-16",
+    "Chersotis alpestris": "2026-12-16",
+    "Lanius collurio": "2026-12-16",
+    "Rangifer tarandus": "2026-12-16",
+    "Caranx sexfasciatus": "2026-12-18",
+    "Turdus pilaris": "2026-12-18",
+    "Strix nebulosa lapponica": "2026-12-18",
+    "Lycodes reticulatus": "2026-12-18",
+    "Tylosurus crocodilus": "2026-12-18",
+    "Bacillariophyceae sp. RCC11405": "2026-12-18",
+    "Eremophila alpestris": "2026-12-19",
+    "Filatima spurcella": "2026-12-19",
+    "Cephimallota crassiflavella": "2026-12-18",
+    "Pammene clanculana": "2026-12-19",
+    "Archinemapogon yildizae": "2026-12-19",
+    "Neomys fodiens": "2026-12-20",
+    "Aira praecox": "2026-12-20",
+    "Caryocolum viscariella": "2026-12-20",
+    "Auchmis detersa": "2026-12-20",
+    "Pyrgus cinarae": "2026-12-20",
+    "Depressaria badiella": "2026-12-20",
+    "Sulla coronaria": "2026-12-20",
+    "Labrus merula": "2026-12-22",
+    "Bartramia pomiformis": "2026-12-22",
+    "Lupinus pilosus": "2026-12-22",
+    "Sapromyza sexpunctata": "2026-12-22",
+    "Apiletria luella": "2026-12-22",
+    "Medicago rugosa": "2026-12-22",
+    "Smicromyrme rufipes": "2026-12-22",
+    "Medicago murex": "2026-12-22",
+    "Pomatoschistus sp. A-PLUQMTHZJ": "2026-12-22",
+    "Pelagomonas sp. RCC341": "2026-12-22",
+    "Todarodes sagittatus": "2026-12-22"
   },
   "image_cache": {
     "[Emmonsia] soli": {
@@ -212283,7 +213615,12 @@
     "Phylloscopus collybita": null,
     "Phylloscopus proregulus": null,
     "Phylloscopus trochilus": null,
-    "Pica pica": null,
+    "Pica pica": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Eurasian_magpie_%2810860%29.jpg/960px-Eurasian_magpie_%2810860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_(10860).jpg",
+      "credit": "Rhododendrites · CC BY-SA 4.0",
+      "matched_name": "Pica pica"
+    },
     "Pinna rudis": null,
     "Pitar rudis": null,
     "Platax teira": null,
@@ -212304,7 +213641,12 @@
     "Pycnonotus jocosus": null,
     "Pyrrhalta viburni": null,
     "Pyrrhocorax pyrrhocorax": null,
-    "Pyrrhula pyrrhula": null,
+    "Pyrrhula pyrrhula": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bullfinch_male.jpg/960px-Bullfinch_male.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg",
+      "credit": "Francis Franklin · CC BY-SA 3.0",
+      "matched_name": "Pyrrhula pyrrhula"
+    },
     "Quercus pubescens": {
       "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Lasiocampa_quercus_4th_instar_caterpillar_Keila_%28top_view%29.jpg/960px-Lasiocampa_quercus_4th_instar_caterpillar_Keila_%28top_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page_url": "https://commons.wikimedia.org/wiki/File:Lasiocampa_quercus_4th_instar_caterpillar_Keila_(top_view).jpg",
@@ -217429,7 +218771,220 @@
       "page_url": "https://commons.wikimedia.org/wiki/File:Meles_leucurus_-_National_Museum_of_Nature_and_Science,_Tokyo_-_DSC06812.jpg",
       "credit": "Daderot · CC0",
       "matched_name": "Meles leucurus"
-    }
+    },
+    "Sternotherus odoratus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Stinkpot_Turtle.jpg/960px-Stinkpot_Turtle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Stinkpot_Turtle.jpg",
+      "credit": "Ontley · CC BY-SA 3.0",
+      "matched_name": "Sternotherus odoratus"
+    },
+    "Contortylenchus reversus": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/M_hypothenemi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:M_hypothenemi.jpg",
+      "credit": "Biche86 · CC BY 3.0",
+      "matched_name": "Allantonematidae"
+    },
+    "Sphaerophoria taeniata": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sphaerophoria_taeniata_01%28js%29%2C_Lodz_%28Poland%29.jpg/960px-Sphaerophoria_taeniata_01%28js%29%2C_Lodz_%28Poland%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sphaerophoria_taeniata_01(js),_Lodz_(Poland).jpg",
+      "credit": "Jerzystrzelecki · CC BY-SA 4.0",
+      "matched_name": "Sphaerophoria taeniata"
+    },
+    "Rangifer tarandus platyrhynchus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Svalbardrein_pho.jpg/960px-Svalbardrein_pho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Svalbardrein_pho.jpg",
+      "credit": "Per Harald Olsen · CC BY 2.5",
+      "matched_name": "Rangifer tarandus platyrhynchus"
+    },
+    "Luscinia svecica": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Bl%C3%A5hake_Bluethroat_%2820162398078%29.jpg/960px-Bl%C3%A5hake_Bluethroat_%2820162398078%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bl%C3%A5hake_Bluethroat_(20162398078).jpg",
+      "credit": "Åsa Berndtsson · CC BY 2.0",
+      "matched_name": "Luscinia svecica"
+    },
+    "Cataglyphis piliscapa": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cataglyphis_bicolor_casent0104612_profile_1.jpg/960px-Cataglyphis_bicolor_casent0104612_profile_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cataglyphis_bicolor_casent0104612_profile_1.jpg",
+      "credit": "April Nobile · CC BY 4.0",
+      "matched_name": "Cataglyphis"
+    },
+    "Hypericum elodes": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Hypericum_helodes_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Hypericum_helodes_1.jpg",
+      "credit": "Ghislain118 (AD) http://www.fleurs-des-montagnes.net · CC BY-SA 3.0",
+      "matched_name": "Hypericum elodes"
+    },
+    "Spinibarbichthys denticulatus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Cyprinus_carpio.jpeg/960px-Cyprinus_carpio.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cyprinus_carpio.jpeg",
+      "credit": "Dezidor · CC BY-SA 3.0",
+      "matched_name": "Cyprinidae"
+    },
+    "Brockmanniella brockmannii": null,
+    "Adela croesella": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Adela_croesella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Adela_croesella.jpg",
+      "credit": "SIP Haapala · Copyrighted free use",
+      "matched_name": "Adela croesella"
+    },
+    "Eucosma conterminana": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Eucosma_conterminana.jpg/960px-Eucosma_conterminana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Eucosma_conterminana.jpg",
+      "credit": "Donald Hobern · CC BY 2.0",
+      "matched_name": "Eucosma conterminana"
+    },
+    "Galium saxatile": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Galium_harcynicum_detail.jpeg/960px-Galium_harcynicum_detail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Galium_harcynicum_detail.jpeg",
+      "credit": "Kristian Peters -- Fabelfroh 08:01, 29 June 2007 (UTC) · CC BY-SA 3.0",
+      "matched_name": "Galium saxatile"
+    },
+    "Carum carvi": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Carum_carvi_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Carum_carvi_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-172.jpg",
+      "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen · Public domain",
+      "matched_name": "Carum carvi"
+    },
+    "Chersotis alpestris": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Noctuidae_-_Chersotis_alpestris-001.JPG/960px-Noctuidae_-_Chersotis_alpestris-001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Noctuidae_-_Chersotis_alpestris-001.JPG",
+      "credit": "Hectonichus · CC BY-SA 3.0",
+      "matched_name": "Chersotis alpestris"
+    },
+    "Lanius collurio": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Lanius_collurio_-_Red-backed_shrike_09.jpg/960px-Lanius_collurio_-_Red-backed_shrike_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Lanius_collurio_-_Red-backed_shrike_09.jpg",
+      "credit": "Zeynel Cebeci · CC BY-SA 4.0",
+      "matched_name": "Lanius collurio"
+    },
+    "Rangifer tarandus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Caribou.jpg/960px-Caribou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Caribou.jpg",
+      "credit": "Dean Biggins (U.S. Fish and Wildlife Service) · Public domain",
+      "matched_name": "Rangifer tarandus"
+    },
+    "Caranx sexfasciatus": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bigeye_trevally_BoraBora.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bigeye_trevally_BoraBora.jpg",
+      "credit": "zsispeo · CC BY-SA 2.0",
+      "matched_name": "Caranx sexfasciatus"
+    },
+    "Turdus pilaris": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Bj%C3%B6rktrast_%28Turdus_pilaris%29-4.jpg/960px-Bj%C3%B6rktrast_%28Turdus_pilaris%29-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bj%C3%B6rktrast_(Turdus_pilaris)-4.jpg",
+      "credit": "Frankie Fouganthin · CC BY-SA 4.0",
+      "matched_name": "Turdus pilaris"
+    },
+    "Strix nebulosa lapponica": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Strix_nebulosa_lapponica_MHNT.ZOO.2010.11.158.1.jpg/960px-Strix_nebulosa_lapponica_MHNT.ZOO.2010.11.158.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Strix_nebulosa_lapponica_MHNT.ZOO.2010.11.158.1.jpg",
+      "credit": "Roger Culos · CC BY-SA 4.0",
+      "matched_name": "Strix nebulosa lapponica"
+    },
+    "Gasterosteus aculeatus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gasterosteus_aculeatus_-_Epinoche_-_Three-spined_stickleback.jpg/960px-Gasterosteus_aculeatus_-_Epinoche_-_Three-spined_stickleback.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Gasterosteus_aculeatus_-_Epinoche_-_Three-spined_stickleback.jpg",
+      "credit": "Gilles San Martin · CC BY-SA 2.0",
+      "matched_name": "Gasterosteus aculeatus"
+    },
+    "Lycodes reticulatus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lycodes_reticulatus1.jpg/960px-Lycodes_reticulatus1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Lycodes_reticulatus1.jpg",
+      "credit": "Unknown authorUnknown author · Public domain",
+      "matched_name": "Lycodes reticulatus"
+    },
+    "Tylosurus crocodilus": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Tylosurus_crocodilus.jpg/960px-Tylosurus_crocodilus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Tylosurus_crocodilus.jpg",
+      "credit": "The Geographical Society of Baltimore · Public domain",
+      "matched_name": "Tylosurus crocodilus"
+    },
+    "Bacillariophyceae sp. RCC11405": null,
+    "Dicentrarchus labrax": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Dicentrarchus_labrax_LoroParqueTenerife_seabass_IMG_4959.JPG/960px-Dicentrarchus_labrax_LoroParqueTenerife_seabass_IMG_4959.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Dicentrarchus_labrax_LoroParqueTenerife_seabass_IMG_4959.JPG",
+      "credit": "Bjoertvedt · CC BY-SA 4.0",
+      "matched_name": "Dicentrarchus labrax"
+    },
+    "Eremophila alpestris": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Horned_Lark_%28Eremophila_alpestris%29_%2812391512375%29.jpg/960px-Horned_Lark_%28Eremophila_alpestris%29_%2812391512375%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Horned_Lark_(Eremophila_alpestris)_(12391512375).jpg",
+      "credit": "Andrew C · CC BY 2.0",
+      "matched_name": "Eremophila alpestris"
+    },
+    "Filatima spurcella": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Filatima_spurcella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Filatima_spurcella.jpg",
+      "credit": "DUPONCHEL · Public domain",
+      "matched_name": "Filatima spurcella"
+    },
+    "Cephimallota crassiflavella": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Nemapogon_granella01.jpg/960px-Nemapogon_granella01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Nemapogon_granella01.jpg",
+      "credit": "CC BY-SA 3.0",
+      "matched_name": "Tineidae"
+    },
+    "Pammene clanculana": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Pammene.aurana.-.lindsey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pammene.aurana.-.lindsey.jpg",
+      "credit": "James K. Lindsey · CC BY-SA 3.0",
+      "matched_name": "Pammene"
+    },
+    "Archinemapogon yildizae": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Archinemapogon_yildizae_%2827365559168%29.jpg/960px-Archinemapogon_yildizae_%2827365559168%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Archinemapogon_yildizae_(27365559168).jpg",
+      "credit": "Ilia Ustyantsev from Russia · CC BY-SA 2.0",
+      "matched_name": "Archinemapogon yildizae"
+    },
+    "Neomys fodiens": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Neomys_fodiens_TF_090829.jpg/960px-Neomys_fodiens_TF_090829.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Neomys_fodiens_TF_090829.jpg",
+      "credit": "Accipiter (R. Altenkamp, Berlin) · CC BY-SA 3.0",
+      "matched_name": "Neomys fodiens"
+    },
+    "Aira praecox": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Airapraecox.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Airapraecox.jpg",
+      "credit": "Gordon Leppig &amp; Andrea J. Pickart · Public domain",
+      "matched_name": "Aira praecox"
+    },
+    "Caryocolum viscariella": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Caryocolum_viscariella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Caryocolum_viscariella.JPG",
+      "credit": "Stainton · Public domain",
+      "matched_name": "Caryocolum viscariella"
+    },
+    "Auchmis detersa": {
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Auchmis_detersa.jpg/960px-Auchmis_detersa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Auchmis_detersa.jpg",
+      "credit": "Dumi · CC BY-SA 3.0",
+      "matched_name": "Auchmis detersa"
+    },
+    "Pyrgus cinarae": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Pyrgus_cinarae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pyrgus_cinarae.jpg",
+      "credit": "Zeynel Cebeci · CC BY 3.0",
+      "matched_name": "Pyrgus cinarae"
+    },
+    "Depressaria badiella": {
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Depressaria_badiella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Depressaria_badiella.JPG",
+      "credit": "HÜBNER, J. · Public domain",
+      "matched_name": "Depressaria badiella"
+    },
+    "Sulla coronaria": null,
+    "Labrus merula": null,
+    "Bartramia pomiformis": null,
+    "Lupinus pilosus": null,
+    "Sapromyza sexpunctata": null,
+    "Apiletria luella": null,
+    "Medicago rugosa": null,
+    "Smicromyrme rufipes": null,
+    "Medicago murex": null,
+    "Carthamus tinctorius": null,
+    "Pomatoschistus sp. A-PLUQMTHZJ": null,
+    "Pelagomonas sp. RCC341": null,
+    "Todarodes sagittatus": null
   },
   "taxonomy_cache": {
     "2248776": {
@@ -229615,10 +231170,436 @@
       "family": "Mustelidae",
       "phylum": "Chordata",
       "kingdom": "Metazoa"
+    },
+    "142480": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "turtles",
+      "fallback_common_name_source": "group_name",
+      "genus": "Sternotherus",
+      "family": "Kinosternidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "3902241": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "nematodes",
+      "fallback_common_name_source": "group_name",
+      "genus": "Contortylenchus",
+      "family": "Allantonematidae",
+      "phylum": "Nematoda",
+      "kingdom": "Metazoa"
+    },
+    "2735243": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "flies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Sphaerophoria",
+      "family": "Syrphidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "3082113": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "Svalbard reindeer",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Rangifer",
+      "family": "Cervidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "52792": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "bluethroat",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Luscinia",
+      "family": "Muscicapidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "1933149": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "ants",
+      "fallback_common_name_source": "group_name",
+      "genus": "Cataglyphis",
+      "family": "Formicidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "673926": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Hypericum",
+      "family": "Hypericaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "75369": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "ray-finned fishes",
+      "fallback_common_name_source": "group_name",
+      "genus": "Spinibarbichthys",
+      "family": "Cyprinidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "655750": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "diatoms",
+      "fallback_common_name_source": "group_name",
+      "genus": "Brockmanniella",
+      "family": "Cymatosiraceae",
+      "phylum": "Bacillariophyta"
+    },
+    "1869408": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Adela",
+      "family": "Adelidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "1417251": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Eucosma",
+      "family": "Tortricidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "715714": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Galium",
+      "family": "Rubiaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "48032": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Carum",
+      "family": "Apiaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "1869571": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Chersotis",
+      "family": "Noctuidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "56324": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "red-backed shrike",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Lanius",
+      "family": "Laniidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "9870": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "reindeer",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Rangifer",
+      "family": "Cervidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "173346": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "bigeye trevally",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Caranx",
+      "family": "Carangidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "357736": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "birds",
+      "fallback_common_name_source": "group_name",
+      "genus": "Turdus",
+      "family": "Turdidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "507975": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "birds",
+      "fallback_common_name_source": "group_name",
+      "genus": "Strix",
+      "family": "Strigidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "69293": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "three-spined stickleback",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Gasterosteus",
+      "family": "Gasterosteidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "215418": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "Arctic eelpout",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Lycodes",
+      "family": "Zoarcidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "129077": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "hound needlefish",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Tylosurus",
+      "family": "Belonidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "3465514": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "diatoms",
+      "fallback_common_name_source": "group_name",
+      "phylum": "Bacillariophyta"
+    },
+    "13489": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "European seabass",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Dicentrarchus",
+      "family": "Moronidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "135430": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "horned lark",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Eremophila",
+      "family": "Alaudidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "2561337": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Filatima",
+      "family": "Gelechiidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "1085954": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Cephimallota",
+      "family": "Tineidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "2561574": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Pammene",
+      "family": "Tortricidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "1594441": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Archinemapogon",
+      "family": "Tineidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "62282": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "Eurasian water shrew",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Neomys",
+      "family": "Soricidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "281066": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "monocots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Aira",
+      "family": "Poaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "1100934": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Caryocolum",
+      "family": "Gelechiidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "988075": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Auchmis",
+      "family": "Noctuidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "983592": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Pyrgus",
+      "family": "Hesperiidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "1869786": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Depressaria",
+      "family": "Depressariidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "299721": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "French honeysuckle",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Sulla",
+      "family": "Fabaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "202587": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "brown wrasse",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Labrus",
+      "family": "Labridae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "52976": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "mosses",
+      "fallback_common_name_source": "group_name",
+      "genus": "Bartramia",
+      "family": "Bartramiaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "53237": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Lupinus",
+      "family": "Fabaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "189943": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "flies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Sapromyza",
+      "family": "Lauxaniidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "3437240": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "moths & butterflies",
+      "fallback_common_name_source": "group_name",
+      "genus": "Apiletria",
+      "family": "Autostichidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "70972": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Medicago",
+      "family": "Fabaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "1507365": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "small velvet ant",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Smicromyrme",
+      "family": "Mutillidae",
+      "phylum": "Arthropoda",
+      "kingdom": "Metazoa"
+    },
+    "75627": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "eudicots",
+      "fallback_common_name_source": "group_name",
+      "genus": "Medicago",
+      "family": "Fabaceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "4222": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "safflower",
+      "fallback_common_name_source": "curator_common_name",
+      "genus": "Carthamus",
+      "family": "Asteraceae",
+      "phylum": "Streptophyta",
+      "kingdom": "Viridiplantae"
+    },
+    "3900513": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "ray-finned fishes",
+      "fallback_common_name_source": "group_name",
+      "genus": "Pomatoschistus",
+      "family": "Gobiidae",
+      "phylum": "Chordata",
+      "kingdom": "Metazoa"
+    },
+    "296671": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "pelagophytes",
+      "fallback_common_name_source": "group_name",
+      "genus": "Pelagomonas",
+      "family": "Pelagomonadaceae"
+    },
+    "200939": {
+      "_source": "datasets_taxonomy_v1",
+      "fallback_common_name": "cephalopods",
+      "fallback_common_name_source": "group_name",
+      "genus": "Todarodes",
+      "family": "Ommastrephidae",
+      "phylum": "Mollusca",
+      "kingdom": "Metazoa"
     }
   },
   "assembly_sources": {
-    "overlapping_or_superseded_rows_removed": 454,
+    "overlapping_or_superseded_rows_removed": 435,
     "date_conflicts": [
       {
         "accession": "GCA_062067050.1",
@@ -229631,21 +231612,27 @@
         "datasets_date": "2025-02-15"
       },
       {
+        "accession": "GCA_054131545.1",
+        "index_date": "2025-12-23",
+        "datasets_date": "2025-12-22"
+      },
+      {
         "accession": "GCA_062053318.1",
         "index_date": "2026-10-22",
         "datasets_date": "2026-10-21"
       }
     ],
-    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/23\"[GRLS]:\"2026/12/23\"[GRLS] OR \"2026/11/23\"[SRDT]:\"2026/12/23\"[SRDT] OR \"2026/11/23\"[UPDT]:\"2026/12/23\"[UPDT])",
-    "matched_uids": 506,
-    "held_uids_rechecked": 49,
-    "generated_at": "2026-12-23T11:28:12.422719+00:00",
+    "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/24\"[GRLS]:\"2026/12/24\"[GRLS] OR \"2026/11/24\"[SRDT]:\"2026/12/24\"[SRDT] OR \"2026/11/24\"[UPDT]:\"2026/12/24\"[UPDT])",
+    "matched_uids": 541,
+    "held_uids_rechecked": 54,
+    "generated_at": "2026-12-24T11:28:14.678897+00:00",
     "datasets_rows": 20059,
-    "assembly_index_rows": 506,
-    "merged_assemblies": 20109,
-    "unique_accession_stems": 20109,
+    "assembly_index_rows": 541,
+    "merged_assemblies": 20148,
+    "unique_accession_stems": 20148,
     "pending_metadata_accessions": [
       "GCA_029574335.2",
+      "GCA_032164215.3",
       "GCA_056551065.2",
       "GCA_062087359.2",
       "GCA_062087360.2",
@@ -229697,14 +231684,76 @@
       "GCA_062135879.1",
       "GCA_062135916.1",
       "GCA_062135927.1",
+      "GCA_062137131.1",
+      "GCA_062137231.1",
+      "GCA_943590905.2",
+      "GCA_951394145.3",
+      "GCA_965655245.3",
+      "GCA_976776435.2",
+      "GCA_981459445.2",
+      "GCA_986643585.1",
       "GCA_990211770.1",
-      "GCA_990211847.1"
+      "GCA_990211847.1",
+      "GCA_990211958.1",
+      "GCA_990211966.1",
+      "GCA_990211967.1",
+      "GCA_990211968.1",
+      "GCA_990211970.1",
+      "GCA_990211971.1",
+      "GCA_990211977.1",
+      "GCA_990211983.1",
+      "GCA_990211985.1",
+      "GCA_990211991.1",
+      "GCA_990212091.1",
+      "GCA_990212098.1",
+      "GCA_990212334.1",
+      "GCA_990212496.1",
+      "GCA_990212498.1",
+      "GCA_990212499.1",
+      "GCA_990212506.1",
+      "GCA_990212507.1",
+      "GCA_990212509.1",
+      "GCA_990212511.1",
+      "GCA_990212514.1",
+      "GCA_990213194.1",
+      "GCA_990213253.1",
+      "GCA_990213506.1",
+      "GCA_990213507.1",
+      "GCA_990213598.1",
+      "GCA_990213599.1",
+      "GCA_990213617.1",
+      "GCA_990213623.1",
+      "GCA_990213637.1",
+      "GCA_990213638.1",
+      "GCA_990213646.1",
+      "GCA_990213648.1",
+      "GCA_990213649.1",
+      "GCA_990213658.1",
+      "GCA_990213659.1",
+      "GCA_990214492.1",
+      "GCA_990214781.1",
+      "GCA_990214833.1",
+      "GCA_990214933.1",
+      "GCA_990214935.1",
+      "GCA_990214943.1",
+      "GCA_990215006.1",
+      "GCA_990215027.1",
+      "GCA_990215170.1",
+      "GCA_990215293.1",
+      "GCA_990215362.1",
+      "GCA_990215668.1"
     ],
     "pending_records": [
       {
         "accession": "GCA_029574335.2",
         "species": "Rana kukunoris",
         "release_date": "2025-08-12",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_032164215.3",
+        "species": "Sternotherus odoratus",
+        "release_date": "2026-12-22",
         "level": "Chromosome"
       },
       {
@@ -230014,6 +232063,54 @@
         "level": "Chromosome"
       },
       {
+        "accession": "GCA_062137131.1",
+        "species": "Contortylenchus reversus",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_062137231.1",
+        "species": "Contortylenchus reversus",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_943590905.2",
+        "species": "Sphaerophoria taeniata",
+        "release_date": "2026-12-20",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_951394145.3",
+        "species": "Rangifer tarandus platyrhynchus",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_965655245.3",
+        "species": "Luscinia svecica",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_976776435.2",
+        "species": "Cataglyphis piliscapa",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_981459445.2",
+        "species": "Hypericum elodes",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_986643585.1",
+        "species": "Spinibarbichthys denticulatus",
+        "release_date": "2026-12-19",
+        "level": "Chromosome"
+      },
+      {
         "accession": "GCA_990211770.1",
         "species": "Phalera bucephaloides",
         "release_date": "2026-12-14",
@@ -230024,8 +232121,296 @@
         "species": "Alces alces",
         "release_date": "2026-12-15",
         "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990211958.1",
+        "species": "Brockmanniella brockmannii",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990211966.1",
+        "species": "Adela croesella",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990211967.1",
+        "species": "Eucosma conterminana",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990211968.1",
+        "species": "Galium saxatile",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990211970.1",
+        "species": "Carum carvi",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990211971.1",
+        "species": "Chersotis alpestris",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990211977.1",
+        "species": "Lanius collurio",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990211983.1",
+        "species": "Lanius collurio",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990211985.1",
+        "species": "Pyrrhula pyrrhula",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990211991.1",
+        "species": "Pyrrhula pyrrhula",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990212091.1",
+        "species": "Pica pica",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990212098.1",
+        "species": "Pica pica",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990212334.1",
+        "species": "Rangifer tarandus",
+        "release_date": "2026-12-16",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990212496.1",
+        "species": "Caranx sexfasciatus",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990212498.1",
+        "species": "Caranx sexfasciatus",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990212499.1",
+        "species": "Turdus pilaris",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990212506.1",
+        "species": "Strix nebulosa lapponica",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990212507.1",
+        "species": "Strix nebulosa lapponica",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990212509.1",
+        "species": "Gasterosteus aculeatus",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990212511.1",
+        "species": "Lycodes reticulatus",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990212514.1",
+        "species": "Tylosurus crocodilus",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213194.1",
+        "species": "Bacillariophyceae sp. RCC11405",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213253.1",
+        "species": "Natrix natrix natrix",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213506.1",
+        "species": "Dicentrarchus labrax",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213507.1",
+        "species": "Eremophila alpestris",
+        "release_date": "2026-12-19",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213598.1",
+        "species": "Filatima spurcella",
+        "release_date": "2026-12-19",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213599.1",
+        "species": "Cephimallota crassiflavella",
+        "release_date": "2026-12-18",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213617.1",
+        "species": "Pammene clanculana",
+        "release_date": "2026-12-19",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213623.1",
+        "species": "Archinemapogon yildizae",
+        "release_date": "2026-12-19",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213637.1",
+        "species": "Neomys fodiens",
+        "release_date": "2026-12-20",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213638.1",
+        "species": "Aira praecox",
+        "release_date": "2026-12-20",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213646.1",
+        "species": "Caryocolum viscariella",
+        "release_date": "2026-12-20",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213648.1",
+        "species": "Auchmis detersa",
+        "release_date": "2026-12-20",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213649.1",
+        "species": "Pyrgus cinarae",
+        "release_date": "2026-12-20",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213658.1",
+        "species": "Depressaria badiella",
+        "release_date": "2026-12-20",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990213659.1",
+        "species": "Sulla coronaria",
+        "release_date": "2026-12-20",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990214492.1",
+        "species": "Labrus merula",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990214781.1",
+        "species": "Bartramia pomiformis",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990214833.1",
+        "species": "Lupinus pilosus",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990214933.1",
+        "species": "Sapromyza sexpunctata",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990214935.1",
+        "species": "Apiletria luella",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990214943.1",
+        "species": "Medicago rugosa",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990215006.1",
+        "species": "Smicromyrme rufipes",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990215027.1",
+        "species": "Medicago murex",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990215170.1",
+        "species": "Carthamus tinctorius",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990215293.1",
+        "species": "Pomatoschistus sp. A-PLUQMTHZJ",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990215362.1",
+        "species": "Pelagomonas sp. RCC341",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
+      },
+      {
+        "accession": "GCA_990215668.1",
+        "species": "Todarodes sagittatus",
+        "release_date": "2026-12-22",
+        "level": "Chromosome"
       }
     ],
-    "previous_dashboard_assemblies": 20104
+    "previous_dashboard_assemblies": 20109
   }
 }
