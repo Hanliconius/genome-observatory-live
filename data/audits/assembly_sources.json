@@ -1,5 +1,5 @@
 {
-  "overlapping_or_superseded_rows_removed": 435,
+  "overlapping_or_superseded_rows_removed": 427,
   "date_conflicts": [
     {
       "accession": "GCA_062067050.1",
@@ -22,17 +22,18 @@
       "datasets_date": "2026-10-21"
     }
   ],
-  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/24\"[GRLS]:\"2026/12/24\"[GRLS] OR \"2026/11/24\"[SRDT]:\"2026/12/24\"[SRDT] OR \"2026/11/24\"[UPDT]:\"2026/12/24\"[UPDT])",
-  "matched_uids": 541,
-  "held_uids_rechecked": 54,
-  "generated_at": "2026-12-24T11:28:14.678897+00:00",
+  "query": "txid2759[Organism:exp] AND latest_genbank[filter] AND (\"chromosome level\"[filter] OR \"complete genome\"[filter]) AND (\"2026/11/25\"[GRLS]:\"2026/12/25\"[GRLS] OR \"2026/11/25\"[SRDT]:\"2026/12/25\"[SRDT] OR \"2026/11/25\"[UPDT]:\"2026/12/25\"[UPDT])",
+  "matched_uids": 540,
+  "held_uids_rechecked": 111,
+  "generated_at": "2026-12-25T11:31:10.505621+00:00",
   "datasets_rows": 20059,
-  "assembly_index_rows": 541,
-  "merged_assemblies": 20148,
-  "unique_accession_stems": 20148,
+  "assembly_index_rows": 540,
+  "merged_assemblies": 20155,
+  "unique_accession_stems": 20155,
   "pending_metadata_accessions": [
     "GCA_029574335.2",
     "GCA_032164215.3",
+    "GCA_032164245.3",
     "GCA_056551065.2",
     "GCA_062087359.2",
     "GCA_062087360.2",
@@ -86,6 +87,8 @@
     "GCA_062135927.1",
     "GCA_062137131.1",
     "GCA_062137231.1",
+    "GCA_062137817.1",
+    "GCA_062137818.1",
     "GCA_943590905.2",
     "GCA_951394145.3",
     "GCA_965655245.3",
@@ -141,7 +144,12 @@
     "GCA_990215170.1",
     "GCA_990215293.1",
     "GCA_990215362.1",
-    "GCA_990215668.1"
+    "GCA_990215668.1",
+    "GCA_990216337.1",
+    "GCA_990216338.1",
+    "GCA_990216344.1",
+    "GCA_990216354.1",
+    "GCA_990216360.1"
   ],
   "pending_records": [
     {
@@ -152,6 +160,12 @@
     },
     {
       "accession": "GCA_032164215.3",
+      "species": "Sternotherus odoratus",
+      "release_date": "2026-12-22",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_032164245.3",
       "species": "Sternotherus odoratus",
       "release_date": "2026-12-22",
       "level": "Chromosome"
@@ -473,6 +487,18 @@
       "species": "Contortylenchus reversus",
       "release_date": "2026-12-22",
       "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_062137817.1",
+      "species": "Lentinula edodes",
+      "release_date": "2026-12-23",
+      "level": "Complete Genome"
+    },
+    {
+      "accession": "GCA_062137818.1",
+      "species": "Lentinula edodes",
+      "release_date": "2026-12-23",
+      "level": "Complete Genome"
     },
     {
       "accession": "GCA_943590905.2",
@@ -809,7 +835,37 @@
       "species": "Todarodes sagittatus",
       "release_date": "2026-12-22",
       "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990216337.1",
+      "species": "Paramesia gnomana",
+      "release_date": "2026-12-23",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990216338.1",
+      "species": "Notoscopelus elongatus kroyeri",
+      "release_date": "2026-12-23",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990216344.1",
+      "species": "Thera cognata",
+      "release_date": "2026-12-23",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990216354.1",
+      "species": "Catoptria lythargyrella",
+      "release_date": "2026-12-23",
+      "level": "Chromosome"
+    },
+    {
+      "accession": "GCA_990216360.1",
+      "species": "Lophius budegassa",
+      "release_date": "2026-12-23",
+      "level": "Chromosome"
     }
   ],
-  "previous_dashboard_assemblies": 20109
+  "previous_dashboard_assemblies": 20148
 }
